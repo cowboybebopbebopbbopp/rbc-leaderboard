@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:03:24+00:00",
+  "updated": "2026-11-28T20:03:29+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -516,7 +516,7 @@
     {
       "rank": 86,
       "name": "Petia Piatov",
-      "value": 24,
+      "value": 25,
       "move": 0
     },
     {
@@ -2118,7 +2118,7 @@
     },
     {
       "rank": 50,
-      "name": "Bazylev Nickolai",
+      "name": "Petia Piatov",
       "value": 3
     }
   ],
@@ -2225,36 +2225,41 @@
     },
     {
       "rank": 21,
-      "name": "Bazylev Nickolai",
+      "name": "Petia Piatov",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "❤️",
+      "name": "Bazylev Nickolai",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "lefkorosos",
+      "name": "❤️",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "@wavesscalper",
+      "name": "lefkorosos",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "Толян",
+      "name": "@wavesscalper",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "Marina",
+      "name": "Толян",
       "value": 1
     },
     {
       "rank": 27,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 28,
       "name": "Saflander",
       "value": 1
     }
