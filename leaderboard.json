@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:03:19+00:00",
+  "updated": "2026-11-28T19:03:24+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -539,27 +539,27 @@
     },
     {
       "rank": 90,
-      "name": "Pavel",
+      "name": "Marina",
       "value": 22,
-      "move": 0
+      "move": 3
     },
     {
       "rank": 91,
-      "name": "X888",
-      "value": 21,
-      "move": 0
+      "name": "Pavel",
+      "value": 22,
+      "move": -1
     },
     {
       "rank": 92,
-      "name": "Претор",
+      "name": "X888",
       "value": 21,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 93,
-      "name": "Marina",
+      "name": "Претор",
       "value": 21,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 94,
@@ -2008,13 +2008,13 @@
     },
     {
       "rank": 28,
-      "name": "Князь Владимир С",
+      "name": "Oleg Maksimov",
       "value": 11
     },
     {
       "rank": 29,
-      "name": "Oleg Maksimov",
-      "value": 11
+      "name": "Князь Владимир С",
+      "value": 10
     },
     {
       "rank": 30,
@@ -2053,17 +2053,17 @@
     },
     {
       "rank": 37,
+      "name": "Marina",
+      "value": 7
+    },
+    {
+      "rank": 38,
       "name": "PiratesOfMining",
       "value": 6
     },
     {
-      "rank": 38,
-      "name": "LlirikMK",
-      "value": 6
-    },
-    {
       "rank": 39,
-      "name": "Marina",
+      "name": "LlirikMK",
       "value": 6
     },
     {
@@ -2250,6 +2250,11 @@
     },
     {
       "rank": 26,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 27,
       "name": "Saflander",
       "value": 1
     }
