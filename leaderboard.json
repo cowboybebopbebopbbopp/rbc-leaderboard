@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:03:36+00:00",
+  "updated": "2026-11-29T11:03:36+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 373,
+      "value": 377,
       "move": 0
     },
     {
@@ -539,21 +539,21 @@
     },
     {
       "rank": 90,
-      "name": "Marina",
+      "name": "X888",
       "value": 22,
-      "move": 3
+      "move": 1
     },
     {
       "rank": 91,
-      "name": "Pavel",
+      "name": "Marina",
       "value": 22,
-      "move": -1
+      "move": 2
     },
     {
       "rank": 92,
-      "name": "X888",
-      "value": 21,
-      "move": -1
+      "name": "Pavel",
+      "value": 22,
+      "move": -2
     },
     {
       "rank": 93,
@@ -1913,12 +1913,12 @@
     },
     {
       "rank": 9,
-      "name": "Zero-sum Gamer",
-      "value": 28
+      "name": "Aся",
+      "value": 27
     },
     {
       "rank": 10,
-      "name": "Aся",
+      "name": "Zero-sum Gamer",
       "value": 27
     },
     {
@@ -1953,13 +1953,13 @@
     },
     {
       "rank": 17,
-      "name": "Vitaliy",
-      "value": 18
+      "name": "@wavesscalper",
+      "value": 20
     },
     {
       "rank": 18,
-      "name": "A.",
-      "value": 16
+      "name": "Vitaliy",
+      "value": 18
     },
     {
       "rank": 19,
@@ -1968,13 +1968,13 @@
     },
     {
       "rank": 20,
-      "name": "@wavesscalper",
+      "name": "Ponemonec",
       "value": 16
     },
     {
       "rank": 21,
-      "name": "Ponemonec",
-      "value": 16
+      "name": "A.",
+      "value": 15
     },
     {
       "rank": 22,
@@ -2131,7 +2131,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 14
+      "value": 13
     },
     {
       "rank": 3,
@@ -2155,121 +2155,126 @@
     },
     {
       "rank": 7,
+      "name": "@wavesscalper",
+      "value": 5
+    },
+    {
+      "rank": 8,
       "name": "Руслан Иванов",
       "value": 4
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Don Michele Corleone",
       "value": 4
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Charlie Shefelman",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Ponemonec",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Алексей",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "a l",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Aся",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "L G",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Николай Вереск",
       "value": 2
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Sonic",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "A.",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Сергей",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 24,
-      "name": "❤️",
-      "value": 1
-    },
-    {
       "rank": 25,
-      "name": "lefkorosos",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "@wavesscalper",
+      "name": "❤️",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Толян",
+      "name": "lefkorosos",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Никита Калинин",
+      "name": "Толян",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "Marina",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 30,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 31,
       "name": "Saflander",
       "value": 1
     }
