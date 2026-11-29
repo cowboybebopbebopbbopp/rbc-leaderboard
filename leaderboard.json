@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:25:55+00:00",
+  "updated": "2026-11-29T20:25:55+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 378,
+      "value": 379,
       "move": 0
     },
     {
@@ -1938,17 +1938,17 @@
     },
     {
       "rank": 14,
+      "name": "@wavesscalper",
+      "value": 21
+    },
+    {
+      "rank": 15,
       "name": "Viktor",
       "value": 20
     },
     {
-      "rank": 15,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 20
-    },
-    {
       "rank": 16,
-      "name": "@wavesscalper",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 20
     },
     {
@@ -1993,17 +1993,17 @@
     },
     {
       "rank": 25,
-      "name": "Igor",
-      "value": 12
-    },
-    {
-      "rank": 26,
       "name": ".",
       "value": 12
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Manis Love",
+      "value": 11
+    },
+    {
+      "rank": 27,
+      "name": "Igor",
       "value": 11
     },
     {
@@ -2150,12 +2150,12 @@
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
-      "value": 6
+      "name": "@wavesscalper",
+      "value": 7
     },
     {
       "rank": 7,
-      "name": "@wavesscalper",
+      "name": "Руслан Иванов",
       "value": 6
     },
     {
