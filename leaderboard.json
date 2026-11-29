@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:25:55+00:00",
+  "updated": "2026-11-29T21:25:55+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -1898,13 +1898,13 @@
     },
     {
       "rank": 6,
-      "name": "a l",
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 39
     },
     {
       "rank": 7,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 39
+      "name": "a l",
+      "value": 37
     },
     {
       "rank": 8,
@@ -2003,18 +2003,18 @@
     },
     {
       "rank": 27,
-      "name": "Igor",
-      "value": 11
-    },
-    {
-      "rank": 28,
       "name": "Князь Владимир С",
       "value": 10
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Oleg Maksimov",
       "value": 10
+    },
+    {
+      "rank": 29,
+      "name": "Igor",
+      "value": 9
     },
     {
       "rank": 30,
