@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:03:35+00:00",
+  "updated": "2026-11-29T04:03:35+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1382,
+      "value": 1383,
       "move": 0
     },
     {
@@ -1893,13 +1893,13 @@
     },
     {
       "rank": 5,
-      "name": "SPM",
+      "name": "a l",
       "value": 42
     },
     {
       "rank": 6,
-      "name": "a l",
-      "value": 41
+      "name": "SPM",
+      "value": 42
     },
     {
       "rank": 7,
@@ -1923,17 +1923,17 @@
     },
     {
       "rank": 11,
-      "name": "ᴦоᴧод",
-      "value": 27
-    },
-    {
-      "rank": 12,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 23
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Анастасия D",
+      "value": 23
+    },
+    {
+      "rank": 13,
+      "name": "ᴦоᴧод",
       "value": 23
     },
     {
@@ -2175,38 +2175,38 @@
     },
     {
       "rank": 11,
-      "name": "Aся",
+      "name": "a l",
       "value": 2
     },
     {
       "rank": 12,
-      "name": "PiratesOfMining",
+      "name": "Aся",
       "value": 2
     },
     {
       "rank": 13,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 2
     },
     {
       "rank": 14,
-      "name": "Charlie Shefelman",
+      "name": "L G",
       "value": 2
     },
     {
       "rank": 15,
-      "name": "Николай Вереск",
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
       "rank": 16,
-      "name": "Sonic",
+      "name": "Николай Вереск",
       "value": 2
     },
     {
       "rank": 17,
-      "name": "a l",
-      "value": 1
+      "name": "Sonic",
+      "value": 2
     },
     {
       "rank": 18,
@@ -2235,41 +2235,36 @@
     },
     {
       "rank": 23,
-      "name": "Bazylev Nickolai",
-      "value": 1
-    },
-    {
-      "rank": 24,
       "name": "❤️",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "@wavesscalper",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Толян",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Saflander",
       "value": 1
     }
