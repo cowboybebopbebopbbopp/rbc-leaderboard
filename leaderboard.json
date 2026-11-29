@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:03:34+00:00",
+  "updated": "2026-11-29T02:03:34+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -1879,7 +1879,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 82
+      "value": 80
     },
     {
       "rank": 3,
@@ -1913,17 +1913,17 @@
     },
     {
       "rank": 9,
-      "name": "ᴦоᴧод",
-      "value": 30
-    },
-    {
-      "rank": 10,
       "name": "Zero-sum Gamer",
       "value": 28
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Aся",
+      "value": 27
+    },
+    {
+      "rank": 11,
+      "name": "ᴦоᴧод",
       "value": 27
     },
     {
