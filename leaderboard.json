@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:25:54+00:00",
+  "updated": "2026-11-29T19:25:55+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -227,15 +227,15 @@
     },
     {
       "rank": 38,
-      "name": "Charlie Shefelman",
-      "value": 145,
-      "move": 1
+      "name": "Руслан Иванов",
+      "value": 146,
+      "move": 0
     },
     {
       "rank": 39,
-      "name": "Руслан Иванов",
-      "value": 144,
-      "move": -1
+      "name": "Charlie Shefelman",
+      "value": 145,
+      "move": 0
     },
     {
       "rank": 40,
@@ -276,7 +276,7 @@
     {
       "rank": 46,
       "name": "Сергей",
-      "value": 111,
+      "value": 113,
       "move": 0
     },
     {
@@ -1889,7 +1889,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 44
+      "value": 46
     },
     {
       "rank": 5,
@@ -1933,22 +1933,22 @@
     },
     {
       "rank": 13,
-      "name": "Viktor",
-      "value": 21
-    },
-    {
-      "rank": 14,
       "name": "iDiklonius",
       "value": 21
     },
     {
+      "rank": 14,
+      "name": "Viktor",
+      "value": 20
+    },
+    {
       "rank": 15,
-      "name": "@wavesscalper",
-      "value": 21
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 20
     },
     {
       "rank": 16,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "@wavesscalper",
       "value": 20
     },
     {
@@ -2038,38 +2038,38 @@
     },
     {
       "rank": 34,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "Сергей",
       "value": 7
     },
     {
       "rank": 35,
-      "name": "lefkorosos",
+      "name": "t.me/hapexoᚾK1T",
       "value": 7
     },
     {
       "rank": 36,
-      "name": "I",
+      "name": "lefkorosos",
       "value": 7
     },
     {
       "rank": 37,
-      "name": "Marina",
+      "name": "I",
       "value": 7
     },
     {
       "rank": 38,
+      "name": "Marina",
+      "value": 7
+    },
+    {
+      "rank": 39,
       "name": "PiratesOfMining",
       "value": 6
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "LlirikMK",
       "value": 6
-    },
-    {
-      "rank": 40,
-      "name": "Сергей",
-      "value": 5
     },
     {
       "rank": 41,
@@ -2126,12 +2126,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 50
+      "value": 49
     },
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 14
+      "value": 13
     },
     {
       "rank": 3,
@@ -2150,23 +2150,23 @@
     },
     {
       "rank": 6,
-      "name": "@wavesscalper",
+      "name": "Руслан Иванов",
       "value": 6
     },
     {
       "rank": 7,
+      "name": "@wavesscalper",
+      "value": 6
+    },
+    {
+      "rank": 8,
       "name": "A.",
       "value": 5
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "iDiklonius",
       "value": 5
-    },
-    {
-      "rank": 9,
-      "name": "Руслан Иванов",
-      "value": 4
     },
     {
       "rank": 10,
@@ -2180,57 +2180,57 @@
     },
     {
       "rank": 12,
-      "name": "Charlie Shefelman",
+      "name": "Сергей",
       "value": 3
     },
     {
       "rank": 13,
-      "name": "Ponemonec",
+      "name": "Charlie Shefelman",
       "value": 3
     },
     {
       "rank": 14,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 15,
       "name": "Алексей",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Aся",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "L G",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Николай Вереск",
       "value": 2
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Sonic",
       "value": 2
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 21,
-      "name": "Серхио Ле'Трас",
-      "value": 1
-    },
-    {
       "rank": 22,
-      "name": "Сергей",
+      "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
