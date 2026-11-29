@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:25:54+00:00",
+  "updated": "2026-11-29T14:25:54+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -383,15 +383,15 @@
     },
     {
       "rank": 64,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 61,
-      "move": 0
+      "name": "A.",
+      "value": 63,
+      "move": 1
     },
     {
       "rank": 65,
-      "name": "A.",
-      "value": 60,
-      "move": 0
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 61,
+      "move": -1
     },
     {
       "rank": 66,
@@ -1894,7 +1894,7 @@
     {
       "rank": 5,
       "name": "a l",
-      "value": 42
+      "value": 40
     },
     {
       "rank": 6,
@@ -1933,48 +1933,48 @@
     },
     {
       "rank": 13,
-      "name": "ᴦоᴧод",
-      "value": 22
-    },
-    {
-      "rank": 14,
       "name": "Viktor",
       "value": 21
     },
     {
-      "rank": 15,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 21
-    },
-    {
-      "rank": 16,
+      "rank": 14,
       "name": "iDiklonius",
       "value": 21
     },
     {
-      "rank": 17,
+      "rank": 15,
       "name": "@wavesscalper",
       "value": 21
     },
     {
+      "rank": 16,
+      "name": "ᴦоᴧод",
+      "value": 21
+    },
+    {
+      "rank": 17,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 20
+    },
+    {
       "rank": 18,
-      "name": "Vitaliy",
+      "name": "A.",
       "value": 18
     },
     {
       "rank": 19,
+      "name": "Vitaliy",
+      "value": 18
+    },
+    {
+      "rank": 20,
       "name": "Logrus",
       "value": 16
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Ponemonec",
       "value": 16
-    },
-    {
-      "rank": 21,
-      "name": "A.",
-      "value": 15
     },
     {
       "rank": 22,
@@ -1994,7 +1994,7 @@
     {
       "rank": 25,
       "name": "Igor",
-      "value": 13
+      "value": 12
     },
     {
       "rank": 26,
@@ -2008,12 +2008,12 @@
     },
     {
       "rank": 28,
-      "name": "Oleg Maksimov",
-      "value": 11
+      "name": "Князь Владимир С",
+      "value": 10
     },
     {
       "rank": 29,
-      "name": "Князь Владимир С",
+      "name": "Oleg Maksimov",
       "value": 10
     },
     {
@@ -2160,67 +2160,67 @@
     },
     {
       "rank": 8,
-      "name": "Руслан Иванов",
+      "name": "A.",
       "value": 4
     },
     {
       "rank": 9,
-      "name": "Don Michele Corleone",
+      "name": "Руслан Иванов",
       "value": 4
     },
     {
       "rank": 10,
+      "name": "Don Michele Corleone",
+      "value": 4
+    },
+    {
+      "rank": 11,
       "name": "Charlie Shefelman",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Ponemonec",
       "value": 3
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Алексей",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "a l",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Aся",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "L G",
       "value": 2
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Николай Вереск",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Sonic",
       "value": 2
     },
     {
-      "rank": 19,
-      "name": "SPM",
-      "value": 1
-    },
-    {
       "rank": 20,
-      "name": "A.",
+      "name": "SPM",
       "value": 1
     },
     {
