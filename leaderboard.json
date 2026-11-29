@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:03:35+00:00",
+  "updated": "2026-11-29T07:03:35+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -227,20 +227,20 @@
     },
     {
       "rank": 38,
-      "name": "Руслан Иванов",
-      "value": 144,
-      "move": 0
+      "name": "Charlie Shefelman",
+      "value": 145,
+      "move": 1
     },
     {
       "rank": 39,
-      "name": "Charlie Shefelman",
+      "name": "Руслан Иванов",
       "value": 144,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 40,
       "name": "Серхио Ле'Трас",
-      "value": 130,
+      "value": 131,
       "move": 0
     },
     {
@@ -1879,7 +1879,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 80
+      "value": 79
     },
     {
       "rank": 3,
@@ -1899,7 +1899,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 41
+      "value": 40
     },
     {
       "rank": 7,
@@ -1909,7 +1909,7 @@
     {
       "rank": 8,
       "name": "Серхио Ле'Трас",
-      "value": 32
+      "value": 33
     },
     {
       "rank": 9,
@@ -1983,18 +1983,18 @@
     },
     {
       "rank": 23,
-      "name": "Синдбад Мореход",
+      "name": "Charlie Shefelman",
       "value": 15
     },
     {
       "rank": 24,
-      "name": "Don Michele Corleone",
+      "name": "Синдбад Мореход",
       "value": 15
     },
     {
       "rank": 25,
-      "name": "Charlie Shefelman",
-      "value": 14
+      "name": "Don Michele Corleone",
+      "value": 15
     },
     {
       "rank": 26,
@@ -2165,37 +2165,37 @@
     },
     {
       "rank": 9,
-      "name": "Ponemonec",
+      "name": "Charlie Shefelman",
       "value": 3
     },
     {
       "rank": 10,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 11,
       "name": "Алексей",
       "value": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "a l",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Aся",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 14,
-      "name": "L G",
-      "value": 2
-    },
-    {
       "rank": 15,
-      "name": "Charlie Shefelman",
+      "name": "L G",
       "value": 2
     },
     {
@@ -2225,46 +2225,51 @@
     },
     {
       "rank": 21,
-      "name": "Сергей",
+      "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Petia Piatov",
+      "name": "Сергей",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "❤️",
+      "name": "Petia Piatov",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "lefkorosos",
+      "name": "❤️",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "@wavesscalper",
+      "name": "lefkorosos",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "Толян",
+      "name": "@wavesscalper",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Никита Калинин",
+      "name": "Толян",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Marina",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 29,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 30,
       "name": "Saflander",
       "value": 1
     }
