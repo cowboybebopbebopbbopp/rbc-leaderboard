@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:25:54+00:00",
+  "updated": "2026-11-29T17:25:54+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -1968,28 +1968,28 @@
     },
     {
       "rank": 20,
-      "name": "Ponemonec",
-      "value": 16
-    },
-    {
-      "rank": 21,
       "name": "Logrus",
       "value": 15
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Синдбад Мореход",
       "value": 15
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Charlie Shefelman",
       "value": 14
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Don Michele Corleone",
       "value": 14
+    },
+    {
+      "rank": 24,
+      "name": "Ponemonec",
+      "value": 13
     },
     {
       "rank": 25,
@@ -2220,61 +2220,56 @@
     },
     {
       "rank": 20,
-      "name": "SPM",
-      "value": 1
-    },
-    {
-      "rank": 21,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Сергей",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "❤️",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Толян",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Saflander",
       "value": 1
     }
