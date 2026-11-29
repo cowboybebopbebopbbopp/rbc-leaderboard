@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:25:54+00:00",
+  "updated": "2026-11-29T13:25:54+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 377,
+      "value": 378,
       "move": 0
     },
     {
@@ -1919,7 +1919,7 @@
     {
       "rank": 10,
       "name": "Zero-sum Gamer",
-      "value": 26
+      "value": 25
     },
     {
       "rank": 11,
@@ -1954,7 +1954,7 @@
     {
       "rank": 17,
       "name": "@wavesscalper",
-      "value": 20
+      "value": 21
     },
     {
       "rank": 18,
@@ -1988,13 +1988,13 @@
     },
     {
       "rank": 24,
-      "name": "Igor",
+      "name": "Don Michele Corleone",
       "value": 14
     },
     {
       "rank": 25,
-      "name": "Don Michele Corleone",
-      "value": 14
+      "name": "Igor",
+      "value": 13
     },
     {
       "rank": 26,
@@ -2150,12 +2150,12 @@
     },
     {
       "rank": 6,
-      "name": "iDiklonius",
-      "value": 5
+      "name": "@wavesscalper",
+      "value": 6
     },
     {
       "rank": 7,
-      "name": "@wavesscalper",
+      "name": "iDiklonius",
       "value": 5
     },
     {
