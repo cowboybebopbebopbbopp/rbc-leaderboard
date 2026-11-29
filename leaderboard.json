@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:25:54+00:00",
+  "updated": "2026-11-29T16:25:54+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -371,21 +371,21 @@
     },
     {
       "rank": 62,
-      "name": "Marat Miheev",
+      "name": "A.",
       "value": 64,
-      "move": 0
+      "move": 3
     },
     {
       "rank": 63,
-      "name": "I",
-      "value": 63,
-      "move": 0
+      "name": "Marat Miheev",
+      "value": 64,
+      "move": -1
     },
     {
       "rank": 64,
-      "name": "A.",
+      "name": "I",
       "value": 63,
-      "move": 1
+      "move": -1
     },
     {
       "rank": 65,
@@ -1959,7 +1959,7 @@
     {
       "rank": 18,
       "name": "A.",
-      "value": 18
+      "value": 19
     },
     {
       "rank": 19,
@@ -1968,23 +1968,23 @@
     },
     {
       "rank": 20,
-      "name": "Logrus",
-      "value": 16
-    },
-    {
-      "rank": 21,
       "name": "Ponemonec",
       "value": 16
     },
     {
+      "rank": 21,
+      "name": "Logrus",
+      "value": 15
+    },
+    {
       "rank": 22,
-      "name": "Charlie Shefelman",
+      "name": "Синдбад Мореход",
       "value": 15
     },
     {
       "rank": 23,
-      "name": "Синдбад Мореход",
-      "value": 15
+      "name": "Charlie Shefelman",
+      "value": 14
     },
     {
       "rank": 24,
@@ -2155,13 +2155,13 @@
     },
     {
       "rank": 7,
-      "name": "iDiklonius",
+      "name": "A.",
       "value": 5
     },
     {
       "rank": 8,
-      "name": "A.",
-      "value": 4
+      "name": "iDiklonius",
+      "value": 5
     },
     {
       "rank": 9,
