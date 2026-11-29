@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:25:54+00:00",
+  "updated": "2026-11-29T15:25:54+00:00",
   "count": 311,
   "has_movement": true,
   "all": [
@@ -1884,7 +1884,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 54
+      "value": 53
     },
     {
       "rank": 4,
@@ -1893,18 +1893,18 @@
     },
     {
       "rank": 5,
-      "name": "a l",
-      "value": 40
-    },
-    {
-      "rank": 6,
       "name": "SPM",
       "value": 40
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 39
+    },
+    {
+      "rank": 7,
+      "name": "a l",
+      "value": 38
     },
     {
       "rank": 8,
