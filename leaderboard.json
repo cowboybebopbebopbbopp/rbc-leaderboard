@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T13:25:57+00:00",
+  "updated": "2026-11-30T14:25:57+00:00",
   "count": 312,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5979,
+      "value": 5980,
       "move": 0
     },
     {
@@ -215,21 +215,21 @@
     },
     {
       "rank": 36,
-      "name": "R",
+      "name": "Руслан Иванов",
       "value": 148,
-      "move": 0
+      "move": 2
     },
     {
       "rank": 37,
-      "name": "Александр",
-      "value": 147,
-      "move": 0
+      "name": "R",
+      "value": 148,
+      "move": -1
     },
     {
       "rank": 38,
-      "name": "Руслан Иванов",
+      "name": "Александр",
       "value": 147,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 39,
@@ -1880,7 +1880,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 197
+      "value": 198
     },
     {
       "rank": 2,
@@ -1895,7 +1895,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 47
+      "value": 48
     },
     {
       "rank": 5,
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 60
+      "value": 56
     },
     {
       "rank": 2,
@@ -2151,22 +2151,22 @@
     },
     {
       "rank": 5,
-      "name": "Archie",
-      "value": 7
-    },
-    {
-      "rank": 6,
       "name": "@wavesscalper",
       "value": 7
     },
     {
+      "rank": 6,
+      "name": "Archie",
+      "value": 6
+    },
+    {
       "rank": 7,
-      "name": "A.",
-      "value": 5
+      "name": "Руслан Иванов",
+      "value": 6
     },
     {
       "rank": 8,
-      "name": "Руслан Иванов",
+      "name": "A.",
       "value": 5
     },
     {
@@ -2226,61 +2226,56 @@
     },
     {
       "rank": 20,
-      "name": "Manis Love",
-      "value": 1
-    },
-    {
-      "rank": 21,
       "name": "Aся",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Толян",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Saflander",
       "value": 1
     }
