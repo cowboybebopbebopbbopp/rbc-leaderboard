@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:25:58+00:00",
+  "updated": "2026-11-30T19:25:58+00:00",
   "count": 313,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1934,
+      "value": 1935,
       "move": 0
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 12,
       "name": "Князь Владимир С",
-      "value": 710,
+      "value": 712,
       "move": 0
     },
     {
@@ -1976,7 +1976,7 @@
     {
       "rank": 19,
       "name": "Vitaliy",
-      "value": 16
+      "value": 15
     },
     {
       "rank": 20,
@@ -2020,18 +2020,18 @@
     },
     {
       "rank": 28,
-      "name": "Oleg Maksimov",
+      "name": "Князь Владимир С",
       "value": 10
     },
     {
       "rank": 29,
-      "name": "Igor",
-      "value": 9
+      "name": "Oleg Maksimov",
+      "value": 10
     },
     {
       "rank": 30,
-      "name": "Князь Владимир С",
-      "value": 8
+      "name": "Igor",
+      "value": 9
     },
     {
       "rank": 31,
@@ -2162,17 +2162,17 @@
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
+      "name": "Archie",
       "value": 6
     },
     {
       "rank": 7,
-      "name": "A.",
-      "value": 5
+      "name": "Руслан Иванов",
+      "value": 6
     },
     {
       "rank": 8,
-      "name": "Archie",
+      "name": "A.",
       "value": 5
     },
     {
@@ -2217,61 +2217,66 @@
     },
     {
       "rank": 17,
-      "name": "Ponemonec",
+      "name": "Князь Владимир С",
       "value": 2
     },
     {
       "rank": 18,
-      "name": "Sonic",
+      "name": "Ponemonec",
       "value": 2
     },
     {
       "rank": 19,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 20,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Saflander",
       "value": 1
     }
