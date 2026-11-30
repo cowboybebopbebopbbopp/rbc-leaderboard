@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T12:25:57+00:00",
+  "updated": "2026-11-30T13:25:57+00:00",
   "count": 312,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5971,
+      "value": 5979,
       "move": 0
     },
     {
@@ -54,7 +54,7 @@
     {
       "rank": 9,
       "name": "PiratesOfMining",
-      "value": 927,
+      "value": 928,
       "move": 0
     },
     {
@@ -186,7 +186,7 @@
     {
       "rank": 31,
       "name": "Юрий",
-      "value": 164,
+      "value": 165,
       "move": 0
     },
     {
@@ -1880,7 +1880,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 189
+      "value": 197
     },
     {
       "rank": 2,
@@ -1899,13 +1899,13 @@
     },
     {
       "rank": 5,
-      "name": "SPM",
-      "value": 40
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 39
     },
     {
       "rank": 6,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 39
+      "name": "SPM",
+      "value": 38
     },
     {
       "rank": 7,
@@ -2049,28 +2049,28 @@
     },
     {
       "rank": 35,
-      "name": "Сергей",
+      "name": "PiratesOfMining",
       "value": 7
     },
     {
       "rank": 36,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "Сергей",
       "value": 7
     },
     {
       "rank": 37,
-      "name": "I",
+      "name": "t.me/hapexoᚾK1T",
       "value": 7
     },
     {
       "rank": 38,
-      "name": "Marina",
+      "name": "I",
       "value": 7
     },
     {
       "rank": 39,
-      "name": "PiratesOfMining",
-      "value": 6
+      "name": "Marina",
+      "value": 7
     },
     {
       "rank": 40,
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 56
+      "value": 60
     },
     {
       "rank": 2,
@@ -2186,32 +2186,32 @@
     },
     {
       "rank": 12,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 3
     },
     {
       "rank": 13,
-      "name": "Сергей",
+      "name": "L G",
       "value": 3
     },
     {
       "rank": 14,
-      "name": "Charlie Shefelman",
+      "name": "Сергей",
       "value": 3
     },
     {
       "rank": 15,
-      "name": "Ponemonec",
+      "name": "Charlie Shefelman",
       "value": 3
     },
     {
       "rank": 16,
-      "name": "Алексей",
-      "value": 2
+      "name": "Ponemonec",
+      "value": 3
     },
     {
       "rank": 17,
-      "name": "PiratesOfMining",
+      "name": "Алексей",
       "value": 2
     },
     {
@@ -2221,61 +2221,66 @@
     },
     {
       "rank": 19,
-      "name": "Manis Love",
+      "name": "Юрий",
       "value": 1
     },
     {
       "rank": 20,
-      "name": "Aся",
+      "name": "Manis Love",
       "value": 1
     },
     {
       "rank": 21,
-      "name": "Sem TS",
+      "name": "Aся",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Серхио Ле'Трас",
+      "name": "Sem TS",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "Petia Piatov",
+      "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "Олег",
+      "name": "Petia Piatov",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "lefkorosos",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Толян",
+      "name": "lefkorosos",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Никита Калинин",
+      "name": "Толян",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "Marina",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 30,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 31,
       "name": "Saflander",
       "value": 1
     }
