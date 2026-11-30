@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:25:58+00:00",
+  "updated": "2026-11-30T20:25:58+00:00",
   "count": 313,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1935,
+      "value": 1936,
       "move": 0
     },
     {
@@ -515,15 +515,15 @@
     },
     {
       "rank": 86,
-      "name": "Petia Piatov",
+      "name": "lefkorosos",
       "value": 25,
-      "move": 0
+      "move": 2
     },
     {
       "rank": 87,
-      "name": "lefkorosos",
-      "value": 24,
-      "move": 1
+      "name": "Petia Piatov",
+      "value": 25,
+      "move": -1
     },
     {
       "rank": 88,
@@ -1896,7 +1896,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 51
+      "value": 52
     },
     {
       "rank": 4,
@@ -1905,13 +1905,13 @@
     },
     {
       "rank": 5,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 39
+      "name": "SPM",
+      "value": 38
     },
     {
       "rank": 6,
-      "name": "SPM",
-      "value": 38
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 36
     },
     {
       "rank": 7,
@@ -1975,18 +1975,18 @@
     },
     {
       "rank": 19,
-      "name": "Vitaliy",
-      "value": 15
-    },
-    {
-      "rank": 20,
       "name": "Синдбад Мореход",
       "value": 15
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Charlie Shefelman",
       "value": 14
+    },
+    {
+      "rank": 21,
+      "name": "Vitaliy",
+      "value": 13
     },
     {
       "rank": 22,
@@ -2035,12 +2035,12 @@
     },
     {
       "rank": 31,
-      "name": "Алексей",
-      "value": 8
+      "name": "lefkorosos",
+      "value": 9
     },
     {
       "rank": 32,
-      "name": "lefkorosos",
+      "name": "Алексей",
       "value": 8
     },
     {
@@ -2157,13 +2157,13 @@
     },
     {
       "rank": 5,
-      "name": "@wavesscalper",
+      "name": "Archie",
       "value": 7
     },
     {
       "rank": 6,
-      "name": "Archie",
-      "value": 6
+      "name": "@wavesscalper",
+      "value": 7
     },
     {
       "rank": 7,
@@ -2222,47 +2222,47 @@
     },
     {
       "rank": 18,
-      "name": "Ponemonec",
+      "name": "lefkorosos",
       "value": 2
     },
     {
       "rank": 19,
-      "name": "Sonic",
+      "name": "Ponemonec",
       "value": 2
     },
     {
       "rank": 20,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 21,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 25,
-      "name": "X888",
-      "value": 1
-    },
-    {
       "rank": 26,
-      "name": "lefkorosos",
+      "name": "X888",
       "value": 1
     },
     {
