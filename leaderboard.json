@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T22:25:58+00:00",
+  "updated": "2026-11-30T23:25:58+00:00",
   "count": 313,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5985,
+      "value": 5986,
       "move": 0
     },
     {
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 2006,
+      "value": 2007,
       "move": 0
     },
     {
@@ -1886,12 +1886,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 203
+      "value": 204
     },
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 83
+      "value": 84
     },
     {
       "rank": 3,
@@ -2000,18 +2000,18 @@
     },
     {
       "rank": 24,
-      "name": "Vitaliy",
-      "value": 11
-    },
-    {
-      "rank": 25,
       "name": ".",
       "value": 11
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Don Michele Corleone",
       "value": 11
+    },
+    {
+      "rank": 26,
+      "name": "Vitaliy",
+      "value": 10
     },
     {
       "rank": 27,
@@ -2138,16 +2138,16 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 56
+      "value": 57
     },
     {
       "rank": 2,
-      "name": "Viktor",
-      "value": 13
+      "name": "🅾🅻🅶🅰",
+      "value": 14
     },
     {
       "rank": 3,
-      "name": "🅾🅻🅶🅰",
+      "name": "Viktor",
       "value": 13
     },
     {
