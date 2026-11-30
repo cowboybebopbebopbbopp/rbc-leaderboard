@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:25:56+00:00",
+  "updated": "2026-11-30T08:25:56+00:00",
   "count": 312,
   "has_movement": true,
   "all": [
@@ -66,7 +66,7 @@
     {
       "rank": 11,
       "name": "L G",
-      "value": 753,
+      "value": 754,
       "move": 0
     },
     {
@@ -671,15 +671,15 @@
     },
     {
       "rank": 112,
-      "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
+      "name": "Олег",
       "value": 12,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 113,
-      "name": "Олег",
-      "value": 11,
-      "move": 0
+      "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
+      "value": 12,
+      "move": -1
     },
     {
       "rank": 114,
@@ -2009,22 +2009,22 @@
     },
     {
       "rank": 27,
-      "name": "Князь Владимир С",
+      "name": "L G",
       "value": 10
     },
     {
       "rank": 28,
-      "name": "Oleg Maksimov",
+      "name": "Князь Владимир С",
       "value": 10
     },
     {
       "rank": 29,
-      "name": "Igor",
-      "value": 9
+      "name": "Oleg Maksimov",
+      "value": 10
     },
     {
       "rank": 30,
-      "name": "L G",
+      "name": "Igor",
       "value": 9
     },
     {
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 53
+      "value": 52
     },
     {
       "rank": 2,
@@ -2166,13 +2166,13 @@
     },
     {
       "rank": 8,
-      "name": "Руслан Иванов",
+      "name": "iDiklonius",
       "value": 5
     },
     {
       "rank": 9,
-      "name": "iDiklonius",
-      "value": 5
+      "name": "Руслан Иванов",
+      "value": 4
     },
     {
       "rank": 10,
@@ -2186,37 +2186,37 @@
     },
     {
       "rank": 12,
-      "name": "Сергей",
+      "name": "L G",
       "value": 3
     },
     {
       "rank": 13,
-      "name": "Charlie Shefelman",
+      "name": "Сергей",
       "value": 3
     },
     {
       "rank": 14,
-      "name": "Ponemonec",
+      "name": "Charlie Shefelman",
       "value": 3
     },
     {
       "rank": 15,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 16,
       "name": "Алексей",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Aся",
       "value": 2
     },
     {
-      "rank": 17,
-      "name": "PiratesOfMining",
-      "value": 2
-    },
-    {
       "rank": 18,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 2
     },
     {
@@ -2246,36 +2246,41 @@
     },
     {
       "rank": 24,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "❤️",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "lefkorosos",
+      "name": "❤️",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Толян",
+      "name": "lefkorosos",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Никита Калинин",
+      "name": "Толян",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "Marina",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 30,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 31,
       "name": "Saflander",
       "value": 1
     }
