@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T15:25:57+00:00",
+  "updated": "2026-11-30T16:25:57+00:00",
   "count": 312,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5981,
+      "value": 5983,
       "move": 0
     },
     {
@@ -42,7 +42,7 @@
     {
       "rank": 7,
       "name": "Viktor",
-      "value": 1054,
+      "value": 1055,
       "move": 0
     },
     {
@@ -1880,7 +1880,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 199
+      "value": 201
     },
     {
       "rank": 2,
@@ -1944,13 +1944,13 @@
     },
     {
       "rank": 14,
-      "name": "iDiklonius",
+      "name": "Viktor",
       "value": 21
     },
     {
       "rank": 15,
-      "name": "Viktor",
-      "value": 20
+      "name": "iDiklonius",
+      "value": 21
     },
     {
       "rank": 16,
@@ -1984,13 +1984,13 @@
     },
     {
       "rank": 22,
-      "name": "Logrus",
+      "name": "Ponemonec",
       "value": 13
     },
     {
       "rank": 23,
-      "name": "Ponemonec",
-      "value": 13
+      "name": "Logrus",
+      "value": 12
     },
     {
       "rank": 24,
@@ -2059,22 +2059,22 @@
     },
     {
       "rank": 37,
-      "name": "t.me/hapexoᚾK1T",
-      "value": 7
-    },
-    {
-      "rank": 38,
       "name": "I",
       "value": 7
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Marina",
       "value": 7
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "LlirikMK",
+      "value": 6
+    },
+    {
+      "rank": 40,
+      "name": "t.me/hapexoᚾK1T",
       "value": 6
     },
     {
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 55
+      "value": 57
     },
     {
       "rank": 2,
@@ -2142,7 +2142,7 @@
     {
       "rank": 3,
       "name": "Viktor",
-      "value": 12
+      "value": 13
     },
     {
       "rank": 4,
@@ -2226,61 +2226,56 @@
     },
     {
       "rank": 20,
-      "name": "Aся",
-      "value": 1
-    },
-    {
-      "rank": 21,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Толян",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Saflander",
       "value": 1
     }
