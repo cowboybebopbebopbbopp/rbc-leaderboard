@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T06:25:56+00:00",
+  "updated": "2026-11-30T07:25:56+00:00",
   "count": 312,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5965,
+      "value": 5967,
       "move": 0
     },
     {
@@ -1880,7 +1880,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 183
+      "value": 185
     },
     {
       "rank": 2,
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 51
+      "value": 53
     },
     {
       "rank": 2,
@@ -2251,36 +2251,31 @@
     },
     {
       "rank": 25,
-      "name": "Николай Вереск",
-      "value": 1
-    },
-    {
-      "rank": 26,
       "name": "❤️",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Толян",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Saflander",
       "value": 1
     }
