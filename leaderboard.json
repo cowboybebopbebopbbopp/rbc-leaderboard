@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T16:25:57+00:00",
-  "count": 312,
+  "updated": "2026-11-30T17:25:58+00:00",
+  "count": 313,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5983,
+      "value": 5984,
       "move": 0
     },
     {
@@ -1871,16 +1871,22 @@
     },
     {
       "rank": 312,
+      "name": "Роман",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 313,
       "name": "vitaliy",
       "value": 0,
-      "move": -1
+      "move": -2
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 201
+      "value": 202
     },
     {
       "rank": 2,
@@ -1890,7 +1896,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 52
+      "value": 51
     },
     {
       "rank": 4,
@@ -1910,7 +1916,7 @@
     {
       "rank": 7,
       "name": "a l",
-      "value": 37
+      "value": 35
     },
     {
       "rank": 8,
@@ -1964,12 +1970,12 @@
     },
     {
       "rank": 18,
-      "name": "ᴦоᴧод",
-      "value": 19
+      "name": "Vitaliy",
+      "value": 18
     },
     {
       "rank": 19,
-      "name": "Vitaliy",
+      "name": "ᴦоᴧод",
       "value": 18
     },
     {
@@ -1994,12 +2000,12 @@
     },
     {
       "rank": 24,
-      "name": ".",
-      "value": 12
+      "name": "Manis Love",
+      "value": 11
     },
     {
       "rank": 25,
-      "name": "Manis Love",
+      "name": ".",
       "value": 11
     },
     {
@@ -2132,16 +2138,16 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 57
+      "value": 56
     },
     {
       "rank": 2,
-      "name": "🅾🅻🅶🅰",
-      "value": 16
+      "name": "Viktor",
+      "value": 13
     },
     {
       "rank": 3,
-      "name": "Viktor",
+      "name": "🅾🅻🅶🅰",
       "value": 13
     },
     {
@@ -2261,21 +2267,16 @@
     },
     {
       "rank": 27,
-      "name": "Толян",
-      "value": 1
-    },
-    {
-      "rank": 28,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Saflander",
       "value": 1
     }
