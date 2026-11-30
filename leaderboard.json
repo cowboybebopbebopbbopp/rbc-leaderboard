@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:25:58+00:00",
+  "updated": "2026-11-30T22:25:58+00:00",
   "count": 313,
   "has_movement": true,
   "all": [
@@ -1910,12 +1910,12 @@
     },
     {
       "rank": 6,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 36
+      "name": "a l",
+      "value": 35
     },
     {
       "rank": 7,
-      "name": "a l",
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 35
     },
     {
@@ -1990,17 +1990,17 @@
     },
     {
       "rank": 22,
-      "name": "Vitaliy",
-      "value": 12
-    },
-    {
-      "rank": 23,
       "name": "Logrus",
       "value": 12
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Manis Love",
+      "value": 11
+    },
+    {
+      "rank": 24,
+      "name": "Vitaliy",
       "value": 11
     },
     {
