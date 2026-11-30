@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:25:58+00:00",
+  "updated": "2026-11-30T21:25:58+00:00",
   "count": 313,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1936,
+      "value": 1937,
       "move": 0
     },
     {
@@ -1896,7 +1896,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 52
+      "value": 53
     },
     {
       "rank": 4,
@@ -1985,13 +1985,13 @@
     },
     {
       "rank": 21,
-      "name": "Vitaliy",
+      "name": "Ponemonec",
       "value": 13
     },
     {
       "rank": 22,
-      "name": "Ponemonec",
-      "value": 13
+      "name": "Vitaliy",
+      "value": 12
     },
     {
       "rank": 23,
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 57
+      "value": 56
     },
     {
       "rank": 2,
@@ -2158,7 +2158,7 @@
     {
       "rank": 5,
       "name": "Archie",
-      "value": 7
+      "value": 8
     },
     {
       "rank": 6,
@@ -2202,17 +2202,17 @@
     },
     {
       "rank": 14,
-      "name": "Сергей",
-      "value": 3
-    },
-    {
-      "rank": 15,
       "name": "Charlie Shefelman",
       "value": 3
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Юрий",
+      "value": 2
+    },
+    {
+      "rank": 16,
+      "name": "Сергей",
       "value": 2
     },
     {
