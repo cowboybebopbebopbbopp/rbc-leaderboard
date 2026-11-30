@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T14:25:57+00:00",
+  "updated": "2026-11-30T15:25:57+00:00",
   "count": 312,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5980,
+      "value": 5981,
       "move": 0
     },
     {
@@ -419,15 +419,15 @@
     },
     {
       "rank": 70,
-      "name": "Bazylev Nickolai",
-      "value": 44,
-      "move": 0
+      "name": "Анастасия D",
+      "value": 45,
+      "move": 1
     },
     {
       "rank": 71,
-      "name": "Анастасия D",
+      "name": "Bazylev Nickolai",
       "value": 44,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 72,
@@ -1880,7 +1880,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 198
+      "value": 199
     },
     {
       "rank": 2,
@@ -1929,12 +1929,12 @@
     },
     {
       "rank": 11,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 22
+      "name": "Анастасия D",
+      "value": 23
     },
     {
       "rank": 12,
-      "name": "Анастасия D",
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 22
     },
     {
@@ -1959,12 +1959,12 @@
     },
     {
       "rank": 17,
-      "name": "ᴦоᴧод",
-      "value": 20
+      "name": "A.",
+      "value": 19
     },
     {
       "rank": 18,
-      "name": "A.",
+      "name": "ᴦоᴧод",
       "value": 19
     },
     {
@@ -2014,18 +2014,18 @@
     },
     {
       "rank": 28,
-      "name": "Князь Владимир С",
-      "value": 10
-    },
-    {
-      "rank": 29,
       "name": "Oleg Maksimov",
       "value": 10
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Igor",
       "value": 9
+    },
+    {
+      "rank": 30,
+      "name": "Князь Владимир С",
+      "value": 8
     },
     {
       "rank": 31,
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 56
+      "value": 55
     },
     {
       "rank": 2,
@@ -2156,17 +2156,17 @@
     },
     {
       "rank": 6,
-      "name": "Archie",
-      "value": 6
-    },
-    {
-      "rank": 7,
       "name": "Руслан Иванов",
       "value": 6
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "A.",
+      "value": 5
+    },
+    {
+      "rank": 8,
+      "name": "Archie",
       "value": 5
     },
     {
@@ -2207,17 +2207,17 @@
     {
       "rank": 16,
       "name": "Ponemonec",
-      "value": 3
+      "value": 2
     },
     {
       "rank": 17,
-      "name": "Алексей",
+      "name": "Sonic",
       "value": 2
     },
     {
       "rank": 18,
-      "name": "Sonic",
-      "value": 2
+      "name": "Алексей",
+      "value": 1
     },
     {
       "rank": 19,
@@ -2241,41 +2241,46 @@
     },
     {
       "rank": 23,
-      "name": "Petia Piatov",
+      "name": "Анастасия D",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "Олег",
+      "name": "Petia Piatov",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "lefkorosos",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Толян",
+      "name": "lefkorosos",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Никита Калинин",
+      "name": "Толян",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "Marina",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 30,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 31,
       "name": "Saflander",
       "value": 1
     }
