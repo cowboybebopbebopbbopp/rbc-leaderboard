@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T02:25:56+00:00",
-  "count": 311,
+  "updated": "2026-11-30T03:25:56+00:00",
+  "count": 312,
   "has_movement": true,
   "all": [
     {
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 2003,
+      "value": 2006,
       "move": 0
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 379,
+      "value": 380,
       "move": 0
     },
     {
@@ -521,15 +521,15 @@
     },
     {
       "rank": 87,
-      "name": "ilya Kalashnikov",
-      "value": 23,
-      "move": 0
+      "name": "lefkorosos",
+      "value": 24,
+      "move": 1
     },
     {
       "rank": 88,
-      "name": "lefkorosos",
+      "name": "ilya Kalashnikov",
       "value": 23,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 89,
@@ -1865,9 +1865,15 @@
     },
     {
       "rank": 311,
+      "name": "Hаcтoящeé B Пpöфıле",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 312,
       "name": "vitaliy",
       "value": 0,
-      "move": 0
+      "move": -1
     }
   ],
   "month": [
@@ -1879,7 +1885,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 80
+      "value": 83
     },
     {
       "rank": 3,
@@ -1933,12 +1939,12 @@
     },
     {
       "rank": 13,
-      "name": "iDiklonius",
-      "value": 21
+      "name": "@wavesscalper",
+      "value": 22
     },
     {
       "rank": 14,
-      "name": "@wavesscalper",
+      "name": "iDiklonius",
       "value": 21
     },
     {
@@ -2028,27 +2034,27 @@
     },
     {
       "rank": 32,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 8
     },
     {
       "rank": 33,
+      "name": "Sonic",
+      "value": 8
+    },
+    {
+      "rank": 34,
       "name": "Алексей",
       "value": 7
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Сергей",
       "value": 7
     },
     {
-      "rank": 35,
-      "name": "t.me/hapexoᚾK1T",
-      "value": 7
-    },
-    {
       "rank": 36,
-      "name": "lefkorosos",
+      "name": "t.me/hapexoᚾK1T",
       "value": 7
     },
     {
@@ -2131,7 +2137,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 13
+      "value": 16
     },
     {
       "rank": 3,
@@ -2150,12 +2156,12 @@
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
-      "value": 6
+      "name": "@wavesscalper",
+      "value": 7
     },
     {
       "rank": 7,
-      "name": "@wavesscalper",
+      "name": "Руслан Иванов",
       "value": 6
     },
     {
@@ -2220,42 +2226,42 @@
     },
     {
       "rank": 20,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 2
     },
     {
       "rank": 21,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 22,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 26,
-      "name": "❤️",
-      "value": 1
-    },
-    {
       "rank": 27,
-      "name": "lefkorosos",
+      "name": "❤️",
       "value": 1
     },
     {
