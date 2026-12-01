@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:26:01+00:00",
+  "updated": "2026-12-01T14:26:01+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1939,
+      "value": 1941,
       "move": 0
     },
     {
@@ -1908,7 +1908,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 53
+      "value": 55
     },
     {
       "rank": 4,
@@ -2165,7 +2165,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 10
+      "value": 12
     },
     {
       "rank": 5,
