@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:26:01+00:00",
+  "updated": "2026-12-01T15:26:01+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
@@ -24,19 +24,19 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1941,
+      "value": 1942,
       "move": 0
     },
     {
       "rank": 5,
       "name": "Aся",
-      "value": 1842,
+      "value": 1843,
       "move": 0
     },
     {
       "rank": 6,
       "name": "a l",
-      "value": 1384,
+      "value": 1385,
       "move": 0
     },
     {
@@ -240,7 +240,7 @@
     {
       "rank": 40,
       "name": "Серхио Ле'Трас",
-      "value": 131,
+      "value": 132,
       "move": 0
     },
     {
@@ -509,21 +509,21 @@
     },
     {
       "rank": 85,
-      "name": "Константин",
-      "value": 25,
-      "move": 0
+      "name": "Petia Piatov",
+      "value": 26,
+      "move": 1
     },
     {
       "rank": 86,
-      "name": "lefkorosos",
+      "name": "Константин",
       "value": 25,
-      "move": 2
+      "move": -1
     },
     {
       "rank": 87,
-      "name": "Petia Piatov",
+      "name": "lefkorosos",
       "value": 25,
-      "move": -1
+      "move": 1
     },
     {
       "rank": 88,
@@ -1908,7 +1908,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 55
+      "value": 56
     },
     {
       "rank": 4,
@@ -1923,7 +1923,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 35
+      "value": 36
     },
     {
       "rank": 7,
@@ -1933,12 +1933,12 @@
     {
       "rank": 8,
       "name": "Серхио Ле'Трас",
-      "value": 33
+      "value": 34
     },
     {
       "rank": 9,
       "name": "Aся",
-      "value": 31
+      "value": 32
     },
     {
       "rank": 10,
@@ -2112,37 +2112,37 @@
     },
     {
       "rank": 44,
-      "name": "Mikhail",
+      "name": "Petia Piatov",
       "value": 4
     },
     {
       "rank": 45,
-      "name": "M",
+      "name": "Mikhail",
       "value": 4
     },
     {
       "rank": 46,
+      "name": "M",
+      "value": 4
+    },
+    {
+      "rank": 47,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "MEMBER.",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 49,
-      "name": "Vlad",
-      "value": 3
-    },
-    {
       "rank": 50,
-      "name": "Petia Piatov",
+      "name": "Vlad",
       "value": 3
     }
   ],
@@ -2165,7 +2165,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 12
+      "value": 13
     },
     {
       "rank": 5,
@@ -2189,23 +2189,23 @@
     },
     {
       "rank": 9,
-      "name": "iDiklonius",
+      "name": "Aся",
       "value": 5
     },
     {
       "rank": 10,
-      "name": "Aся",
-      "value": 4
+      "name": "iDiklonius",
+      "value": 5
     },
     {
       "rank": 11,
-      "name": "Don Michele Corleone",
+      "name": "a l",
       "value": 4
     },
     {
       "rank": 12,
-      "name": "a l",
-      "value": 3
+      "name": "Don Michele Corleone",
+      "value": 4
     },
     {
       "rank": 13,
@@ -2229,52 +2229,52 @@
     },
     {
       "rank": 17,
-      "name": "Сергей",
+      "name": "Серхио Ле'Трас",
       "value": 2
     },
     {
       "rank": 18,
-      "name": "Князь Владимир С",
+      "name": "Сергей",
       "value": 2
     },
     {
       "rank": 19,
-      "name": "lefkorosos",
+      "name": "Князь Владимир С",
       "value": 2
     },
     {
       "rank": 20,
-      "name": "Ponemonec",
+      "name": "Petia Piatov",
       "value": 2
     },
     {
       "rank": 21,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 2
     },
     {
       "rank": 22,
+      "name": "Ponemonec",
+      "value": 2
+    },
+    {
+      "rank": 23,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 24,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 24,
-      "name": "Серхио Ле'Трас",
-      "value": 1
-    },
-    {
-      "rank": 25,
-      "name": "Анастасия D",
-      "value": 1
-    },
-    {
       "rank": 26,
-      "name": "Petia Piatov",
+      "name": "Анастасия D",
       "value": 1
     },
     {
