@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:25:59+00:00",
+  "updated": "2026-12-01T08:26:00+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
@@ -1898,7 +1898,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 207
+      "value": 206
     },
     {
       "rank": 2,
@@ -2042,27 +2042,27 @@
     },
     {
       "rank": 30,
-      "name": "Igor",
-      "value": 8
-    },
-    {
-      "rank": 31,
       "name": "L G",
       "value": 8
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Алексей",
       "value": 8
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Sonic",
       "value": 8
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Алексей",
+      "value": 7
+    },
+    {
+      "rank": 34,
+      "name": "Igor",
       "value": 7
     },
     {
@@ -2092,12 +2092,12 @@
     },
     {
       "rank": 40,
-      "name": "t.me/hapexoᚾK1T",
-      "value": 6
+      "name": "Сергей Л",
+      "value": 5
     },
     {
       "rank": 41,
-      "name": "Сергей Л",
+      "name": "t.me/hapexoᚾK1T",
       "value": 5
     },
     {
