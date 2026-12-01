@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T03:25:59+00:00",
-  "count": 313,
+  "updated": "2026-12-01T04:25:59+00:00",
+  "count": 315,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5986,
+      "value": 5987,
       "move": 0
     },
     {
@@ -1877,16 +1877,28 @@
     },
     {
       "rank": 313,
+      "name": "Леонид",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 314,
+      "name": "Mary Andrews",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 315,
       "name": "vitaliy",
       "value": 0,
-      "move": -2
+      "move": -4
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 204
+      "value": 205
     },
     {
       "rank": 2,
@@ -2095,23 +2107,23 @@
     },
     {
       "rank": 43,
-      "name": "Borz",
-      "value": 4
-    },
-    {
-      "rank": 44,
       "name": "AK",
       "value": 4
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Mikhail",
       "value": 4
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "M",
       "value": 4
+    },
+    {
+      "rank": 46,
+      "name": "Borz",
+      "value": 3
     },
     {
       "rank": 47,
@@ -2138,7 +2150,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 57
+      "value": 58
     },
     {
       "rank": 2,
