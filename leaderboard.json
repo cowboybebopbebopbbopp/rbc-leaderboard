@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T09:26:00+00:00",
+  "updated": "2026-12-01T10:26:00+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5990,
+      "value": 5992,
       "move": 0
     },
     {
@@ -30,7 +30,7 @@
     {
       "rank": 5,
       "name": "Aся",
-      "value": 1841,
+      "value": 1842,
       "move": 0
     },
     {
@@ -372,7 +372,7 @@
     {
       "rank": 62,
       "name": "A.",
-      "value": 64,
+      "value": 65,
       "move": 0
     },
     {
@@ -1898,7 +1898,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 207
+      "value": 209
     },
     {
       "rank": 2,
@@ -1938,7 +1938,7 @@
     {
       "rank": 9,
       "name": "Aся",
-      "value": 30
+      "value": 31
     },
     {
       "rank": 10,
@@ -1972,13 +1972,13 @@
     },
     {
       "rank": 16,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "A.",
       "value": 20
     },
     {
       "rank": 17,
-      "name": "A.",
-      "value": 19
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 20
     },
     {
       "rank": 18,
@@ -2022,22 +2022,22 @@
     },
     {
       "rank": 26,
-      "name": ".",
-      "value": 10
-    },
-    {
-      "rank": 27,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "lefkorosos",
       "value": 9
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Oleg Maksimov",
+      "value": 9
+    },
+    {
+      "rank": 29,
+      "name": ".",
       "value": 9
     },
     {
@@ -2150,7 +2150,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 57
+      "value": 58
     },
     {
       "rank": 2,
@@ -2179,13 +2179,13 @@
     },
     {
       "rank": 7,
-      "name": "Руслан Иванов",
+      "name": "A.",
       "value": 6
     },
     {
       "rank": 8,
-      "name": "A.",
-      "value": 5
+      "name": "Руслан Иванов",
+      "value": 6
     },
     {
       "rank": 9,
@@ -2194,17 +2194,17 @@
     },
     {
       "rank": 10,
-      "name": "Don Michele Corleone",
+      "name": "Aся",
       "value": 4
     },
     {
       "rank": 11,
-      "name": "a l",
-      "value": 3
+      "name": "Don Michele Corleone",
+      "value": 4
     },
     {
       "rank": 12,
-      "name": "Aся",
+      "name": "a l",
       "value": 3
     },
     {
