@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:25:59+00:00",
+  "updated": "2026-12-01T05:25:59+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
@@ -156,7 +156,7 @@
     {
       "rank": 26,
       "name": "Manis Love",
-      "value": 225,
+      "value": 226,
       "move": 0
     },
     {
@@ -2002,13 +2002,13 @@
     },
     {
       "rank": 22,
-      "name": "Logrus",
+      "name": "Manis Love",
       "value": 12
     },
     {
       "rank": 23,
-      "name": "Manis Love",
-      "value": 11
+      "name": "Logrus",
+      "value": 12
     },
     {
       "rank": 24,
@@ -2122,27 +2122,27 @@
     },
     {
       "rank": 46,
-      "name": "Borz",
-      "value": 3
-    },
-    {
-      "rank": 47,
       "name": "MEMBER.",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Petia Piatov",
+      "value": 3
+    },
+    {
+      "rank": 50,
+      "name": "Bazylev Nickolai",
       "value": 3
     }
   ],
@@ -2249,51 +2249,56 @@
     },
     {
       "rank": 21,
-      "name": "Sem TS",
+      "name": "Manis Love",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Серхио Ле'Трас",
+      "name": "Sem TS",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "Анастасия D",
+      "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "Petia Piatov",
+      "name": "Анастасия D",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "Олег",
+      "name": "Petia Piatov",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Никита Калинин",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "M",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "Marina",
+      "name": "M",
       "value": 1
     },
     {
       "rank": 30,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 31,
       "name": "Saflander",
       "value": 1
     }
