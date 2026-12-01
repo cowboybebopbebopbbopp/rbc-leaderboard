@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:25:59+00:00",
+  "updated": "2026-12-01T03:25:59+00:00",
   "count": 313,
   "has_movement": true,
   "all": [
@@ -1891,12 +1891,12 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 84
+      "value": 82
     },
     {
       "rank": 3,
       "name": "Archie",
-      "value": 53
+      "value": 52
     },
     {
       "rank": 4,
@@ -2025,17 +2025,17 @@
     },
     {
       "rank": 29,
-      "name": "Oleg Maksimov",
-      "value": 10
-    },
-    {
-      "rank": 30,
       "name": "Igor",
       "value": 9
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "lefkorosos",
+      "value": 9
+    },
+    {
+      "rank": 31,
+      "name": "Oleg Maksimov",
       "value": 9
     },
     {
