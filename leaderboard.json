@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T17:26:01+00:00",
-  "count": 315,
+  "updated": "2026-12-01T18:26:02+00:00",
+  "count": 316,
   "has_movement": true,
   "all": [
     {
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 2010,
+      "value": 2011,
       "move": 0
     },
     {
@@ -186,7 +186,7 @@
     {
       "rank": 31,
       "name": "Юрий",
-      "value": 167,
+      "value": 168,
       "move": 0
     },
     {
@@ -216,7 +216,7 @@
     {
       "rank": 36,
       "name": "Руслан Иванов",
-      "value": 148,
+      "value": 149,
       "move": 2
     },
     {
@@ -1889,9 +1889,15 @@
     },
     {
       "rank": 315,
+      "name": "Alex Popov",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 316,
       "name": "vitaliy",
       "value": 0,
-      "move": -4
+      "move": -5
     }
   ],
   "month": [
@@ -1903,7 +1909,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 84
+      "value": 85
     },
     {
       "rank": 3,
@@ -1913,7 +1919,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 43
+      "value": 44
     },
     {
       "rank": 5,
@@ -1973,7 +1979,7 @@
     {
       "rank": 16,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 17,
@@ -2102,23 +2108,23 @@
     },
     {
       "rank": 42,
-      "name": "AK",
+      "name": "Юрий",
       "value": 4
     },
     {
       "rank": 43,
-      "name": "Petia Piatov",
+      "name": "AK",
       "value": 4
     },
     {
       "rank": 44,
-      "name": "Mikhail",
+      "name": "Petia Piatov",
       "value": 4
     },
     {
       "rank": 45,
-      "name": "Юрий",
-      "value": 3
+      "name": "Mikhail",
+      "value": 4
     },
     {
       "rank": 46,
@@ -2155,7 +2161,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 17
+      "value": 18
     },
     {
       "rank": 3,
@@ -2174,17 +2180,17 @@
     },
     {
       "rank": 6,
-      "name": "@wavesscalper",
+      "name": "Руслан Иванов",
       "value": 7
     },
     {
       "rank": 7,
-      "name": "A.",
-      "value": 6
+      "name": "@wavesscalper",
+      "value": 7
     },
     {
       "rank": 8,
-      "name": "Руслан Иванов",
+      "name": "A.",
       "value": 6
     },
     {
@@ -2204,13 +2210,13 @@
     },
     {
       "rank": 12,
-      "name": "Don Michele Corleone",
+      "name": "Юрий",
       "value": 4
     },
     {
       "rank": 13,
-      "name": "Юрий",
-      "value": 3
+      "name": "Don Michele Corleone",
+      "value": 4
     },
     {
       "rank": 14,
