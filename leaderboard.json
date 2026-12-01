@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:26:00+00:00",
+  "updated": "2026-12-01T13:26:01+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
@@ -186,7 +186,7 @@
     {
       "rank": 31,
       "name": "Юрий",
-      "value": 166,
+      "value": 167,
       "move": 0
     },
     {
@@ -2122,27 +2122,27 @@
     },
     {
       "rank": 46,
-      "name": "MEMBER.",
+      "name": "Юрий",
       "value": 3
     },
     {
       "rank": 47,
-      "name": "Андрей",
+      "name": "MEMBER.",
       "value": 3
     },
     {
       "rank": 48,
-      "name": "Vlad",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 49,
-      "name": "Petia Piatov",
+      "name": "Vlad",
       "value": 3
     },
     {
       "rank": 50,
-      "name": "Bazylev Nickolai",
+      "name": "Petia Piatov",
       "value": 3
     }
   ],
@@ -2209,23 +2209,23 @@
     },
     {
       "rank": 13,
-      "name": "PiratesOfMining",
+      "name": "Юрий",
       "value": 3
     },
     {
       "rank": 14,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 3
     },
     {
       "rank": 15,
-      "name": "Charlie Shefelman",
+      "name": "L G",
       "value": 3
     },
     {
       "rank": 16,
-      "name": "Юрий",
-      "value": 2
+      "name": "Charlie Shefelman",
+      "value": 3
     },
     {
       "rank": 17,
