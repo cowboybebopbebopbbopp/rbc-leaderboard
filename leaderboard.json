@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:25:59+00:00",
+  "updated": "2026-12-01T06:25:59+00:00",
   "count": 315,
   "has_movement": true,
   "all": [
@@ -1903,7 +1903,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 82
+      "value": 81
     },
     {
       "rank": 3,
@@ -2027,28 +2027,28 @@
     },
     {
       "rank": 27,
-      "name": "L G",
-      "value": 10
-    },
-    {
-      "rank": 28,
       "name": "Князь Владимир С",
       "value": 10
     },
     {
-      "rank": 29,
-      "name": "Igor",
+      "rank": 28,
+      "name": "L G",
       "value": 9
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "lefkorosos",
       "value": 9
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Oleg Maksimov",
       "value": 9
+    },
+    {
+      "rank": 31,
+      "name": "Igor",
+      "value": 8
     },
     {
       "rank": 32,
@@ -2150,7 +2150,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 58
+      "value": 57
     },
     {
       "rank": 2,
@@ -2295,11 +2295,6 @@
     {
       "rank": 30,
       "name": "Marina",
-      "value": 1
-    },
-    {
-      "rank": 31,
-      "name": "Saflander",
       "value": 1
     }
   ]
