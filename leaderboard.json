@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:26:03+00:00",
+  "updated": "2026-12-02T03:26:03+00:00",
   "count": 318,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1386,
+      "value": 1387,
       "move": 0
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 380,
+      "value": 382,
       "move": 0
     },
     {
@@ -1935,13 +1935,13 @@
     },
     {
       "rank": 5,
-      "name": "SPM",
+      "name": "a l",
       "value": 38
     },
     {
       "rank": 6,
-      "name": "a l",
-      "value": 37
+      "name": "SPM",
+      "value": 38
     },
     {
       "rank": 7,
@@ -1965,17 +1965,17 @@
     },
     {
       "rank": 11,
+      "name": "@wavesscalper",
+      "value": 24
+    },
+    {
+      "rank": 12,
       "name": "Анастасия D",
       "value": 23
     },
     {
-      "rank": 12,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 22
-    },
-    {
       "rank": 13,
-      "name": "@wavesscalper",
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 22
     },
     {
@@ -2187,33 +2187,33 @@
     },
     {
       "rank": 5,
+      "name": "@wavesscalper",
+      "value": 9
+    },
+    {
+      "rank": 6,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Руслан Иванов",
       "value": 8
     },
     {
-      "rank": 7,
-      "name": "@wavesscalper",
-      "value": 7
-    },
-    {
       "rank": 8,
-      "name": "A.",
+      "name": "a l",
       "value": 6
     },
     {
       "rank": 9,
-      "name": "Aся",
+      "name": "A.",
       "value": 6
     },
     {
       "rank": 10,
-      "name": "a l",
-      "value": 5
+      "name": "Aся",
+      "value": 6
     },
     {
       "rank": 11,
