@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T05:26:04+00:00",
+  "updated": "2026-12-02T06:26:04+00:00",
   "count": 318,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 5998,
+      "value": 5999,
       "move": 0
     },
     {
@@ -1916,7 +1916,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 215
+      "value": 216
     },
     {
       "rank": 2,
@@ -2005,13 +2005,13 @@
     },
     {
       "rank": 19,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Charlie Shefelman",
       "value": 14
     },
     {
       "rank": 20,
-      "name": "Charlie Shefelman",
-      "value": 14
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 13
     },
     {
       "rank": 21,
@@ -2100,43 +2100,43 @@
     },
     {
       "rank": 38,
-      "name": "Igor",
-      "value": 5
-    },
-    {
-      "rank": 39,
       "name": "Сергей Л",
       "value": 5
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "t.me/hapexoᚾK1T",
       "value": 5
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Olga Goncharova",
       "value": 5
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Юрий",
       "value": 4
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "AK",
       "value": 4
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Mikhail",
       "value": 4
+    },
+    {
+      "rank": 45,
+      "name": "Igor",
+      "value": 3
     },
     {
       "rank": 46,
@@ -2168,7 +2168,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 64
+      "value": 65
     },
     {
       "rank": 2,
