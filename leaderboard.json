@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T19:33:33+00:00",
+  "updated": "2026-12-02T20:33:39+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -1937,7 +1937,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 46
+      "value": 45
     },
     {
       "rank": 5,
@@ -1981,18 +1981,18 @@
     },
     {
       "rank": 13,
-      "name": "iDiklonius",
-      "value": 23
-    },
-    {
-      "rank": 14,
       "name": "Viktor",
       "value": 22
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 22
+    },
+    {
+      "rank": 15,
+      "name": "iDiklonius",
+      "value": 20
     },
     {
       "rank": 16,
@@ -2213,28 +2213,28 @@
     },
     {
       "rank": 9,
-      "name": "Viktor",
-      "value": 6
-    },
-    {
-      "rank": 10,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Aся",
       "value": 6
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "L G",
       "value": 6
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Ponemonec",
       "value": 6
+    },
+    {
+      "rank": 13,
+      "name": "Viktor",
+      "value": 5
     },
     {
       "rank": 14,
