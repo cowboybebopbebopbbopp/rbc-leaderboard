@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:00:15+00:00",
+  "updated": "2026-12-02T09:26:04+00:00",
   "count": 318,
   "has_movement": true,
   "all": [
@@ -497,15 +497,15 @@
     },
     {
       "rank": 83,
-      "name": "Don Michele Corleone",
-      "value": 27,
-      "move": 0
+      "name": "Ponemonec",
+      "value": 28,
+      "move": 1
     },
     {
       "rank": 84,
-      "name": "Ponemonec",
+      "name": "Don Michele Corleone",
       "value": 27,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 85,
@@ -2010,12 +2010,12 @@
     },
     {
       "rank": 20,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 13
+      "name": "Ponemonec",
+      "value": 14
     },
     {
       "rank": 21,
-      "name": "Ponemonec",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 13
     },
     {
@@ -2110,57 +2110,57 @@
     },
     {
       "rank": 40,
-      "name": "Olga Goncharova",
-      "value": 5
-    },
-    {
-      "rank": 41,
       "name": "Юрий",
       "value": 4
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "AK",
       "value": 4
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Mikhail",
       "value": 4
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Igor",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "MEMBER.",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "LlirikMK",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Bazylev Nickolai",
+      "value": 3
+    },
+    {
+      "rank": 50,
+      "name": "M",
       "value": 3
     }
   ],
@@ -2247,32 +2247,32 @@
     },
     {
       "rank": 17,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 18,
       "name": "Серхио Ле'Трас",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Сергей",
       "value": 2
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Князь Владимир С",
       "value": 2
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Petia Piatov",
       "value": 2
     },
     {
-      "rank": 21,
-      "name": "lefkorosos",
-      "value": 2
-    },
-    {
       "rank": 22,
-      "name": "Ponemonec",
+      "name": "lefkorosos",
       "value": 2
     },
     {
