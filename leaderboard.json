@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T14:32:59+00:00",
-  "count": 318,
+  "updated": "2026-12-02T15:33:06+00:00",
+  "count": 319,
   "has_movement": true,
   "all": [
     {
@@ -102,7 +102,7 @@
     {
       "rank": 17,
       "name": "iDiklonius",
-      "value": 505,
+      "value": 506,
       "move": 0
     },
     {
@@ -1907,9 +1907,15 @@
     },
     {
       "rank": 318,
+      "name": "Кустик",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 319,
       "name": "vitaliy",
       "value": 0,
-      "move": -5
+      "move": -6
     }
   ],
   "month": [
@@ -1975,17 +1981,17 @@
     },
     {
       "rank": 13,
+      "name": "iDiklonius",
+      "value": 23
+    },
+    {
+      "rank": 14,
       "name": "Viktor",
       "value": 22
     },
     {
-      "rank": 14,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 22
-    },
-    {
       "rank": 15,
-      "name": "iDiklonius",
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 22
     },
     {
@@ -2173,17 +2179,17 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 18
+      "value": 15
     },
     {
       "rank": 3,
-      "name": "Viktor",
-      "value": 14
+      "name": "Archie",
+      "value": 13
     },
     {
       "rank": 4,
-      "name": "Archie",
-      "value": 13
+      "name": "Viktor",
+      "value": 10
     },
     {
       "rank": 5,
@@ -2202,12 +2208,12 @@
     },
     {
       "rank": 8,
-      "name": "a l",
-      "value": 7
+      "name": "iDiklonius",
+      "value": 8
     },
     {
       "rank": 9,
-      "name": "iDiklonius",
+      "name": "a l",
       "value": 7
     },
     {
