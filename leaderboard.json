@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:33:12+00:00",
+  "updated": "2026-12-02T17:33:19+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1942,
+      "value": 1944,
       "move": 0
     },
     {
@@ -66,7 +66,7 @@
     {
       "rank": 11,
       "name": "L G",
-      "value": 756,
+      "value": 757,
       "move": 0
     },
     {
@@ -1932,7 +1932,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 56
+      "value": 57
     },
     {
       "rank": 4,
@@ -1962,7 +1962,7 @@
     {
       "rank": 9,
       "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 33
+      "value": 32
     },
     {
       "rank": 10,
@@ -2001,17 +2001,17 @@
     },
     {
       "rank": 17,
-      "name": "Синдбад Мореход",
-      "value": 15
-    },
-    {
-      "rank": 18,
       "name": "Ponemonec",
       "value": 15
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Charlie Shefelman",
+      "value": 14
+    },
+    {
+      "rank": 19,
+      "name": "Синдбад Мореход",
       "value": 14
     },
     {
@@ -2037,7 +2037,7 @@
     {
       "rank": 24,
       "name": "L G",
-      "value": 10
+      "value": 11
     },
     {
       "rank": 25,
@@ -2136,38 +2136,38 @@
     },
     {
       "rank": 44,
-      "name": "Igor",
-      "value": 3
-    },
-    {
-      "rank": 45,
       "name": "MEMBER.",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "LlirikMK",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Bazylev Nickolai",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "M",
       "value": 3
+    },
+    {
+      "rank": 50,
+      "name": "Igor",
+      "value": 2
     }
   ],
   "week": [
@@ -2178,13 +2178,13 @@
     },
     {
       "rank": 2,
-      "name": "🅾🅻🅶🅰",
+      "name": "Archie",
       "value": 15
     },
     {
       "rank": 3,
-      "name": "Archie",
-      "value": 13
+      "name": "🅾🅻🅶🅰",
+      "value": 14
     },
     {
       "rank": 4,
@@ -2193,13 +2193,13 @@
     },
     {
       "rank": 5,
-      "name": "Viktor",
+      "name": "@wavesscalper",
       "value": 9
     },
     {
       "rank": 6,
-      "name": "@wavesscalper",
-      "value": 9
+      "name": "Viktor",
+      "value": 8
     },
     {
       "rank": 7,
@@ -2229,7 +2229,7 @@
     {
       "rank": 12,
       "name": "L G",
-      "value": 5
+      "value": 6
     },
     {
       "rank": 13,
