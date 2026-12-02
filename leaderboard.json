@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T04:26:03+00:00",
+  "updated": "2026-12-02T05:26:04+00:00",
   "count": 318,
   "has_movement": true,
   "all": [
@@ -563,15 +563,15 @@
     },
     {
       "rank": 94,
-      "name": "Максим",
-      "value": 20,
-      "move": 0
+      "name": "Logrus",
+      "value": 21,
+      "move": 1
     },
     {
       "rank": 95,
-      "name": "Logrus",
+      "name": "Максим",
       "value": 20,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 96,
@@ -1931,7 +1931,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 45
+      "value": 44
     },
     {
       "rank": 5,
@@ -2026,7 +2026,7 @@
     {
       "rank": 23,
       "name": "Logrus",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 24,
@@ -2292,41 +2292,46 @@
     },
     {
       "rank": 26,
-      "name": "Анастасия D",
+      "name": "Logrus",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Alex Popov",
+      "name": "Анастасия D",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Олег",
+      "name": "Alex Popov",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 30,
-      "name": "Синдбад Мореход",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 31,
-      "name": "Никита Калинин",
+      "name": "Синдбад Мореход",
       "value": 1
     },
     {
       "rank": 32,
-      "name": "M",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 33,
+      "name": "M",
+      "value": 1
+    },
+    {
+      "rank": 34,
       "name": "Marina",
       "value": 1
     }
