@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:26:03+00:00",
+  "updated": "2026-12-02T00:26:03+00:00",
   "count": 318,
   "has_movement": true,
   "all": [
@@ -211,7 +211,7 @@
       "rank": 35,
       "name": "Руслан Иванов",
       "value": 150,
-      "move": 3
+      "move": 1
     },
     {
       "rank": 36,
@@ -223,13 +223,13 @@
       "rank": 37,
       "name": "R",
       "value": 148,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 38,
       "name": "Александр",
       "value": 147,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 39,
@@ -421,13 +421,13 @@
       "rank": 70,
       "name": "Анастасия D",
       "value": 45,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 71,
       "name": "Bazylev Nickolai",
       "value": 44,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 72,
@@ -511,7 +511,7 @@
       "rank": 85,
       "name": "Petia Piatov",
       "value": 26,
-      "move": 1
+      "move": 2
     },
     {
       "rank": 86,
@@ -523,13 +523,13 @@
       "rank": 87,
       "name": "lefkorosos",
       "value": 25,
-      "move": 1
+      "move": -1
     },
     {
       "rank": 88,
       "name": "ilya Kalashnikov",
       "value": 23,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 89,
@@ -673,13 +673,13 @@
       "rank": 112,
       "name": "Олег",
       "value": 12,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 113,
       "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
       "value": 12,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 114,
@@ -829,31 +829,31 @@
       "rank": 138,
       "name": "M",
       "value": 6,
-      "move": 4
+      "move": 0
     },
     {
       "rank": 139,
       "name": "Капибара",
       "value": 5,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 140,
       "name": "Станислав Баев",
       "value": 5,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 141,
       "name": "Renat 🇷🇺🏴‍☠️",
       "value": 5,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 142,
       "name": "🌝",
       "value": 5,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 143,
@@ -1027,163 +1027,163 @@
       "rank": 171,
       "name": "Sem TS",
       "value": 3,
-      "move": 26
+      "move": 0
     },
     {
       "rank": 172,
       "name": "МС💬💪",
       "value": 3,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 173,
       "name": "Сергей Фролов",
       "value": 3,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 174,
       "name": "Роман Земнухов | Ведущий",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 175,
       "name": "Juli Julia",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 176,
       "name": "ШКИПЕР #MCS",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 177,
       "name": "Валерия Sweetandflow",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 178,
       "name": "Lubo",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 179,
       "name": "Kirill Soppa",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 180,
       "name": "dg",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 181,
       "name": "Юрий",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 182,
       "name": "Arewoe",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 183,
       "name": "Мон Ами",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 184,
       "name": "Ольга",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 185,
       "name": "Jeffrey",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 186,
       "name": "А В",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 187,
       "name": "Nikita",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 188,
       "name": "Дмитрий",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 189,
       "name": "Alissa Her",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 190,
       "name": "Y. Yastrebov",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 191,
       "name": "Petr Vasenkov",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 192,
       "name": "Артемий Жданов",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 193,
       "name": "Олег Галицин",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 194,
       "name": "Andrey Tukhkanen",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 195,
       "name": "P!xel.Cat",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 196,
       "name": "FiveFingers",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 197,
       "name": "rozor",
       "value": 2,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 198,
@@ -1873,13 +1873,13 @@
       "rank": 312,
       "name": "Hаcтoящeé B Пpöфıле",
       "value": 1,
-      "move": null
+      "move": -1
     },
     {
       "rank": 313,
       "name": "Роман",
       "value": 1,
-      "move": null
+      "move": -1
     },
     {
       "rank": 314,
@@ -1909,7 +1909,7 @@
       "rank": 318,
       "name": "vitaliy",
       "value": 0,
-      "move": -7
+      "move": -5
     }
   ],
   "month": [
