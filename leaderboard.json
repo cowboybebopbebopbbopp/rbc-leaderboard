@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:26:04+00:00",
+  "updated": "2026-12-02T10:26:04+00:00",
   "count": 318,
   "has_movement": true,
   "all": [
@@ -210,7 +210,7 @@
     {
       "rank": 35,
       "name": "Руслан Иванов",
-      "value": 151,
+      "value": 152,
       "move": 1
     },
     {
@@ -498,7 +498,7 @@
     {
       "rank": 83,
       "name": "Ponemonec",
-      "value": 28,
+      "value": 29,
       "move": 1
     },
     {
@@ -1931,12 +1931,12 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 45
+      "value": 46
     },
     {
       "rank": 5,
       "name": "a l",
-      "value": 38
+      "value": 37
     },
     {
       "rank": 6,
@@ -2005,12 +2005,12 @@
     },
     {
       "rank": 19,
-      "name": "Charlie Shefelman",
-      "value": 14
+      "name": "Ponemonec",
+      "value": 15
     },
     {
       "rank": 20,
-      "name": "Ponemonec",
+      "name": "Charlie Shefelman",
       "value": 14
     },
     {
@@ -2188,7 +2188,7 @@
     {
       "rank": 5,
       "name": "Руслан Иванов",
-      "value": 9
+      "value": 10
     },
     {
       "rank": 6,
@@ -2227,27 +2227,27 @@
     },
     {
       "rank": 13,
-      "name": "Don Michele Corleone",
+      "name": "Ponemonec",
       "value": 4
     },
     {
       "rank": 14,
+      "name": "Don Michele Corleone",
+      "value": 4
+    },
+    {
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 3
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "L G",
       "value": 3
     },
     {
-      "rank": 16,
-      "name": "Charlie Shefelman",
-      "value": 3
-    },
-    {
       "rank": 17,
-      "name": "Ponemonec",
+      "name": "Charlie Shefelman",
       "value": 3
     },
     {
