@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T13:35:29+00:00",
+  "updated": "2026-12-03T14:35:36+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6008,
+      "value": 6011,
       "move": 0
     },
     {
@@ -36,13 +36,13 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1390,
+      "value": 1391,
       "move": 0
     },
     {
       "rank": 7,
       "name": "Viktor",
-      "value": 1057,
+      "value": 1058,
       "move": 0
     },
     {
@@ -66,7 +66,7 @@
     {
       "rank": 11,
       "name": "L G",
-      "value": 757,
+      "value": 758,
       "move": 0
     },
     {
@@ -96,7 +96,7 @@
     {
       "rank": 16,
       "name": "Eugene",
-      "value": 559,
+      "value": 560,
       "move": 0
     },
     {
@@ -210,7 +210,7 @@
     {
       "rank": 35,
       "name": "Руслан Иванов",
-      "value": 153,
+      "value": 154,
       "move": 0
     },
     {
@@ -294,7 +294,7 @@
     {
       "rank": 49,
       "name": "terminal lucidity",
-      "value": 105,
+      "value": 107,
       "move": 0
     },
     {
@@ -1922,7 +1922,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 219
+      "value": 221
     },
     {
       "rank": 2,
@@ -1937,12 +1937,12 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 44
+      "value": 45
     },
     {
       "rank": 5,
       "name": "a l",
-      "value": 39
+      "value": 40
     },
     {
       "rank": 6,
@@ -1971,13 +1971,13 @@
     },
     {
       "rank": 11,
-      "name": "@wavesscalper",
+      "name": "Viktor",
       "value": 24
     },
     {
       "rank": 12,
-      "name": "Viktor",
-      "value": 23
+      "name": "@wavesscalper",
+      "value": 24
     },
     {
       "rank": 13,
@@ -2011,22 +2011,22 @@
     },
     {
       "rank": 19,
-      "name": "Синдбад Мореход",
-      "value": 14
-    },
-    {
-      "rank": 20,
       "name": "Manis Love",
       "value": 13
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 13
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Vitaliy",
+      "value": 12
+    },
+    {
+      "rank": 22,
+      "name": "L G",
       "value": 12
     },
     {
@@ -2041,17 +2041,17 @@
     },
     {
       "rank": 25,
-      "name": "L G",
-      "value": 11
-    },
-    {
-      "rank": 26,
       "name": "Don Michele Corleone",
       "value": 11
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Князь Владимир С",
+      "value": 10
+    },
+    {
+      "rank": 27,
+      "name": "Синдбад Мореход",
       "value": 10
     },
     {
@@ -2116,23 +2116,23 @@
     },
     {
       "rank": 40,
-      "name": "AK",
+      "name": "Eugene",
       "value": 4
     },
     {
       "rank": 41,
-      "name": "Petia Piatov",
+      "name": "AK",
       "value": 4
     },
     {
       "rank": 42,
-      "name": "Mikhail",
+      "name": "Petia Piatov",
       "value": 4
     },
     {
       "rank": 43,
-      "name": "Eugene",
-      "value": 3
+      "name": "Mikhail",
+      "value": 4
     },
     {
       "rank": 44,
@@ -2174,7 +2174,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 59
+      "value": 62
     },
     {
       "rank": 2,
@@ -2188,18 +2188,18 @@
     },
     {
       "rank": 4,
-      "name": "@wavesscalper",
+      "name": "a l",
       "value": 10
     },
     {
       "rank": 5,
-      "name": "a l",
-      "value": 9
+      "name": "Руслан Иванов",
+      "value": 10
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
-      "value": 9
+      "name": "@wavesscalper",
+      "value": 10
     },
     {
       "rank": 7,
@@ -2218,27 +2218,27 @@
     },
     {
       "rank": 10,
-      "name": "Aся",
+      "name": "Viktor",
       "value": 6
     },
     {
       "rank": 11,
-      "name": "Viktor",
-      "value": 5
+      "name": "Aся",
+      "value": 6
     },
     {
       "rank": 12,
+      "name": "L G",
+      "value": 6
+    },
+    {
+      "rank": 13,
       "name": "A.",
       "value": 5
     },
     {
-      "rank": 13,
-      "name": "Серхио Ле'Трас",
-      "value": 5
-    },
-    {
       "rank": 14,
-      "name": "L G",
+      "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
@@ -2263,111 +2263,116 @@
     },
     {
       "rank": 19,
-      "name": "Charlie Shefelman",
+      "name": "Eugene",
       "value": 3
     },
     {
       "rank": 20,
+      "name": "Charlie Shefelman",
+      "value": 3
+    },
+    {
+      "rank": 21,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 21,
-      "name": "Сергей",
-      "value": 2
-    },
-    {
       "rank": 22,
-      "name": "Князь Владимир С",
+      "name": "terminal lucidity",
       "value": 2
     },
     {
       "rank": 23,
-      "name": "Eugene",
+      "name": "Сергей",
       "value": 2
     },
     {
       "rank": 24,
-      "name": "Petia Piatov",
+      "name": "Князь Владимир С",
       "value": 2
     },
     {
       "rank": 25,
-      "name": "lefkorosos",
+      "name": "Petia Piatov",
       "value": 2
     },
     {
       "rank": 26,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 2
     },
     {
       "rank": 27,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 28,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "Alex Popov",
       "value": 1
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Синдбад Мореход",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Marat Miheev",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Oleg Maksimov",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "M",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Marina",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": ".",
       "value": 1
     }
