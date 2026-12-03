@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:34:30+00:00",
+  "updated": "2026-12-03T05:34:37+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -102,7 +102,7 @@
     {
       "rank": 17,
       "name": "iDiklonius",
-      "value": 506,
+      "value": 507,
       "move": 0
     },
     {
@@ -174,7 +174,7 @@
     {
       "rank": 29,
       "name": ".",
-      "value": 186,
+      "value": 187,
       "move": 0
     },
     {
@@ -504,7 +504,7 @@
     {
       "rank": 84,
       "name": "Don Michele Corleone",
-      "value": 27,
+      "value": 28,
       "move": -1
     },
     {
@@ -1992,7 +1992,7 @@
     {
       "rank": 15,
       "name": "iDiklonius",
-      "value": 20
+      "value": 21
     },
     {
       "rank": 16,
@@ -2041,37 +2041,37 @@
     },
     {
       "rank": 25,
+      "name": "Don Michele Corleone",
+      "value": 11
+    },
+    {
+      "rank": 26,
       "name": "Князь Владимир С",
       "value": 10
     },
     {
-      "rank": 26,
-      "name": "Sonic",
-      "value": 10
-    },
-    {
       "rank": 27,
-      "name": "Don Michele Corleone",
+      "name": ".",
       "value": 10
     },
     {
       "rank": 28,
+      "name": "Sonic",
+      "value": 10
+    },
+    {
+      "rank": 29,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "lefkorosos",
       "value": 9
     },
     {
-      "rank": 30,
-      "name": "Oleg Maksimov",
-      "value": 9
-    },
-    {
       "rank": 31,
-      "name": ".",
+      "name": "Oleg Maksimov",
       "value": 9
     },
     {
@@ -2193,17 +2193,17 @@
     },
     {
       "rank": 5,
+      "name": "iDiklonius",
+      "value": 9
+    },
+    {
+      "rank": 6,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 6,
-      "name": "Руслан Иванов",
-      "value": 8
-    },
-    {
       "rank": 7,
-      "name": "iDiklonius",
+      "name": "Руслан Иванов",
       "value": 8
     },
     {
@@ -2213,37 +2213,37 @@
     },
     {
       "rank": 9,
-      "name": "A.",
-      "value": 6
-    },
-    {
-      "rank": 10,
       "name": "Aся",
       "value": 6
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "L G",
       "value": 6
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Ponemonec",
       "value": 6
     },
     {
+      "rank": 12,
+      "name": "A.",
+      "value": 5
+    },
+    {
       "rank": 13,
-      "name": "Viktor",
+      "name": "Don Michele Corleone",
       "value": 5
     },
     {
       "rank": 14,
-      "name": "Юрий",
+      "name": "Viktor",
       "value": 4
     },
     {
       "rank": 15,
-      "name": "Don Michele Corleone",
+      "name": "Юрий",
       "value": 4
     },
     {
@@ -2339,6 +2339,11 @@
     {
       "rank": 34,
       "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 35,
+      "name": ".",
       "value": 1
     }
   ]
