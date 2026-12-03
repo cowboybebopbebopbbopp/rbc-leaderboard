@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:36:21+00:00",
+  "updated": "2026-12-03T22:36:28+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -276,7 +276,7 @@
     {
       "rank": 46,
       "name": "Сергей",
-      "value": 113,
+      "value": 114,
       "move": 0
     },
     {
@@ -372,7 +372,7 @@
     {
       "rank": 62,
       "name": "A.",
-      "value": 65,
+      "value": 66,
       "move": 0
     },
     {
@@ -2004,7 +2004,7 @@
     {
       "rank": 15,
       "name": "A.",
-      "value": 17
+      "value": 18
     },
     {
       "rank": 16,
@@ -2043,12 +2043,12 @@
     },
     {
       "rank": 23,
-      "name": "ᴦоᴧод",
-      "value": 12
+      "name": "Logrus",
+      "value": 11
     },
     {
       "rank": 24,
-      "name": "Logrus",
+      "name": "ᴦоᴧод",
       "value": 11
     },
     {
@@ -2093,17 +2093,17 @@
     },
     {
       "rank": 33,
-      "name": "Алексей",
+      "name": "Сергей",
       "value": 8
     },
     {
       "rank": 34,
       "name": "Алексей",
-      "value": 7
+      "value": 8
     },
     {
       "rank": 35,
-      "name": "Сергей",
+      "name": "Алексей",
       "value": 7
     },
     {
@@ -2240,13 +2240,13 @@
     },
     {
       "rank": 12,
-      "name": "L G",
+      "name": "A.",
       "value": 6
     },
     {
       "rank": 13,
-      "name": "A.",
-      "value": 5
+      "name": "L G",
+      "value": 6
     },
     {
       "rank": 14,
@@ -2280,27 +2280,27 @@
     },
     {
       "rank": 20,
-      "name": "Eugene",
+      "name": "Сергей",
       "value": 3
     },
     {
       "rank": 21,
+      "name": "Eugene",
+      "value": 3
+    },
+    {
+      "rank": 22,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 23,
-      "name": "terminal lucidity",
-      "value": 2
-    },
-    {
       "rank": 24,
-      "name": "Сергей",
+      "name": "terminal lucidity",
       "value": 2
     },
     {
