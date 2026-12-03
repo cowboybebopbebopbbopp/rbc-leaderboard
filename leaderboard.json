@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:34:49+00:00",
+  "updated": "2026-12-03T08:34:56+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -240,7 +240,7 @@
     {
       "rank": 40,
       "name": "Серхио Ле'Трас",
-      "value": 133,
+      "value": 135,
       "move": 0
     },
     {
@@ -1952,7 +1952,7 @@
     {
       "rank": 7,
       "name": "Серхио Ле'Трас",
-      "value": 35
+      "value": 37
     },
     {
       "rank": 8,
@@ -1962,7 +1962,7 @@
     {
       "rank": 9,
       "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 32
+      "value": 31
     },
     {
       "rank": 10,
@@ -1986,13 +1986,13 @@
     },
     {
       "rank": 14,
-      "name": "Анастасия D",
+      "name": "iDiklonius",
       "value": 21
     },
     {
       "rank": 15,
-      "name": "iDiklonius",
-      "value": 21
+      "name": "Анастасия D",
+      "value": 20
     },
     {
       "rank": 16,
@@ -2106,67 +2106,67 @@
     },
     {
       "rank": 38,
-      "name": "Сергей Л",
-      "value": 5
-    },
-    {
-      "rank": 39,
       "name": "t.me/hapexoᚾK1T",
       "value": 5
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Юрий",
       "value": 4
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "AK",
       "value": 4
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Mikhail",
       "value": 4
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "MEMBER.",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "LlirikMK",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Bazylev Nickolai",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "M",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Igor",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Pavel",
       "value": 2
     }
   ],
@@ -2228,33 +2228,33 @@
     },
     {
       "rank": 12,
-      "name": "L G",
+      "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
       "rank": 13,
-      "name": "Don Michele Corleone",
+      "name": "L G",
       "value": 5
     },
     {
       "rank": 14,
+      "name": "Don Michele Corleone",
+      "value": 5
+    },
+    {
+      "rank": 15,
       "name": "Viktor",
       "value": 4
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Юрий",
       "value": 4
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "PiratesOfMining",
       "value": 4
-    },
-    {
-      "rank": 17,
-      "name": "Серхио Ле'Трас",
-      "value": 3
     },
     {
       "rank": 18,
