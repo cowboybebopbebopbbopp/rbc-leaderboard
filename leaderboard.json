@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:35:43+00:00",
+  "updated": "2026-12-03T16:35:49+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -1922,7 +1922,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 222
+      "value": 221
     },
     {
       "rank": 2,
@@ -1991,12 +1991,12 @@
     },
     {
       "rank": 15,
-      "name": "Анастасия D",
-      "value": 18
+      "name": "A.",
+      "value": 17
     },
     {
       "rank": 16,
-      "name": "A.",
+      "name": "Анастасия D",
       "value": 17
     },
     {
@@ -2051,23 +2051,23 @@
     },
     {
       "rank": 27,
-      "name": "Синдбад Мореход",
-      "value": 10
-    },
-    {
-      "rank": 28,
       "name": "Oleg Maksimov",
       "value": 10
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": ".",
       "value": 10
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Sonic",
       "value": 10
+    },
+    {
+      "rank": 30,
+      "name": "Синдбад Мореход",
+      "value": 9
     },
     {
       "rank": 31,
