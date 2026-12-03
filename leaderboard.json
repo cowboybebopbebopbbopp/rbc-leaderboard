@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T14:35:36+00:00",
+  "updated": "2026-12-03T15:35:43+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6011,
+      "value": 6012,
       "move": 0
     },
     {
@@ -30,7 +30,7 @@
     {
       "rank": 5,
       "name": "Aся",
-      "value": 1844,
+      "value": 1845,
       "move": 0
     },
     {
@@ -414,7 +414,7 @@
     {
       "rank": 69,
       "name": "Sergei IVANOV",
-      "value": 49,
+      "value": 50,
       "move": 0
     },
     {
@@ -1922,7 +1922,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 221
+      "value": 222
     },
     {
       "rank": 2,
@@ -1957,7 +1957,7 @@
     {
       "rank": 8,
       "name": "Aся",
-      "value": 33
+      "value": 34
     },
     {
       "rank": 9,
@@ -1987,12 +1987,12 @@
     {
       "rank": 14,
       "name": "iDiklonius",
-      "value": 21
+      "value": 20
     },
     {
       "rank": 15,
       "name": "Анастасия D",
-      "value": 19
+      "value": 18
     },
     {
       "rank": 16,
@@ -2174,7 +2174,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 62
+      "value": 63
     },
     {
       "rank": 2,
@@ -2184,7 +2184,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 13
+      "value": 12
     },
     {
       "rank": 4,
@@ -2208,22 +2208,22 @@
     },
     {
       "rank": 8,
-      "name": "iDiklonius",
+      "name": "Aся",
       "value": 7
     },
     {
       "rank": 9,
-      "name": "Ponemonec",
+      "name": "iDiklonius",
       "value": 7
     },
     {
       "rank": 10,
-      "name": "Viktor",
-      "value": 6
+      "name": "Ponemonec",
+      "value": 7
     },
     {
       "rank": 11,
-      "name": "Aся",
+      "name": "Viktor",
       "value": 6
     },
     {
@@ -2243,17 +2243,17 @@
     },
     {
       "rank": 15,
-      "name": "Don Michele Corleone",
-      "value": 5
-    },
-    {
-      "rank": 16,
       "name": "Юрий",
       "value": 4
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "PiratesOfMining",
+      "value": 4
+    },
+    {
+      "rank": 17,
+      "name": "Don Michele Corleone",
       "value": 4
     },
     {
@@ -2308,71 +2308,76 @@
     },
     {
       "rank": 28,
-      "name": "BORIS A.",
+      "name": "Sergei IVANOV",
       "value": 1
     },
     {
       "rank": 29,
-      "name": "Sem TS",
+      "name": "BORIS A.",
       "value": 1
     },
     {
       "rank": 30,
-      "name": "Logrus",
+      "name": "Sem TS",
       "value": 1
     },
     {
       "rank": 31,
-      "name": "Анастасия D",
+      "name": "Logrus",
       "value": 1
     },
     {
       "rank": 32,
-      "name": "Alex Popov",
+      "name": "Анастасия D",
       "value": 1
     },
     {
       "rank": 33,
-      "name": "Олег",
+      "name": "Alex Popov",
       "value": 1
     },
     {
       "rank": 34,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 35,
-      "name": "Синдбад Мореход",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 36,
-      "name": "Marat Miheev",
+      "name": "Синдбад Мореход",
       "value": 1
     },
     {
       "rank": 37,
-      "name": "Oleg Maksimov",
+      "name": "Marat Miheev",
       "value": 1
     },
     {
       "rank": 38,
-      "name": "Никита Калинин",
+      "name": "Oleg Maksimov",
       "value": 1
     },
     {
       "rank": 39,
-      "name": "M",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 40,
-      "name": "Marina",
+      "name": "M",
       "value": 1
     },
     {
       "rank": 41,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 42,
       "name": ".",
       "value": 1
     }
