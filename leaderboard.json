@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:34:37+00:00",
+  "updated": "2026-12-03T06:34:43+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -54,7 +54,7 @@
     {
       "rank": 9,
       "name": "PiratesOfMining",
-      "value": 928,
+      "value": 929,
       "move": 0
     },
     {
@@ -1922,7 +1922,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 221
+      "value": 220
     },
     {
       "rank": 2,
@@ -1976,18 +1976,18 @@
     },
     {
       "rank": 12,
-      "name": "Анастасия D",
-      "value": 23
-    },
-    {
-      "rank": 13,
       "name": "Viktor",
       "value": 22
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 22
+    },
+    {
+      "rank": 14,
+      "name": "Анастасия D",
+      "value": 21
     },
     {
       "rank": 15,
@@ -2076,17 +2076,17 @@
     },
     {
       "rank": 32,
-      "name": "Алексей",
+      "name": "PiratesOfMining",
       "value": 8
     },
     {
       "rank": 33,
       "name": "Алексей",
-      "value": 7
+      "value": 8
     },
     {
       "rank": 34,
-      "name": "PiratesOfMining",
+      "name": "Алексей",
       "value": 7
     },
     {
@@ -2193,17 +2193,17 @@
     },
     {
       "rank": 5,
-      "name": "iDiklonius",
-      "value": 9
-    },
-    {
-      "rank": 6,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "Руслан Иванов",
+      "value": 8
+    },
+    {
+      "rank": 7,
+      "name": "iDiklonius",
       "value": 8
     },
     {
@@ -2218,17 +2218,17 @@
     },
     {
       "rank": 10,
-      "name": "L G",
-      "value": 6
-    },
-    {
-      "rank": 11,
       "name": "Ponemonec",
       "value": 6
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "A.",
+      "value": 5
+    },
+    {
+      "rank": 12,
+      "name": "L G",
       "value": 5
     },
     {
@@ -2249,7 +2249,7 @@
     {
       "rank": 16,
       "name": "PiratesOfMining",
-      "value": 3
+      "value": 4
     },
     {
       "rank": 17,
