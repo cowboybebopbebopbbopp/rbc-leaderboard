@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:34:17+00:00",
+  "updated": "2026-12-03T03:34:23+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -1972,7 +1972,7 @@
     {
       "rank": 11,
       "name": "@wavesscalper",
-      "value": 25
+      "value": 24
     },
     {
       "rank": 12,
@@ -2032,7 +2032,7 @@
     {
       "rank": 23,
       "name": "Logrus",
-      "value": 12
+      "value": 11
     },
     {
       "rank": 24,
