@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:36:08+00:00",
+  "updated": "2026-12-03T20:36:15+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1950,
+      "value": 1951,
       "move": 0
     },
     {
@@ -42,7 +42,7 @@
     {
       "rank": 7,
       "name": "Viktor",
-      "value": 1058,
+      "value": 1059,
       "move": 0
     },
     {
@@ -1944,7 +1944,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 61
+      "value": 62
     },
     {
       "rank": 4,
@@ -1974,17 +1974,17 @@
     {
       "rank": 9,
       "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 30
+      "value": 29
     },
     {
       "rank": 10,
-      "name": "Zero-sum Gamer",
+      "name": "Viktor",
       "value": 25
     },
     {
       "rank": 11,
-      "name": "Viktor",
-      "value": 24
+      "name": "Zero-sum Gamer",
+      "value": 25
     },
     {
       "rank": 12,
@@ -2008,13 +2008,13 @@
     },
     {
       "rank": 16,
-      "name": "Анастасия D",
+      "name": "Ponemonec",
       "value": 17
     },
     {
       "rank": 17,
-      "name": "Ponemonec",
-      "value": 17
+      "name": "Анастасия D",
+      "value": 16
     },
     {
       "rank": 18,
@@ -2191,7 +2191,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 16
+      "value": 17
     },
     {
       "rank": 3,
@@ -2225,18 +2225,18 @@
     },
     {
       "rank": 9,
-      "name": "Aся",
+      "name": "Viktor",
       "value": 7
     },
     {
       "rank": 10,
-      "name": "Ponemonec",
+      "name": "Aся",
       "value": 7
     },
     {
       "rank": 11,
-      "name": "Viktor",
-      "value": 6
+      "name": "Ponemonec",
+      "value": 7
     },
     {
       "rank": 12,
