@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:35:03+00:00",
+  "updated": "2026-12-03T10:35:09+00:00",
   "count": 319,
   "has_movement": true,
   "all": [
@@ -42,7 +42,7 @@
     {
       "rank": 7,
       "name": "Viktor",
-      "value": 1056,
+      "value": 1057,
       "move": 0
     },
     {
@@ -378,7 +378,7 @@
     {
       "rank": 63,
       "name": "Marat Miheev",
-      "value": 64,
+      "value": 65,
       "move": 0
     },
     {
@@ -635,27 +635,27 @@
     },
     {
       "rank": 106,
-      "name": "vpidelks",
-      "value": 14,
-      "move": -1
+      "name": "Oleg Maksimov",
+      "value": 15,
+      "move": 3
     },
     {
       "rank": 107,
-      "name": "Pike",
+      "name": "vpidelks",
       "value": 14,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 108,
-      "name": "Aleksey",
+      "name": "Pike",
       "value": 14,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 109,
-      "name": "Oleg Maksimov",
+      "name": "Aleksey",
       "value": 14,
-      "move": 0
+      "move": -2
     },
     {
       "rank": 110,
@@ -1922,7 +1922,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 220
+      "value": 218
     },
     {
       "rank": 2,
@@ -1932,7 +1932,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 57
+      "value": 56
     },
     {
       "rank": 4,
@@ -1977,7 +1977,7 @@
     {
       "rank": 12,
       "name": "Viktor",
-      "value": 22
+      "value": 23
     },
     {
       "rank": 13,
@@ -2051,27 +2051,27 @@
     },
     {
       "rank": 27,
-      "name": ".",
+      "name": "Oleg Maksimov",
       "value": 10
     },
     {
       "rank": 28,
-      "name": "Sonic",
+      "name": ".",
       "value": 10
     },
     {
       "rank": 29,
+      "name": "Sonic",
+      "value": 10
+    },
+    {
+      "rank": 30,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 30,
-      "name": "lefkorosos",
-      "value": 9
-    },
-    {
       "rank": 31,
-      "name": "Oleg Maksimov",
+      "name": "lefkorosos",
       "value": 9
     },
     {
@@ -2174,7 +2174,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 59
+      "value": 57
     },
     {
       "rank": 2,
@@ -2223,28 +2223,28 @@
     },
     {
       "rank": 11,
-      "name": "A.",
+      "name": "Viktor",
       "value": 5
     },
     {
       "rank": 12,
-      "name": "Серхио Ле'Трас",
+      "name": "A.",
       "value": 5
     },
     {
       "rank": 13,
-      "name": "L G",
+      "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
       "rank": 14,
-      "name": "Don Michele Corleone",
+      "name": "L G",
       "value": 5
     },
     {
       "rank": 15,
-      "name": "Viktor",
-      "value": 4
+      "name": "Don Michele Corleone",
+      "value": 5
     },
     {
       "rank": 16,
@@ -2328,21 +2328,31 @@
     },
     {
       "rank": 32,
-      "name": "Никита Калинин",
+      "name": "Marat Miheev",
       "value": 1
     },
     {
       "rank": 33,
-      "name": "M",
+      "name": "Oleg Maksimov",
       "value": 1
     },
     {
       "rank": 34,
-      "name": "Marina",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 35,
+      "name": "M",
+      "value": 1
+    },
+    {
+      "rank": 36,
+      "name": "Marina",
+      "value": 1
+    },
+    {
+      "rank": 37,
       "name": ".",
       "value": 1
     }
