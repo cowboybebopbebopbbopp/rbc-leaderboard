@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:37:32+00:00",
+  "updated": "2026-12-04T09:37:38+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -509,21 +509,21 @@
     },
     {
       "rank": 85,
-      "name": "Petia Piatov",
+      "name": "lefkorosos",
       "value": 26,
-      "move": 0
+      "move": 2
     },
     {
       "rank": 86,
-      "name": "Константин",
-      "value": 25,
-      "move": 0
+      "name": "Petia Piatov",
+      "value": 26,
+      "move": -1
     },
     {
       "rank": 87,
-      "name": "lefkorosos",
+      "name": "Константин",
       "value": 25,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 88,
@@ -1939,7 +1939,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 85
+      "value": 84
     },
     {
       "rank": 3,
@@ -2068,47 +2068,47 @@
     },
     {
       "rank": 28,
-      "name": "Oleg Maksimov",
+      "name": "lefkorosos",
       "value": 10
     },
     {
       "rank": 29,
-      "name": ".",
+      "name": "Oleg Maksimov",
       "value": 10
     },
     {
       "rank": 30,
-      "name": "Sonic",
+      "name": ".",
       "value": 10
     },
     {
       "rank": 31,
-      "name": "lefkorosos",
-      "value": 9
-    },
-    {
-      "rank": 32,
       "name": "PiratesOfMining",
       "value": 8
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Сергей",
+      "value": 8
+    },
+    {
+      "rank": 33,
+      "name": "Алексей",
       "value": 8
     },
     {
       "rank": 34,
       "name": "Алексей",
-      "value": 8
+      "value": 7
     },
     {
       "rank": 35,
-      "name": "Алексей",
+      "name": "I",
       "value": 7
     },
     {
       "rank": 36,
-      "name": "I",
+      "name": "Sonic",
       "value": 7
     },
     {
@@ -2290,47 +2290,47 @@
     },
     {
       "rank": 22,
+      "name": "lefkorosos",
+      "value": 3
+    },
+    {
+      "rank": 23,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Князь Владимир С",
       "value": 2
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Petia Piatov",
       "value": 2
     },
     {
-      "rank": 29,
-      "name": "Синдбад Мореход",
-      "value": 2
-    },
-    {
       "rank": 30,
-      "name": "lefkorosos",
+      "name": "Синдбад Мореход",
       "value": 2
     },
     {
