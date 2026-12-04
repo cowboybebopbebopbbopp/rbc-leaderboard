@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:37:52+00:00",
+  "updated": "2026-12-04T12:37:59+00:00",
   "count": 322,
   "has_movement": true,
   "all": [
@@ -624,7 +624,7 @@
     {
       "rank": 104,
       "name": "Sonic",
-      "value": 16,
+      "value": 17,
       "move": 0
     },
     {
@@ -2104,22 +2104,22 @@
     },
     {
       "rank": 34,
+      "name": "Sonic",
+      "value": 8
+    },
+    {
+      "rank": 35,
       "name": "Алексей",
       "value": 7
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "I",
       "value": 7
     },
     {
-      "rank": 36,
-      "name": "Marina",
-      "value": 7
-    },
-    {
       "rank": 37,
-      "name": "Sonic",
+      "name": "Marina",
       "value": 7
     },
     {
@@ -2192,7 +2192,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 56
+      "value": 55
     },
     {
       "rank": 2,
@@ -2276,22 +2276,22 @@
     },
     {
       "rank": 18,
-      "name": "PiratesOfMining",
-      "value": 3
-    },
-    {
-      "rank": 19,
       "name": "Сергей",
       "value": 3
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Eugene",
       "value": 3
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "lefkorosos",
+      "value": 3
+    },
+    {
+      "rank": 21,
+      "name": "Sonic",
       "value": 3
     },
     {
@@ -2316,37 +2316,37 @@
     },
     {
       "rank": 26,
-      "name": "Анастасия D",
+      "name": "PiratesOfMining",
       "value": 2
     },
     {
       "rank": 27,
-      "name": "Князь Владимир С",
+      "name": "Анастасия D",
       "value": 2
     },
     {
       "rank": 28,
-      "name": "Charlie Shefelman",
+      "name": "Князь Владимир С",
       "value": 2
     },
     {
       "rank": 29,
-      "name": "Petia Piatov",
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
       "rank": 30,
-      "name": "Синдбад Мореход",
+      "name": "Petia Piatov",
       "value": 2
     },
     {
       "rank": 31,
-      "name": "Marina",
+      "name": "Синдбад Мореход",
       "value": 2
     },
     {
       "rank": 32,
-      "name": "Sonic",
+      "name": "Marina",
       "value": 2
     },
     {
