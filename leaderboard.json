@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:38:52+00:00",
+  "updated": "2026-12-04T21:38:58+00:00",
   "count": 323,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1958,
+      "value": 1960,
       "move": 0
     },
     {
@@ -282,7 +282,7 @@
     {
       "rank": 47,
       "name": "Сергей",
-      "value": 114,
+      "value": 115,
       "move": -1
     },
     {
@@ -353,8 +353,8 @@
     },
     {
       "rank": 59,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 81,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "value": 82,
       "move": -1
     },
     {
@@ -1956,7 +1956,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 64
+      "value": 66
     },
     {
       "rank": 4,
@@ -2030,17 +2030,17 @@
     },
     {
       "rank": 18,
-      "name": "Анастасия D",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 14
     },
     {
       "rank": 19,
-      "name": "Manis Love",
-      "value": 13
+      "name": "Анастасия D",
+      "value": 14
     },
     {
       "rank": 20,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Manis Love",
       "value": 13
     },
     {
@@ -2095,12 +2095,12 @@
     },
     {
       "rank": 31,
-      "name": "PiratesOfMining",
-      "value": 8
+      "name": "Сергей",
+      "value": 9
     },
     {
       "rank": 32,
-      "name": "Сергей",
+      "name": "PiratesOfMining",
       "value": 8
     },
     {
@@ -2203,7 +2203,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 24
+      "value": 26
     },
     {
       "rank": 3,
@@ -2272,17 +2272,17 @@
     },
     {
       "rank": 16,
+      "name": "Сергей",
+      "value": 4
+    },
+    {
+      "rank": 17,
       "name": "SPM",
       "value": 3
     },
     {
-      "rank": 17,
-      "name": "Vitaliy",
-      "value": 3
-    },
-    {
       "rank": 18,
-      "name": "Сергей",
+      "name": "Vitaliy",
       "value": 3
     },
     {
@@ -2377,61 +2377,66 @@
     },
     {
       "rank": 37,
-      "name": "Ilya",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
       "rank": 38,
-      "name": "Sem TS",
+      "name": "Ilya",
       "value": 1
     },
     {
       "rank": 39,
-      "name": "Logrus",
+      "name": "Sem TS",
       "value": 1
     },
     {
       "rank": 40,
-      "name": "Alex Popov",
+      "name": "Logrus",
       "value": 1
     },
     {
       "rank": 41,
-      "name": "Олег",
+      "name": "Alex Popov",
       "value": 1
     },
     {
       "rank": 42,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 43,
-      "name": "Marat Miheev",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 44,
-      "name": "Alexandro",
+      "name": "Marat Miheev",
       "value": 1
     },
     {
       "rank": 45,
-      "name": "Oleg Maksimov",
+      "name": "Alexandro",
       "value": 1
     },
     {
       "rank": 46,
-      "name": "Никита Калинин",
+      "name": "Oleg Maksimov",
       "value": 1
     },
     {
       "rank": 47,
-      "name": "M",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 48,
+      "name": "M",
+      "value": 1
+    },
+    {
+      "rank": 49,
       "name": "Don Michele Corleone",
       "value": 1
     }
