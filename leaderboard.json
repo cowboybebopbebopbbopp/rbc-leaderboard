@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:36:34+00:00",
+  "updated": "2026-12-04T00:34:32+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -469,7 +469,7 @@
       "rank": 78,
       "name": "Ponemonec",
       "value": 32,
-      "move": 6
+      "move": 2
     },
     {
       "rank": 79,
@@ -487,25 +487,25 @@
       "rank": 81,
       "name": "Iodva",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 82,
       "name": "Юрий",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 83,
       "name": "Lina",
       "value": 29,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 84,
       "name": "Don Michele Corleone",
       "value": 28,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 85,
@@ -565,13 +565,13 @@
       "rank": 94,
       "name": "Logrus",
       "value": 21,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 95,
       "name": "Максим",
       "value": 20,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 96,
@@ -625,13 +625,13 @@
       "rank": 104,
       "name": "Sonic",
       "value": 16,
-      "move": 4
+      "move": 0
     },
     {
       "rank": 105,
       "name": "Turchyn Gennadii",
       "value": 15,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 106,
@@ -643,19 +643,19 @@
       "rank": 107,
       "name": "vpidelks",
       "value": 14,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 108,
       "name": "Pike",
       "value": 14,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 109,
       "name": "Aleksey",
       "value": 14,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 110,
@@ -1921,13 +1921,13 @@
       "rank": 320,
       "name": "Кустик",
       "value": 1,
-      "move": null
+      "move": -2
     },
     {
       "rank": 321,
       "name": "vitaliy",
       "value": 0,
-      "move": -3
+      "move": -2
     }
   ],
   "month": [
@@ -2186,7 +2186,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 63
+      "value": 62
     },
     {
       "rank": 2,
