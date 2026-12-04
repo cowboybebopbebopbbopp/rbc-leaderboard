@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:37:59+00:00",
+  "updated": "2026-12-04T13:38:06+00:00",
   "count": 322,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1954,
+      "value": 1955,
       "move": 0
     },
     {
@@ -42,7 +42,7 @@
     {
       "rank": 7,
       "name": "Viktor",
-      "value": 1059,
+      "value": 1060,
       "move": 0
     },
     {
@@ -174,7 +174,7 @@
     {
       "rank": 29,
       "name": ".",
-      "value": 187,
+      "value": 188,
       "move": 0
     },
     {
@@ -246,7 +246,7 @@
     {
       "rank": 41,
       "name": "SPM",
-      "value": 131,
+      "value": 132,
       "move": 2
     },
     {
@@ -1950,7 +1950,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 62
+      "value": 63
     },
     {
       "rank": 4,
@@ -1965,7 +1965,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 39
+      "value": 40
     },
     {
       "rank": 7,
@@ -1984,13 +1984,13 @@
     },
     {
       "rank": 10,
-      "name": "@wavesscalper",
+      "name": "Viktor",
       "value": 26
     },
     {
       "rank": 11,
-      "name": "Viktor",
-      "value": 25
+      "name": "@wavesscalper",
+      "value": 26
     },
     {
       "rank": 12,
@@ -2059,32 +2059,32 @@
     },
     {
       "rank": 25,
-      "name": "Don Michele Corleone",
+      "name": ".",
       "value": 11
     },
     {
       "rank": 26,
+      "name": "Don Michele Corleone",
+      "value": 11
+    },
+    {
+      "rank": 27,
       "name": "Князь Владимир С",
       "value": 10
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Синдбад Мореход",
       "value": 10
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "lefkorosos",
       "value": 10
     },
     {
-      "rank": 29,
-      "name": "Oleg Maksimov",
-      "value": 10
-    },
-    {
       "rank": 30,
-      "name": ".",
+      "name": "Oleg Maksimov",
       "value": 10
     },
     {
@@ -2197,7 +2197,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 20
+      "value": 21
     },
     {
       "rank": 3,
@@ -2236,18 +2236,18 @@
     },
     {
       "rank": 10,
-      "name": "A.",
+      "name": "Viktor",
       "value": 6
     },
     {
       "rank": 11,
-      "name": "L G",
+      "name": "A.",
       "value": 6
     },
     {
       "rank": 12,
-      "name": "Viktor",
-      "value": 5
+      "name": "L G",
+      "value": 6
     },
     {
       "rank": 13,
@@ -2271,33 +2271,33 @@
     },
     {
       "rank": 17,
-      "name": "Vitaliy",
+      "name": "SPM",
       "value": 3
     },
     {
       "rank": 18,
-      "name": "Сергей",
+      "name": "Vitaliy",
       "value": 3
     },
     {
       "rank": 19,
-      "name": "Eugene",
+      "name": "Сергей",
       "value": 3
     },
     {
       "rank": 20,
-      "name": "lefkorosos",
+      "name": "Eugene",
       "value": 3
     },
     {
       "rank": 21,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 3
     },
     {
       "rank": 22,
-      "name": "SPM",
-      "value": 2
+      "name": "Sonic",
+      "value": 3
     },
     {
       "rank": 23,
@@ -2351,72 +2351,72 @@
     },
     {
       "rank": 33,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 34,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Alex Popov",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Marat Miheev",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Oleg Maksimov",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Никита Калинин",
       "value": 1
     },
     {
-      "rank": 45,
-      "name": "M",
-      "value": 1
-    },
-    {
       "rank": 46,
-      "name": ".",
+      "name": "M",
       "value": 1
     }
   ]
