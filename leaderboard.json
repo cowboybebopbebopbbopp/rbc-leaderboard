@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:37:06+00:00",
+  "updated": "2026-12-04T05:37:12+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰 ✨️",
-      "value": 2013,
+      "value": 2014,
       "move": 0
     },
     {
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1391,
+      "value": 1392,
       "move": 0
     },
     {
@@ -671,21 +671,21 @@
     },
     {
       "rank": 112,
-      "name": "Олег",
+      "name": "Виталий",
       "value": 12,
-      "move": 0
+      "move": 4
     },
     {
       "rank": 113,
-      "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
+      "name": "Олег",
       "value": 12,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 114,
-      "name": "Виталий",
-      "value": 11,
-      "move": 2
+      "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
+      "value": 12,
+      "move": -1
     },
     {
       "rank": 115,
@@ -1939,7 +1939,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 85
+      "value": 86
     },
     {
       "rank": 3,
@@ -1948,13 +1948,13 @@
     },
     {
       "rank": 4,
-      "name": "Руслан Иванов",
-      "value": 42
+      "name": "a l",
+      "value": 41
     },
     {
       "rank": 5,
-      "name": "a l",
-      "value": 40
+      "name": "Руслан Иванов",
+      "value": 41
     },
     {
       "rank": 6,
@@ -2148,45 +2148,45 @@
     },
     {
       "rank": 44,
-      "name": "MEMBER.",
+      "name": "Виталий",
       "value": 3
     },
     {
       "rank": 45,
-      "name": "LlirikMK",
+      "name": "MEMBER.",
       "value": 3
     },
     {
       "rank": 46,
-      "name": "Андрей",
+      "name": "LlirikMK",
       "value": 3
     },
     {
       "rank": 47,
-      "name": "Vlad",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 48,
-      "name": "Bazylev Nickolai",
+      "name": "Vlad",
       "value": 3
     },
     {
       "rank": 49,
-      "name": "M",
+      "name": "Bazylev Nickolai",
       "value": 3
     },
     {
       "rank": 50,
-      "name": "Igor",
-      "value": 2
+      "name": "M",
+      "value": 3
     }
   ],
   "week": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 61
+      "value": 60
     },
     {
       "rank": 2,
@@ -2196,7 +2196,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 14
+      "value": 15
     },
     {
       "rank": 4,
@@ -2206,7 +2206,7 @@
     {
       "rank": 5,
       "name": "a l",
-      "value": 10
+      "value": 11
     },
     {
       "rank": 6,
@@ -2300,47 +2300,47 @@
     },
     {
       "rank": 24,
-      "name": "terminal lucidity",
+      "name": "Виталий",
       "value": 2
     },
     {
       "rank": 25,
-      "name": "Анастасия D",
+      "name": "terminal lucidity",
       "value": 2
     },
     {
       "rank": 26,
-      "name": "Князь Владимир С",
+      "name": "Анастасия D",
       "value": 2
     },
     {
       "rank": 27,
-      "name": "Petia Piatov",
+      "name": "Князь Владимир С",
       "value": 2
     },
     {
       "rank": 28,
-      "name": "lefkorosos",
+      "name": "Petia Piatov",
       "value": 2
     },
     {
       "rank": 29,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 2
     },
     {
       "rank": 30,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 31,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 31,
-      "name": "BORIS A.",
-      "value": 1
-    },
-    {
       "rank": 32,
-      "name": "Виталий",
+      "name": "BORIS A.",
       "value": 1
     },
     {
