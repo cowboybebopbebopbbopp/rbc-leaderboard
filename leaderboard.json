@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:38:06+00:00",
+  "updated": "2026-12-04T14:38:12+00:00",
   "count": 322,
   "has_movement": true,
   "all": [
@@ -66,7 +66,7 @@
     {
       "rank": 11,
       "name": "L G",
-      "value": 758,
+      "value": 759,
       "move": 0
     },
     {
@@ -102,7 +102,7 @@
     {
       "rank": 17,
       "name": "iDiklonius",
-      "value": 508,
+      "value": 509,
       "move": 0
     },
     {
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 385,
+      "value": 387,
       "move": 0
     },
     {
@@ -186,7 +186,7 @@
     {
       "rank": 31,
       "name": "Юрий",
-      "value": 168,
+      "value": 169,
       "move": 0
     },
     {
@@ -1979,17 +1979,17 @@
     },
     {
       "rank": 9,
+      "name": "@wavesscalper",
+      "value": 28
+    },
+    {
+      "rank": 10,
       "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 27
     },
     {
-      "rank": 10,
-      "name": "Viktor",
-      "value": 26
-    },
-    {
       "rank": 11,
-      "name": "@wavesscalper",
+      "name": "Viktor",
       "value": 26
     },
     {
@@ -2005,7 +2005,7 @@
     {
       "rank": 14,
       "name": "iDiklonius",
-      "value": 19
+      "value": 20
     },
     {
       "rank": 15,
@@ -2039,12 +2039,12 @@
     },
     {
       "rank": 21,
-      "name": "Vitaliy",
-      "value": 12
+      "name": "L G",
+      "value": 13
     },
     {
       "rank": 22,
-      "name": "L G",
+      "name": "Vitaliy",
       "value": 12
     },
     {
@@ -2054,37 +2054,37 @@
     },
     {
       "rank": 24,
-      "name": "ᴦоᴧод",
-      "value": 11
-    },
-    {
-      "rank": 25,
       "name": ".",
       "value": 11
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Don Michele Corleone",
       "value": 11
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Князь Владимир С",
       "value": 10
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Синдбад Мореход",
       "value": 10
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "lefkorosos",
       "value": 10
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Oleg Maksimov",
+      "value": 10
+    },
+    {
+      "rank": 30,
+      "name": "ᴦоᴧод",
       "value": 10
     },
     {
@@ -2124,13 +2124,13 @@
     },
     {
       "rank": 38,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "Юрий",
       "value": 5
     },
     {
       "rank": 39,
-      "name": "Юрий",
-      "value": 4
+      "name": "t.me/hapexoᚾK1T",
+      "value": 5
     },
     {
       "rank": 40,
@@ -2207,7 +2207,7 @@
     {
       "rank": 4,
       "name": "@wavesscalper",
-      "value": 12
+      "value": 14
     },
     {
       "rank": 5,
@@ -2236,33 +2236,33 @@
     },
     {
       "rank": 10,
+      "name": "L G",
+      "value": 7
+    },
+    {
+      "rank": 11,
       "name": "Viktor",
       "value": 6
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 12,
-      "name": "L G",
+      "rank": 13,
+      "name": "iDiklonius",
       "value": 6
     },
     {
-      "rank": 13,
-      "name": "Серхио Ле'Трас",
-      "value": 5
-    },
-    {
       "rank": 14,
-      "name": "iDiklonius",
+      "name": "Юрий",
       "value": 5
     },
     {
       "rank": 15,
-      "name": "Юрий",
-      "value": 4
+      "name": "Серхио Ле'Трас",
+      "value": 5
     },
     {
       "rank": 16,
