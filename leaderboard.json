@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:38:12+00:00",
+  "updated": "2026-12-04T15:38:19+00:00",
   "count": 322,
   "has_movement": true,
   "all": [
@@ -318,7 +318,7 @@
     {
       "rank": 53,
       "name": "Ilya",
-      "value": 94,
+      "value": 95,
       "move": 0
     },
     {
@@ -1950,7 +1950,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 63
+      "value": 62
     },
     {
       "rank": 4,
@@ -1970,7 +1970,7 @@
     {
       "rank": 7,
       "name": "Серхио Ле'Трас",
-      "value": 37
+      "value": 35
     },
     {
       "rank": 8,
@@ -2009,18 +2009,18 @@
     },
     {
       "rank": 15,
-      "name": "A.",
-      "value": 18
-    },
-    {
-      "rank": 16,
       "name": "Ponemonec",
       "value": 18
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Charlie Shefelman",
       "value": 15
+    },
+    {
+      "rank": 17,
+      "name": "A.",
+      "value": 14
     },
     {
       "rank": 18,
@@ -2266,92 +2266,92 @@
     },
     {
       "rank": 16,
-      "name": "Don Michele Corleone",
-      "value": 4
-    },
-    {
-      "rank": 17,
       "name": "SPM",
       "value": 3
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Vitaliy",
       "value": 3
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Сергей",
       "value": 3
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Eugene",
       "value": 3
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Sonic",
       "value": 3
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Князь Владимир С",
       "value": 2
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Charlie Shefelman",
       "value": 2
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Petia Piatov",
       "value": 2
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Синдбад Мореход",
       "value": 2
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Marina",
       "value": 2
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 33,
+      "name": "Don Michele Corleone",
       "value": 2
     },
     {
@@ -2371,51 +2371,56 @@
     },
     {
       "rank": 37,
-      "name": "Sem TS",
+      "name": "Ilya",
       "value": 1
     },
     {
       "rank": 38,
-      "name": "Logrus",
+      "name": "Sem TS",
       "value": 1
     },
     {
       "rank": 39,
-      "name": "Alex Popov",
+      "name": "Logrus",
       "value": 1
     },
     {
       "rank": 40,
-      "name": "Олег",
+      "name": "Alex Popov",
       "value": 1
     },
     {
       "rank": 41,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 42,
-      "name": "Marat Miheev",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 43,
-      "name": "Alexandro",
+      "name": "Marat Miheev",
       "value": 1
     },
     {
       "rank": 44,
-      "name": "Oleg Maksimov",
+      "name": "Alexandro",
       "value": 1
     },
     {
       "rank": 45,
-      "name": "Никита Калинин",
+      "name": "Oleg Maksimov",
       "value": 1
     },
     {
       "rank": 46,
+      "name": "Никита Калинин",
+      "value": 1
+    },
+    {
+      "rank": 47,
       "name": "M",
       "value": 1
     }
