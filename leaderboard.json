@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:36:59+00:00",
+  "updated": "2026-12-04T04:37:06+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -114,7 +114,7 @@
     {
       "rank": 19,
       "name": "@wavesscalper",
-      "value": 384,
+      "value": 385,
       "move": 0
     },
     {
@@ -1978,17 +1978,17 @@
     },
     {
       "rank": 10,
+      "name": "@wavesscalper",
+      "value": 26
+    },
+    {
+      "rank": 11,
       "name": "Viktor",
       "value": 25
     },
     {
-      "rank": 11,
-      "name": "Zero-sum Gamer",
-      "value": 25
-    },
-    {
       "rank": 12,
-      "name": "@wavesscalper",
+      "name": "Zero-sum Gamer",
       "value": 25
     },
     {
@@ -2201,7 +2201,7 @@
     {
       "rank": 4,
       "name": "@wavesscalper",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 5,
