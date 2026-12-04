@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:37:12+00:00",
+  "updated": "2026-12-04T06:37:18+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -2220,32 +2220,32 @@
     },
     {
       "rank": 8,
-      "name": "iDiklonius",
-      "value": 8
-    },
-    {
-      "rank": 9,
       "name": "Viktor",
       "value": 7
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Aся",
       "value": 7
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Ponemonec",
       "value": 7
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "L G",
+      "value": 6
+    },
+    {
+      "rank": 13,
+      "name": "iDiklonius",
       "value": 6
     },
     {
