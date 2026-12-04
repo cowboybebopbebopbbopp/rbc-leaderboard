@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:37:25+00:00",
+  "updated": "2026-12-04T08:37:32+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1953,
+      "value": 1954,
       "move": 0
     },
     {
@@ -60,7 +60,7 @@
     {
       "rank": 10,
       "name": "Синдбад Мореход",
-      "value": 902,
+      "value": 903,
       "move": 0
     },
     {
@@ -210,7 +210,7 @@
     {
       "rank": 35,
       "name": "Руслан Иванов",
-      "value": 154,
+      "value": 155,
       "move": 0
     },
     {
@@ -1939,21 +1939,21 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 86
+      "value": 85
     },
     {
       "rank": 3,
       "name": "Archie",
-      "value": 61
+      "value": 62
     },
     {
       "rank": 4,
-      "name": "a l",
-      "value": 41
+      "name": "Руслан Иванов",
+      "value": 42
     },
     {
       "rank": 5,
-      "name": "Руслан Иванов",
+      "name": "a l",
       "value": 41
     },
     {
@@ -2063,23 +2063,23 @@
     },
     {
       "rank": 27,
-      "name": "Oleg Maksimov",
+      "name": "Синдбад Мореход",
       "value": 10
     },
     {
       "rank": 28,
-      "name": ".",
+      "name": "Oleg Maksimov",
       "value": 10
     },
     {
       "rank": 29,
-      "name": "Sonic",
+      "name": ".",
       "value": 10
     },
     {
       "rank": 30,
-      "name": "Синдбад Мореход",
-      "value": 9
+      "name": "Sonic",
+      "value": 10
     },
     {
       "rank": 31,
@@ -2186,12 +2186,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 58
+      "value": 56
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 19
+      "value": 20
     },
     {
       "rank": 3,
@@ -2211,7 +2211,7 @@
     {
       "rank": 6,
       "name": "Руслан Иванов",
-      "value": 10
+      "value": 11
     },
     {
       "rank": 7,
@@ -2325,57 +2325,57 @@
     },
     {
       "rank": 29,
-      "name": "lefkorosos",
+      "name": "Синдбад Мореход",
       "value": 2
     },
     {
       "rank": 30,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 2
     },
     {
       "rank": 31,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 32,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Alex Popov",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 38,
-      "name": "X888",
-      "value": 1
-    },
-    {
       "rank": 39,
-      "name": "Синдбад Мореход",
+      "name": "X888",
       "value": 1
     },
     {
