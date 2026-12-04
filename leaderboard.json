@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:39:04+00:00",
+  "updated": "2026-12-04T23:39:11+00:00",
   "count": 323,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1392,
+      "value": 1393,
       "move": 0
     },
     {
@@ -197,15 +197,15 @@
     },
     {
       "rank": 33,
-      "name": "Vitaliy",
+      "name": "Руслан Иванов",
       "value": 158,
-      "move": 1
+      "move": 2
     },
     {
       "rank": 34,
-      "name": "Руслан Иванов",
-      "value": 157,
-      "move": 1
+      "name": "Vitaliy",
+      "value": 158,
+      "move": 0
     },
     {
       "rank": 35,
@@ -221,15 +221,15 @@
     },
     {
       "rank": 37,
-      "name": "R",
+      "name": "Александр",
       "value": 148,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 38,
-      "name": "Александр",
-      "value": 147,
-      "move": 0
+      "name": "R",
+      "value": 148,
+      "move": -1
     },
     {
       "rank": 39,
@@ -515,33 +515,33 @@
     },
     {
       "rank": 86,
-      "name": "lefkorosos",
+      "name": "Marina",
       "value": 26,
-      "move": 1
+      "move": 5
     },
     {
       "rank": 87,
-      "name": "Petia Piatov",
+      "name": "lefkorosos",
       "value": 26,
-      "move": -2
+      "move": 0
     },
     {
       "rank": 88,
-      "name": "Константин",
-      "value": 25,
-      "move": -2
+      "name": "Petia Piatov",
+      "value": 26,
+      "move": -3
     },
     {
       "rank": 89,
-      "name": "ilya Kalashnikov",
-      "value": 23,
-      "move": -1
+      "name": "Константин",
+      "value": 25,
+      "move": -3
     },
     {
       "rank": 90,
-      "name": "Marina",
+      "name": "ilya Kalashnikov",
       "value": 23,
-      "move": 1
+      "move": -2
     },
     {
       "rank": 91,
@@ -1961,12 +1961,12 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 43
+      "value": 44
     },
     {
       "rank": 5,
       "name": "a l",
-      "value": 41
+      "value": 42
     },
     {
       "rank": 6,
@@ -2095,37 +2095,37 @@
     },
     {
       "rank": 31,
+      "name": "Marina",
+      "value": 10
+    },
+    {
+      "rank": 32,
       "name": "Сергей",
       "value": 9
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "PiratesOfMining",
       "value": 8
     },
     {
-      "rank": 33,
-      "name": "Алексей",
-      "value": 8
-    },
-    {
       "rank": 34,
-      "name": "Sonic",
+      "name": "Алексей",
       "value": 8
     },
     {
       "rank": 35,
+      "name": "Sonic",
+      "value": 8
+    },
+    {
+      "rank": 36,
       "name": "Алексей",
       "value": 7
     },
     {
-      "rank": 36,
-      "name": "I",
-      "value": 7
-    },
-    {
       "rank": 37,
-      "name": "Marina",
+      "name": "I",
       "value": 7
     },
     {
@@ -2207,28 +2207,28 @@
     },
     {
       "rank": 3,
-      "name": "🅾🅻🅶🅰",
+      "name": "Руслан Иванов",
       "value": 14
     },
     {
       "rank": 4,
-      "name": "@wavesscalper",
+      "name": "🅾🅻🅶🅰",
       "value": 14
     },
     {
       "rank": 5,
-      "name": "Viktor",
-      "value": 13
+      "name": "@wavesscalper",
+      "value": 14
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
+      "name": "Viktor",
       "value": 13
     },
     {
       "rank": 7,
       "name": "a l",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 8,
@@ -2277,82 +2277,82 @@
     },
     {
       "rank": 17,
+      "name": "Marina",
+      "value": 5
+    },
+    {
+      "rank": 18,
       "name": "SPM",
       "value": 4
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Vitaliy",
       "value": 3
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Eugene",
       "value": 3
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Sonic",
       "value": 3
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Князь Владимир С",
       "value": 2
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Charlie Shefelman",
       "value": 2
     },
     {
-      "rank": 31,
-      "name": "Petia Piatov",
-      "value": 2
-    },
-    {
       "rank": 32,
-      "name": "Marina",
+      "name": "Petia Piatov",
       "value": 2
     },
     {
@@ -2402,41 +2402,46 @@
     },
     {
       "rank": 42,
-      "name": "Олег",
+      "name": "Александр",
       "value": 1
     },
     {
       "rank": 43,
-      "name": "X888",
+      "name": "Олег",
       "value": 1
     },
     {
       "rank": 44,
-      "name": "Marat Miheev",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 45,
-      "name": "Alexandro",
+      "name": "Marat Miheev",
       "value": 1
     },
     {
       "rank": 46,
-      "name": "Oleg Maksimov",
+      "name": "Alexandro",
       "value": 1
     },
     {
       "rank": 47,
-      "name": "Никита Калинин",
+      "name": "Oleg Maksimov",
       "value": 1
     },
     {
       "rank": 48,
-      "name": "M",
+      "name": "Никита Калинин",
       "value": 1
     },
     {
       "rank": 49,
+      "name": "M",
+      "value": 1
+    },
+    {
+      "rank": 50,
       "name": "Don Michele Corleone",
       "value": 1
     }
