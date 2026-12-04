@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T09:37:38+00:00",
+  "updated": "2026-12-04T10:37:45+00:00",
   "count": 321,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6013,
+      "value": 6014,
       "move": 0
     },
     {
@@ -461,15 +461,15 @@
     },
     {
       "rank": 77,
-      "name": "ЦиТуЭль",
+      "name": "Ponemonec",
       "value": 33,
-      "move": 0
+      "move": 3
     },
     {
       "rank": 78,
-      "name": "Ponemonec",
-      "value": 32,
-      "move": 2
+      "name": "ЦиТуЭль",
+      "value": 33,
+      "move": -1
     },
     {
       "rank": 79,
@@ -1948,12 +1948,12 @@
     },
     {
       "rank": 4,
-      "name": "Руслан Иванов",
-      "value": 42
+      "name": "a l",
+      "value": 41
     },
     {
       "rank": 5,
-      "name": "a l",
+      "name": "Руслан Иванов",
       "value": 41
     },
     {
@@ -2009,7 +2009,7 @@
     {
       "rank": 16,
       "name": "Ponemonec",
-      "value": 17
+      "value": 18
     },
     {
       "rank": 17,
@@ -2186,7 +2186,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 56
+      "value": 57
     },
     {
       "rank": 2,
@@ -2220,17 +2220,17 @@
     },
     {
       "rank": 8,
+      "name": "Ponemonec",
+      "value": 8
+    },
+    {
+      "rank": 9,
       "name": "Viktor",
       "value": 7
     },
     {
-      "rank": 9,
-      "name": "Aся",
-      "value": 7
-    },
-    {
       "rank": 10,
-      "name": "Ponemonec",
+      "name": "Aся",
       "value": 7
     },
     {
