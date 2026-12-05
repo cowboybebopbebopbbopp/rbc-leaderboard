@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T03:39:37+00:00",
-  "count": 324,
+  "updated": "2026-12-05T04:39:43+00:00",
+  "count": 325,
   "has_movement": true,
   "all": [
     {
@@ -198,7 +198,7 @@
     {
       "rank": 33,
       "name": "Руслан Иванов",
-      "value": 160,
+      "value": 161,
       "move": 2
     },
     {
@@ -384,7 +384,7 @@
     {
       "rank": 64,
       "name": "Marat Miheev",
-      "value": 65,
+      "value": 66,
       "move": -1
     },
     {
@@ -1943,9 +1943,15 @@
     },
     {
       "rank": 324,
+      "name": "-",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 325,
       "name": "vitaliy",
       "value": 0,
-      "move": -3
+      "move": -4
     }
   ],
   "month": [
@@ -1957,7 +1963,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 79
+      "value": 78
     },
     {
       "rank": 3,
@@ -1967,7 +1973,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 46
+      "value": 47
     },
     {
       "rank": 5,
@@ -2214,7 +2220,7 @@
     {
       "rank": 3,
       "name": "Руслан Иванов",
-      "value": 16
+      "value": 17
     },
     {
       "rank": 4,
@@ -2363,67 +2369,67 @@
     },
     {
       "rank": 33,
-      "name": ".",
+      "name": "Marat Miheev",
       "value": 2
     },
     {
       "rank": 34,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 35,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Alex Popov",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Александр",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Олег",
       "value": 1
     },
     {
-      "rank": 44,
-      "name": "X888",
-      "value": 1
-    },
-    {
       "rank": 45,
-      "name": "Marat Miheev",
+      "name": "X888",
       "value": 1
     },
     {
