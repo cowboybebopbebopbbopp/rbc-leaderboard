@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T17:41:07+00:00",
-  "count": 329,
+  "updated": "2026-12-05T18:41:14+00:00",
+  "count": 330,
   "has_movement": true,
   "all": [
     {
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1965,
+      "value": 1966,
       "move": 0
     },
     {
@@ -1043,147 +1043,147 @@
     },
     {
       "rank": 174,
-      "name": "İl",
+      "name": "vitaliy",
       "value": 3,
-      "move": -8
+      "move": 147
     },
     {
       "rank": 175,
-      "name": "Roman",
+      "name": "İl",
       "value": 3,
-      "move": -8
+      "move": -9
     },
     {
       "rank": 176,
-      "name": "Эдуард Анатольевич",
+      "name": "Roman",
       "value": 3,
-      "move": -8
+      "move": -9
     },
     {
       "rank": 177,
-      "name": "Николай Вереск",
+      "name": "Эдуард Анатольевич",
       "value": 3,
-      "move": -8
+      "move": -9
     },
     {
       "rank": 178,
-      "name": "разбитые руки",
+      "name": "Николай Вереск",
       "value": 3,
-      "move": -8
+      "move": -9
     },
     {
       "rank": 179,
+      "name": "разбитые руки",
+      "value": 3,
+      "move": -9
+    },
+    {
+      "rank": 180,
       "name": "Sem TS",
+      "value": 3,
+      "move": -9
+    },
+    {
+      "rank": 181,
+      "name": "Сергей Фролов",
       "value": 3,
       "move": -8
     },
     {
-      "rank": 180,
-      "name": "Сергей Фролов",
-      "value": 3,
-      "move": -7
-    },
-    {
-      "rank": 181,
+      "rank": 182,
       "name": "Роман Земнухов | Ведущий",
       "value": 2,
-      "move": -7
-    },
-    {
-      "rank": 182,
-      "name": "Juli Julia",
-      "value": 2,
-      "move": -7
+      "move": -8
     },
     {
       "rank": 183,
-      "name": "ШКИПЕР #MCS",
+      "name": "Juli Julia",
       "value": 2,
-      "move": -7
+      "move": -8
     },
     {
       "rank": 184,
-      "name": "Валерия Sweetandflow",
+      "name": "ШКИПЕР #MCS",
       "value": 2,
-      "move": -7
+      "move": -8
     },
     {
       "rank": 185,
-      "name": "Lubo",
+      "name": "Валерия Sweetandflow",
       "value": 2,
-      "move": -7
+      "move": -8
     },
     {
       "rank": 186,
-      "name": "Kirill Soppa",
+      "name": "Lubo",
       "value": 2,
-      "move": -7
+      "move": -8
     },
     {
       "rank": 187,
+      "name": "Kirill Soppa",
+      "value": 2,
+      "move": -8
+    },
+    {
+      "rank": 188,
       "name": "dg",
+      "value": 2,
+      "move": -8
+    },
+    {
+      "rank": 189,
+      "name": "Arewoe",
       "value": 2,
       "move": -7
     },
     {
-      "rank": 188,
-      "name": "Arewoe",
-      "value": 2,
-      "move": -6
-    },
-    {
-      "rank": 189,
+      "rank": 190,
       "name": "Мон Ами",
       "value": 2,
-      "move": -6
-    },
-    {
-      "rank": 190,
-      "name": "Ольга",
-      "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 191,
-      "name": "Jeffrey",
+      "name": "Ольга",
       "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 192,
-      "name": "А В",
+      "name": "Jeffrey",
       "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 193,
-      "name": "Nikita",
+      "name": "А В",
       "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 194,
-      "name": "Дмитрий",
+      "name": "Nikita",
       "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 195,
-      "name": "Alissa Her",
+      "name": "Дмитрий",
       "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 196,
-      "name": "Y. Yastrebov",
+      "name": "Alissa Her",
       "value": 2,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 197,
-      "name": "vitaliy",
+      "name": "Y. Yastrebov",
       "value": 2,
-      "move": 124
+      "move": -7
     },
     {
       "rank": 198,
@@ -1976,13 +1976,19 @@
       "name": "Sergey S",
       "value": 1,
       "move": null
+    },
+    {
+      "rank": 330,
+      "name": "tdt45",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 217
     },
     {
       "rank": 2,
@@ -1992,7 +1998,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 70
+      "value": 71
     },
     {
       "rank": 4,
@@ -2056,12 +2062,12 @@
     },
     {
       "rank": 16,
-      "name": "Ponemonec",
-      "value": 16
+      "name": "Vitaliy",
+      "value": 15
     },
     {
       "rank": 17,
-      "name": "Vitaliy",
+      "name": "Ponemonec",
       "value": 15
     },
     {
@@ -2136,12 +2142,12 @@
     },
     {
       "rank": 32,
-      "name": "lefkorosos",
-      "value": 9
+      "name": "Алексей",
+      "value": 8
     },
     {
       "rank": 33,
-      "name": "Алексей",
+      "name": "lefkorosos",
       "value": 8
     },
     {
@@ -2239,7 +2245,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 31
+      "value": 32
     },
     {
       "rank": 3,
@@ -2363,57 +2369,57 @@
     },
     {
       "rank": 27,
-      "name": "lefkorosos",
+      "name": "vitaliy",
       "value": 3
     },
     {
       "rank": 28,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 3
     },
     {
       "rank": 29,
+      "name": "Sonic",
+      "value": 3
+    },
+    {
+      "rank": 30,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "Один Знакомый",
       "value": 2
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Князь Владимир С",
       "value": 2
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Petia Piatov",
       "value": 2
     },
     {
-      "rank": 36,
-      "name": "Александр",
-      "value": 2
-    },
-    {
       "rank": 37,
-      "name": "vitaliy",
+      "name": "Александр",
       "value": 2
     },
     {
