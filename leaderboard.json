@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:41:27+00:00",
+  "updated": "2026-12-05T21:41:33+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -863,51 +863,51 @@
     },
     {
       "rank": 144,
-      "name": "Капибара",
-      "value": 5,
-      "move": -5
+      "name": "-",
+      "value": 6,
+      "move": null
     },
     {
       "rank": 145,
-      "name": "Станислав Баев",
+      "name": "Капибара",
       "value": 5,
-      "move": -5
+      "move": -6
     },
     {
       "rank": 146,
-      "name": "Renat 🇷🇺🏴‍☠️",
+      "name": "Станислав Баев",
       "value": 5,
-      "move": -5
+      "move": -6
     },
     {
       "rank": 147,
-      "name": "🌝",
+      "name": "Renat 🇷🇺🏴‍☠️",
       "value": 5,
-      "move": -5
+      "move": -6
     },
     {
       "rank": 148,
-      "name": "МС💬💪",
+      "name": "🌝",
       "value": 5,
-      "move": 24
+      "move": -6
     },
     {
       "rank": 149,
-      "name": "Borz",
+      "name": "МС💬💪",
       "value": 5,
-      "move": -6
+      "move": 23
     },
     {
       "rank": 150,
-      "name": "Ekaterina 🌹",
+      "name": "Borz",
       "value": 5,
-      "move": -6
+      "move": -7
     },
     {
       "rank": 151,
-      "name": "-",
+      "name": "Ekaterina 🌹",
       "value": 5,
-      "move": null
+      "move": -7
     },
     {
       "rank": 152,
@@ -1097,217 +1097,217 @@
     },
     {
       "rank": 183,
-      "name": "Роман Земнухов | Ведущий",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 184,
-      "name": "Juli Julia",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 185,
-      "name": "ШКИПЕР #MCS",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 186,
-      "name": "Валерия Sweetandflow",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 187,
-      "name": "Lubo",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 188,
-      "name": "Kirill Soppa",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 189,
-      "name": "dg",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 190,
-      "name": "Arewoe",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 191,
-      "name": "Мон Ами",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 192,
-      "name": "Ольга",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 193,
-      "name": "Jeffrey",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 194,
-      "name": "А В",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 195,
-      "name": "Nikita",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 196,
-      "name": "Дмитрий",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 197,
-      "name": "Alissa Her",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 198,
-      "name": "Y. Yastrebov",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 199,
-      "name": "Petr Vasenkov",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 200,
-      "name": "Артемий Жданов",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 201,
-      "name": "Олег Галицин",
-      "value": 2,
-      "move": -8
-    },
-    {
-      "rank": 202,
-      "name": "Alexandro",
-      "value": 2,
-      "move": 58
-    },
-    {
-      "rank": 203,
-      "name": "Andrey Tukhkanen",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 204,
-      "name": "P!xel.Cat",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 205,
-      "name": "FiveFingers",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 206,
-      "name": "rozor",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 207,
-      "name": "Alix Alix",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 208,
-      "name": "new balance",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 209,
-      "name": "Денис П.",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 210,
-      "name": "Mcull",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 211,
-      "name": "Н С",
-      "value": 2,
-      "move": -9
-    },
-    {
-      "rank": 212,
-      "name": "Елена",
-      "value": 2,
-      "move": 95
-    },
-    {
-      "rank": 213,
-      "name": "Никита Калинин",
-      "value": 2,
-      "move": -10
-    },
-    {
-      "rank": 214,
-      "name": "Alex Popov",
-      "value": 2,
-      "move": -10
-    },
-    {
-      "rank": 215,
-      "name": "Sergey",
-      "value": 2,
-      "move": -10
-    },
-    {
-      "rank": 216,
-      "name": "Сергей Звездулькин",
-      "value": 2,
-      "move": -10
-    },
-    {
-      "rank": 217,
-      "name": "dich",
-      "value": 2,
+      "name": "Коц Матрос",
+      "value": 3,
       "move": null
     },
     {
+      "rank": 184,
+      "name": "Роман Земнухов | Ведущий",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 185,
+      "name": "Juli Julia",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 186,
+      "name": "ШКИПЕР #MCS",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 187,
+      "name": "Валерия Sweetandflow",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 188,
+      "name": "Lubo",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 189,
+      "name": "Kirill Soppa",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 190,
+      "name": "dg",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 191,
+      "name": "Arewoe",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 192,
+      "name": "Мон Ами",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 193,
+      "name": "Ольга",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 194,
+      "name": "Jeffrey",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 195,
+      "name": "А В",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 196,
+      "name": "Nikita",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 197,
+      "name": "Дмитрий",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 198,
+      "name": "Alissa Her",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 199,
+      "name": "Y. Yastrebov",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 200,
+      "name": "Petr Vasenkov",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 201,
+      "name": "Артемий Жданов",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 202,
+      "name": "Олег Галицин",
+      "value": 2,
+      "move": -9
+    },
+    {
+      "rank": 203,
+      "name": "Alexandro",
+      "value": 2,
+      "move": 57
+    },
+    {
+      "rank": 204,
+      "name": "Andrey Tukhkanen",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 205,
+      "name": "P!xel.Cat",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 206,
+      "name": "FiveFingers",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 207,
+      "name": "rozor",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 208,
+      "name": "Alix Alix",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 209,
+      "name": "new balance",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 210,
+      "name": "Денис П.",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 211,
+      "name": "Mcull",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 212,
+      "name": "Н С",
+      "value": 2,
+      "move": -10
+    },
+    {
+      "rank": 213,
+      "name": "Елена",
+      "value": 2,
+      "move": 94
+    },
+    {
+      "rank": 214,
+      "name": "Никита Калинин",
+      "value": 2,
+      "move": -11
+    },
+    {
+      "rank": 215,
+      "name": "Alex Popov",
+      "value": 2,
+      "move": -11
+    },
+    {
+      "rank": 216,
+      "name": "Sergey",
+      "value": 2,
+      "move": -11
+    },
+    {
+      "rank": 217,
+      "name": "Сергей Звездулькин",
+      "value": 2,
+      "move": -11
+    },
+    {
       "rank": 218,
-      "name": "Коц Матрос",
+      "name": "dich",
       "value": 2,
       "move": null
     },
@@ -2183,18 +2183,18 @@
     },
     {
       "rank": 39,
-      "name": "Mikhail",
+      "name": "-",
       "value": 5
     },
     {
       "rank": 40,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "Mikhail",
       "value": 5
     },
     {
       "rank": 41,
-      "name": "-",
-      "value": 4
+      "name": "t.me/hapexoᚾK1T",
+      "value": 5
     },
     {
       "rank": 42,
@@ -2335,23 +2335,23 @@
     },
     {
       "rank": 19,
-      "name": "Серхио Ле'Трас",
+      "name": "-",
       "value": 5
     },
     {
       "rank": 20,
-      "name": "Eugene",
+      "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
       "rank": 21,
-      "name": "Charlie Shefelman",
+      "name": "Eugene",
       "value": 5
     },
     {
       "rank": 22,
-      "name": "-",
-      "value": 4
+      "name": "Charlie Shefelman",
+      "value": 5
     },
     {
       "rank": 23,
