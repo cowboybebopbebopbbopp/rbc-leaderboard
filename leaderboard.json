@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:40:28+00:00",
+  "updated": "2026-12-05T12:40:34+00:00",
   "count": 328,
   "has_movement": true,
   "all": [
@@ -240,7 +240,7 @@
     {
       "rank": 40,
       "name": "SPM",
-      "value": 136,
+      "value": 137,
       "move": 1
     },
     {
@@ -1976,7 +1976,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 217
     },
     {
       "rank": 2,
@@ -2001,7 +2001,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 43
+      "value": 44
     },
     {
       "rank": 7,
@@ -2267,13 +2267,13 @@
     },
     {
       "rank": 9,
-      "name": "Aся",
+      "name": "SPM",
       "value": 8
     },
     {
       "rank": 10,
-      "name": "SPM",
-      "value": 7
+      "name": "Aся",
+      "value": 8
     },
     {
       "rank": 11,
@@ -2307,42 +2307,42 @@
     },
     {
       "rank": 17,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 5
-    },
-    {
-      "rank": 18,
       "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Сергей",
       "value": 5
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Marina",
       "value": 5
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Eugene",
       "value": 4
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Charlie Shefelman",
       "value": 4
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "terminal lucidity",
+      "value": 3
+    },
+    {
+      "rank": 24,
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 3
     },
     {
