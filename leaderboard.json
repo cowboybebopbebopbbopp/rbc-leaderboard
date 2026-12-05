@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:41:33+00:00",
+  "updated": "2026-12-05T22:41:33+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -120,7 +120,7 @@
     {
       "rank": 20,
       "name": "🤗",
-      "value": 330,
+      "value": 331,
       "move": 0
     },
     {
@@ -1999,7 +1999,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 76
+      "value": 75
     },
     {
       "rank": 3,
@@ -2425,72 +2425,72 @@
     },
     {
       "rank": 37,
-      "name": "МС💬💪",
+      "name": "🤗",
       "value": 2
     },
     {
       "rank": 38,
-      "name": ".",
+      "name": "МС💬💪",
       "value": 2
     },
     {
       "rank": 39,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 40,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Sem TS",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Alex Popov",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 49,
-      "name": "Mikhail",
-      "value": 1
-    },
-    {
       "rank": 50,
-      "name": "Олег",
+      "name": "Mikhail",
       "value": 1
     }
   ]
