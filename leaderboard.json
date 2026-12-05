@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T18:41:14+00:00",
+  "updated": "2026-12-05T19:41:20+00:00",
   "count": 330,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6019,
+      "value": 6020,
       "move": 0
     },
     {
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1966,
+      "value": 1968,
       "move": 0
     },
     {
@@ -617,39 +617,39 @@
     },
     {
       "rank": 103,
-      "name": "Антон",
-      "value": 17,
-      "move": -3
+      "name": "Puma",
+      "value": 18,
+      "move": null
     },
     {
       "rank": 104,
-      "name": "Anatoly Shadrin",
+      "name": "Антон",
       "value": 17,
-      "move": -3
+      "move": -4
     },
     {
       "rank": 105,
-      "name": "Advokat Krysanov",
+      "name": "Anatoly Shadrin",
       "value": 17,
-      "move": -3
+      "move": -4
     },
     {
       "rank": 106,
-      "name": "Money",
+      "name": "Advokat Krysanov",
       "value": 17,
-      "move": -3
+      "move": -4
     },
     {
       "rank": 107,
-      "name": "Sonic",
+      "name": "Money",
       "value": 17,
-      "move": -3
+      "move": -4
     },
     {
       "rank": 108,
-      "name": "Puma",
+      "name": "Sonic",
       "value": 17,
-      "move": null
+      "move": -4
     },
     {
       "rank": 109,
@@ -1988,7 +1988,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 217
+      "value": 218
     },
     {
       "rank": 2,
@@ -1998,7 +1998,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 71
+      "value": 73
     },
     {
       "rank": 4,
@@ -2240,12 +2240,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 57
+      "value": 58
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 32
+      "value": 34
     },
     {
       "rank": 3,
@@ -2344,17 +2344,17 @@
     },
     {
       "rank": 22,
-      "name": "Marina",
-      "value": 5
-    },
-    {
-      "rank": 23,
       "name": "-",
       "value": 4
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Marat Miheev",
+      "value": 4
+    },
+    {
+      "rank": 24,
+      "name": "Marina",
       "value": 4
     },
     {
