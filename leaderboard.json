@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:41:33+00:00",
+  "updated": "2026-12-05T23:41:34+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -2113,17 +2113,17 @@
     },
     {
       "rank": 25,
-      "name": "Сергей",
-      "value": 11
-    },
-    {
-      "rank": 26,
       "name": "Don Michele Corleone",
       "value": 11
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Logrus",
+      "value": 10
+    },
+    {
+      "rank": 27,
+      "name": "Сергей",
       "value": 10
     },
     {
