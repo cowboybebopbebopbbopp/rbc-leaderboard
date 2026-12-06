@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:41:34+00:00",
+  "updated": "2026-12-06T01:41:35+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -2014,7 +2014,7 @@
     {
       "rank": 5,
       "name": "SPM",
-      "value": 47
+      "value": 46
     },
     {
       "rank": 6,
@@ -2078,27 +2078,27 @@
     },
     {
       "rank": 18,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 14
-    },
-    {
-      "rank": 19,
       "name": "Анастасия D",
       "value": 14
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "L G",
       "value": 14
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Синдбад Мореход",
       "value": 14
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Manis Love",
+      "value": 13
+    },
+    {
+      "rank": 22,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 13
     },
     {
@@ -2118,28 +2118,28 @@
     },
     {
       "rank": 26,
-      "name": "Logrus",
-      "value": 10
-    },
-    {
-      "rank": 27,
       "name": "Сергей",
       "value": 10
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Oleg Maksimov",
       "value": 10
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Marina",
       "value": 10
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": ".",
       "value": 10
+    },
+    {
+      "rank": 30,
+      "name": "Logrus",
+      "value": 9
     },
     {
       "rank": 31,
