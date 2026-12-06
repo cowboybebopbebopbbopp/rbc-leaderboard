@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:59:15+00:00",
+  "updated": "2026-12-06T14:59:16+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -2178,17 +2178,17 @@
     },
     {
       "rank": 38,
-      "name": "I",
-      "value": 6
-    },
-    {
-      "rank": 39,
       "name": "Юрий",
       "value": 5
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Mikhail",
+      "value": 5
+    },
+    {
+      "rank": 40,
+      "name": "I",
       "value": 5
     },
     {
@@ -2345,23 +2345,23 @@
     },
     {
       "rank": 21,
-      "name": "A.",
-      "value": 4
-    },
-    {
-      "rank": 22,
       "name": "Серхио Ле'Трас",
       "value": 4
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Marina",
       "value": 4
+    },
+    {
+      "rank": 24,
+      "name": "A.",
+      "value": 3
     },
     {
       "rank": 25,
