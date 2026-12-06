@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T14:59:16+00:00",
+  "updated": "2026-12-06T15:59:16+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6020,
+      "value": 6023,
       "move": 0
     },
     {
@@ -185,15 +185,15 @@
     },
     {
       "rank": 31,
-      "name": "Константин",
-      "value": 169,
-      "move": -1
+      "name": "Юрий",
+      "value": 170,
+      "move": 0
     },
     {
       "rank": 32,
-      "name": "Юрий",
+      "name": "Константин",
       "value": 169,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 33,
@@ -294,7 +294,7 @@
     {
       "rank": 49,
       "name": "terminal lucidity",
-      "value": 108,
+      "value": 110,
       "move": 1
     },
     {
@@ -1994,7 +1994,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 212
+      "value": 215
     },
     {
       "rank": 2,
@@ -2009,7 +2009,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 47
+      "value": 46
     },
     {
       "rank": 5,
@@ -2168,27 +2168,27 @@
     },
     {
       "rank": 36,
-      "name": "-",
+      "name": "Юрий",
       "value": 6
     },
     {
       "rank": 37,
-      "name": "Eugene",
+      "name": "-",
       "value": 6
     },
     {
       "rank": 38,
-      "name": "Юрий",
-      "value": 5
+      "name": "Eugene",
+      "value": 6
     },
     {
       "rank": 39,
-      "name": "Mikhail",
+      "name": "terminal lucidity",
       "value": 5
     },
     {
       "rank": 40,
-      "name": "I",
+      "name": "Mikhail",
       "value": 5
     },
     {
@@ -2203,22 +2203,22 @@
     },
     {
       "rank": 43,
-      "name": "Marat Miheev",
+      "name": "I",
       "value": 4
     },
     {
       "rank": 44,
-      "name": "ᴦоᴧод",
+      "name": "Marat Miheev",
       "value": 4
     },
     {
       "rank": 45,
-      "name": "Виталий",
-      "value": 3
+      "name": "ᴦоᴧод",
+      "value": 4
     },
     {
       "rank": 46,
-      "name": "terminal lucidity",
+      "name": "Виталий",
       "value": 3
     },
     {
@@ -2246,7 +2246,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 57
+      "value": 60
     },
     {
       "rank": 2,
@@ -2300,93 +2300,93 @@
     },
     {
       "rank": 12,
-      "name": "-",
+      "name": "Юрий",
       "value": 6
     },
     {
       "rank": 13,
-      "name": "Vitaliy",
+      "name": "-",
       "value": 6
     },
     {
       "rank": 14,
-      "name": "PiratesOfMining",
+      "name": "Vitaliy",
       "value": 6
     },
     {
       "rank": 15,
-      "name": "Сергей",
+      "name": "PiratesOfMining",
       "value": 6
     },
     {
       "rank": 16,
-      "name": "Charlie Shefelman",
+      "name": "Сергей",
       "value": 6
     },
     {
       "rank": 17,
-      "name": "Синдбад Мореход",
+      "name": "Charlie Shefelman",
       "value": 6
     },
     {
       "rank": 18,
-      "name": "Ponemonec",
+      "name": "Синдбад Мореход",
       "value": 6
     },
     {
       "rank": 19,
-      "name": "Юрий",
-      "value": 5
+      "name": "Ponemonec",
+      "value": 6
     },
     {
       "rank": 20,
-      "name": "Eugene",
+      "name": "terminal lucidity",
       "value": 5
     },
     {
       "rank": 21,
+      "name": "Eugene",
+      "value": 5
+    },
+    {
+      "rank": 22,
       "name": "Серхио Ле'Трас",
       "value": 4
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Marina",
       "value": 4
     },
     {
-      "rank": 24,
-      "name": "A.",
-      "value": 3
-    },
-    {
       "rank": 25,
-      "name": "terminal lucidity",
-      "value": 3
-    },
-    {
-      "rank": 26,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "vitaliy",
       "value": 3
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Sonic",
       "value": 3
+    },
+    {
+      "rank": 29,
+      "name": "A.",
+      "value": 2
     },
     {
       "rank": 30,
