@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:59:18+00:00",
+  "updated": "2026-12-06T19:59:18+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -1994,7 +1994,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 211
+      "value": 210
     },
     {
       "rank": 2,
@@ -2256,7 +2256,7 @@
     {
       "rank": 3,
       "name": "Руслан Иванов",
-      "value": 20
+      "value": 18
     },
     {
       "rank": 4,
@@ -2270,17 +2270,17 @@
     },
     {
       "rank": 6,
-      "name": "@wavesscalper",
-      "value": 12
-    },
-    {
-      "rank": 7,
       "name": "a l",
       "value": 11
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "🅾🅻🅶🅰",
+      "value": 11
+    },
+    {
+      "rank": 8,
+      "name": "@wavesscalper",
       "value": 11
     },
     {
