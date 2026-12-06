@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:41:36+00:00",
+  "updated": "2026-12-06T04:41:37+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -197,15 +197,15 @@
     },
     {
       "rank": 33,
-      "name": "Юрий",
+      "name": "Руслан Иванов",
       "value": 163,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 34,
-      "name": "Руслан Иванов",
-      "value": 162,
-      "move": -1
+      "name": "Юрий",
+      "value": 163,
+      "move": -2
     },
     {
       "rank": 35,
@@ -221,15 +221,15 @@
     },
     {
       "rank": 37,
-      "name": "-",
-      "value": 150,
-      "move": -1
+      "name": "Charlie Shefelman",
+      "value": 151,
+      "move": 2
     },
     {
       "rank": 38,
-      "name": "Charlie Shefelman",
+      "name": "-",
       "value": 150,
-      "move": 1
+      "move": -2
     },
     {
       "rank": 39,
@@ -2009,7 +2009,7 @@
     {
       "rank": 4,
       "name": "Руслан Иванов",
-      "value": 48
+      "value": 49
     },
     {
       "rank": 5,
@@ -2053,13 +2053,13 @@
     },
     {
       "rank": 13,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "name": "Charlie Shefelman",
       "value": 20
     },
     {
       "rank": 14,
-      "name": "Charlie Shefelman",
-      "value": 19
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 20
     },
     {
       "rank": 15,
@@ -2078,27 +2078,27 @@
     },
     {
       "rank": 18,
-      "name": "Анастасия D",
-      "value": 14
-    },
-    {
-      "rank": 19,
       "name": "L G",
       "value": 14
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Синдбад Мореход",
       "value": 14
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Manis Love",
       "value": 13
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 13
+    },
+    {
+      "rank": 22,
+      "name": "Анастасия D",
       "value": 13
     },
     {
@@ -2256,7 +2256,7 @@
     {
       "rank": 3,
       "name": "Руслан Иванов",
-      "value": 18
+      "value": 19
     },
     {
       "rank": 4,
@@ -2265,13 +2265,13 @@
     },
     {
       "rank": 5,
-      "name": "a l",
+      "name": "Viktor",
       "value": 13
     },
     {
       "rank": 6,
-      "name": "Viktor",
-      "value": 13
+      "name": "a l",
+      "value": 12
     },
     {
       "rank": 7,
@@ -2300,32 +2300,32 @@
     },
     {
       "rank": 12,
+      "name": "Charlie Shefelman",
+      "value": 7
+    },
+    {
+      "rank": 13,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Vitaliy",
       "value": 6
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "PiratesOfMining",
       "value": 6
     },
     {
-      "rank": 16,
-      "name": "Сергей",
-      "value": 6
-    },
-    {
       "rank": 17,
-      "name": "Charlie Shefelman",
+      "name": "Сергей",
       "value": 6
     },
     {
