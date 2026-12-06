@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:41:35+00:00",
+  "updated": "2026-12-06T03:41:36+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -833,39 +833,39 @@
     },
     {
       "rank": 139,
-      "name": "Александр Николаев",
-      "value": 6,
-      "move": -4
+      "name": "-",
+      "value": 7,
+      "move": null
     },
     {
       "rank": 140,
-      "name": "AK",
+      "name": "Александр Николаев",
       "value": 6,
-      "move": -4
+      "move": -5
     },
     {
       "rank": 141,
-      "name": "Max⚡️",
+      "name": "AK",
       "value": 6,
-      "move": -4
+      "move": -5
     },
     {
       "rank": 142,
-      "name": "Андрей",
+      "name": "Max⚡️",
       "value": 6,
-      "move": -4
+      "move": -5
     },
     {
       "rank": 143,
-      "name": "M",
+      "name": "Андрей",
       "value": 6,
-      "move": -4
+      "move": -5
     },
     {
       "rank": 144,
-      "name": "-",
+      "name": "M",
       "value": 6,
-      "move": null
+      "move": -5
     },
     {
       "rank": 145,
@@ -2173,17 +2173,17 @@
     },
     {
       "rank": 37,
-      "name": "Eugene",
+      "name": "-",
       "value": 6
     },
     {
       "rank": 38,
-      "name": "Юрий",
-      "value": 5
+      "name": "Eugene",
+      "value": 6
     },
     {
       "rank": 39,
-      "name": "-",
+      "name": "Юрий",
       "value": 5
     },
     {
@@ -2305,42 +2305,42 @@
     },
     {
       "rank": 13,
-      "name": "Vitaliy",
+      "name": "-",
       "value": 6
     },
     {
       "rank": 14,
-      "name": "PiratesOfMining",
+      "name": "Vitaliy",
       "value": 6
     },
     {
       "rank": 15,
-      "name": "Сергей",
+      "name": "PiratesOfMining",
       "value": 6
     },
     {
       "rank": 16,
-      "name": "Charlie Shefelman",
+      "name": "Сергей",
       "value": 6
     },
     {
       "rank": 17,
-      "name": "Синдбад Мореход",
+      "name": "Charlie Shefelman",
       "value": 6
     },
     {
       "rank": 18,
-      "name": "Ponemonec",
+      "name": "Синдбад Мореход",
       "value": 6
     },
     {
       "rank": 19,
-      "name": "Юрий",
-      "value": 5
+      "name": "Ponemonec",
+      "value": 6
     },
     {
       "rank": 20,
-      "name": "-",
+      "name": "Юрий",
       "value": 5
     },
     {
