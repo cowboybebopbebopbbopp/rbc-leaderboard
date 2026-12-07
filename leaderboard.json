@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T18:00:31+00:00",
+  "updated": "2026-12-07T19:00:31+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6028,
+      "value": 6029,
       "move": 0
     },
     {
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2017,
+      "value": 2018,
       "move": 0
     },
     {
@@ -2006,26 +2006,26 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 212
+      "value": 213
     },
     {
       "rank": 2,
+      "name": "🅾🅻🅶🅰",
+      "value": 74
+    },
+    {
+      "rank": 3,
       "name": "Archie",
       "value": 73
     },
     {
-      "rank": 3,
-      "name": "🅾🅻🅶🅰",
-      "value": 73
-    },
-    {
       "rank": 4,
-      "name": "Руслан Иванов",
-      "value": 48
+      "name": "SPM",
+      "value": 47
     },
     {
       "rank": 5,
-      "name": "SPM",
+      "name": "Руслан Иванов",
       "value": 47
     },
     {
@@ -2225,32 +2225,32 @@
     },
     {
       "rank": 45,
-      "name": "LlirikMK",
-      "value": 3
-    },
-    {
-      "rank": 46,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Bazylev Nickolai",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "🤗",
+      "value": 3
+    },
+    {
+      "rank": 50,
+      "name": "t.me/hapexoᚾK1T",
       "value": 3
     }
   ],
@@ -2263,7 +2263,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 34
+      "value": 33
     },
     {
       "rank": 3,
@@ -2293,7 +2293,7 @@
     {
       "rank": 8,
       "name": "🅾🅻🅶🅰",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 9,
@@ -2342,23 +2342,23 @@
     },
     {
       "rank": 18,
-      "name": "Юрий",
-      "value": 5
-    },
-    {
-      "rank": 19,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "PiratesOfMining",
       "value": 5
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Eugene",
       "value": 5
+    },
+    {
+      "rank": 21,
+      "name": "Юрий",
+      "value": 4
     },
     {
       "rank": 22,
