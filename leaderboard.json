@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T16:00:29+00:00",
-  "count": 332,
+  "updated": "2026-12-07T17:00:30+00:00",
+  "count": 333,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6027,
+      "value": 6028,
       "move": 0
     },
     {
@@ -17,8 +17,8 @@
     },
     {
       "rank": 3,
-      "name": "🅾🅻🅶🅰 ✨️",
-      "value": 2014,
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "value": 2016,
       "move": 0
     },
     {
@@ -515,39 +515,39 @@
     },
     {
       "rank": 86,
-      "name": "Don Michele Corleone",
-      "value": 28,
-      "move": 0
+      "name": "Один Знакомый",
+      "value": 29,
+      "move": 5
     },
     {
       "rank": 87,
-      "name": "Marina",
-      "value": 26,
-      "move": 0
+      "name": "Don Michele Corleone",
+      "value": 28,
+      "move": -1
     },
     {
       "rank": 88,
-      "name": "lefkorosos",
+      "name": "Marina",
       "value": 26,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 89,
-      "name": "Petia Piatov",
+      "name": "lefkorosos",
       "value": 26,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 90,
-      "name": "Константин",
-      "value": 25,
-      "move": 0
+      "name": "Petia Piatov",
+      "value": 26,
+      "move": -1
     },
     {
       "rank": 91,
-      "name": "Один Знакомый",
+      "name": "Константин",
       "value": 25,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 92,
@@ -1994,13 +1994,19 @@
       "name": "tdt45",
       "value": 1,
       "move": -1
+    },
+    {
+      "rank": 333,
+      "name": "____R____",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 212
+      "value": 213
     },
     {
       "rank": 2,
@@ -2010,7 +2016,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 71
+      "value": 73
     },
     {
       "rank": 4,
@@ -2064,12 +2070,12 @@
     },
     {
       "rank": 14,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 17
+      "name": "Zero-sum Gamer",
+      "value": 16
     },
     {
       "rank": 15,
-      "name": "Zero-sum Gamer",
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 16
     },
     {
@@ -2179,72 +2185,72 @@
     },
     {
       "rank": 37,
-      "name": "Logrus",
+      "name": "Один Знакомый",
       "value": 6
     },
     {
       "rank": 38,
-      "name": "Eugene",
+      "name": "Logrus",
       "value": 6
     },
     {
       "rank": 39,
+      "name": "Eugene",
+      "value": 6
+    },
+    {
+      "rank": 40,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Mikhail",
       "value": 5
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "ᴦоᴧод",
       "value": 4
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "LlirikMK",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Bazylev Nickolai",
       "value": 3
     },
     {
-      "rank": 49,
-      "name": "🤗",
-      "value": 3
-    },
-    {
       "rank": 50,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "🤗",
       "value": 3
     }
   ],
@@ -2252,7 +2258,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 44
+      "value": 45
     },
     {
       "rank": 2,
@@ -2276,12 +2282,12 @@
     },
     {
       "rank": 6,
-      "name": "Viktor",
-      "value": 13
+      "name": "a l",
+      "value": 12
     },
     {
       "rank": 7,
-      "name": "a l",
+      "name": "Viktor",
       "value": 12
     },
     {
@@ -2291,18 +2297,18 @@
     },
     {
       "rank": 9,
-      "name": "@wavesscalper",
+      "name": "🅾🅻🅶🅰",
       "value": 10
     },
     {
       "rank": 10,
-      "name": "iDiklonius",
-      "value": 9
+      "name": "@wavesscalper",
+      "value": 10
     },
     {
       "rank": 11,
-      "name": "🅾🅻🅶🅰",
-      "value": 8
+      "name": "iDiklonius",
+      "value": 9
     },
     {
       "rank": 12,
@@ -2316,97 +2322,97 @@
     },
     {
       "rank": 14,
-      "name": "L G",
+      "name": "Один Знакомый",
       "value": 6
     },
     {
       "rank": 15,
-      "name": "Синдбад Мореход",
+      "name": "L G",
       "value": 6
     },
     {
       "rank": 16,
-      "name": "Ponemonec",
+      "name": "Синдбад Мореход",
       "value": 6
     },
     {
       "rank": 17,
+      "name": "Ponemonec",
+      "value": 6
+    },
+    {
+      "rank": 18,
       "name": "Юрий",
       "value": 5
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "PiratesOfMining",
       "value": 5
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Серхио Ле'Трас",
       "value": 4
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Marina",
       "value": 4
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "vitaliy",
       "value": 3
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Sonic",
       "value": 3
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "A.",
       "value": 2
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 31,
-      "name": "Виталий",
-      "value": 2
-    },
-    {
       "rank": 32,
-      "name": "Один Знакомый",
+      "name": "Виталий",
       "value": 2
     },
     {
