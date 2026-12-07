@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:00:31+00:00",
+  "updated": "2026-12-07T20:00:32+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2056,7 +2056,7 @@
     {
       "rank": 11,
       "name": "@wavesscalper",
-      "value": 27
+      "value": 26
     },
     {
       "rank": 12,
@@ -2417,92 +2417,92 @@
     },
     {
       "rank": 33,
-      "name": "Князь Владимир С",
-      "value": 2
-    },
-    {
-      "rank": 34,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 36,
-      "name": "lefkorosos",
-      "value": 2
-    },
-    {
-      "rank": 37,
+      "rank": 35,
       "name": "МС💬💪",
       "value": 2
     },
     {
-      "rank": 38,
+      "rank": 36,
       "name": ".",
       "value": 2
     },
     {
-      "rank": 39,
+      "rank": 37,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 38,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 39,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 40,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 41,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 42,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 43,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 44,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 45,
       "name": "Alex Popov",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 46,
       "name": "Petia Piatov",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 47,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 50,
+      "rank": 48,
       "name": "Andrey",
+      "value": 1
+    },
+    {
+      "rank": 49,
+      "name": "X888",
+      "value": 1
+    },
+    {
+      "rank": 50,
+      "name": "Puma",
       "value": 1
     }
   ]
