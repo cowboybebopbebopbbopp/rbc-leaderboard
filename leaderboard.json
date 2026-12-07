@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:00:32+00:00",
+  "updated": "2026-12-07T21:00:32+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -360,7 +360,7 @@
     {
       "rank": 60,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
-      "value": 82,
+      "value": 83,
       "move": 0
     },
     {
@@ -2100,18 +2100,18 @@
     },
     {
       "rank": 20,
-      "name": "Vitaliy",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 13
     },
     {
       "rank": 21,
-      "name": "Анастасия D",
+      "name": "Vitaliy",
       "value": 13
     },
     {
       "rank": 22,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 12
+      "name": "Анастасия D",
+      "value": 13
     },
     {
       "rank": 23,
@@ -2263,7 +2263,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 33
+      "value": 32
     },
     {
       "rank": 3,
@@ -2417,47 +2417,47 @@
     },
     {
       "rank": 33,
-      "name": "Александр",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 2
     },
     {
       "rank": 34,
-      "name": "🤗",
+      "name": "Александр",
       "value": 2
     },
     {
       "rank": 35,
-      "name": "МС💬💪",
+      "name": "🤗",
       "value": 2
     },
     {
       "rank": 36,
-      "name": ".",
+      "name": "МС💬💪",
       "value": 2
     },
     {
       "rank": 37,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 38,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 40,
-      "name": "Елена",
-      "value": 1
-    },
-    {
       "rank": 41,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "name": "Елена",
       "value": 1
     },
     {
