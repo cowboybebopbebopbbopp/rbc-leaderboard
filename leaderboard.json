@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T08:59:25+00:00",
+  "updated": "2026-12-07T09:59:26+00:00",
   "count": 332,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6024,
+      "value": 6025,
       "move": 0
     },
     {
@@ -2025,7 +2025,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 44
+      "value": 42
     },
     {
       "rank": 7,
@@ -2149,22 +2149,22 @@
     },
     {
       "rank": 31,
-      "name": "Logrus",
+      "name": "Алексей",
       "value": 8
     },
     {
       "rank": 32,
-      "name": "Алексей",
-      "value": 8
-    },
-    {
-      "rank": 33,
       "name": "lefkorosos",
       "value": 8
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Алексей",
+      "value": 7
+    },
+    {
+      "rank": 34,
+      "name": "Logrus",
       "value": 7
     },
     {
@@ -2252,7 +2252,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 56
+      "value": 57
     },
     {
       "rank": 2,
