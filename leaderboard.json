@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:59:23+00:00",
+  "updated": "2026-12-07T04:59:23+00:00",
   "count": 331,
   "has_movement": true,
   "all": [
@@ -408,7 +408,7 @@
     {
       "rank": 68,
       "name": "Andrey",
-      "value": 57,
+      "value": 58,
       "move": 0
     },
     {
@@ -2490,7 +2490,7 @@
     },
     {
       "rank": 50,
-      "name": "Олег",
+      "name": "Andrey",
       "value": 1
     }
   ]
