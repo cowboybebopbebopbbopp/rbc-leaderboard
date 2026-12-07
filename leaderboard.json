@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:59:29+00:00",
+  "updated": "2026-12-07T15:00:29+00:00",
   "count": 332,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1395,
+      "value": 1396,
       "move": 0
     },
     {
@@ -551,21 +551,21 @@
     },
     {
       "rank": 92,
-      "name": "ilya Kalashnikov",
+      "name": "X888",
       "value": 23,
-      "move": 0
+      "move": 2
     },
     {
       "rank": 93,
-      "name": "Толян",
-      "value": 22,
-      "move": 0
+      "name": "ilya Kalashnikov",
+      "value": 23,
+      "move": -1
     },
     {
       "rank": 94,
-      "name": "X888",
+      "name": "Толян",
       "value": 22,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 95,
@@ -2025,7 +2025,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 42
+      "value": 43
     },
     {
       "rank": 7,
@@ -2224,27 +2224,27 @@
     },
     {
       "rank": 46,
-      "name": "Виталий",
-      "value": 3
-    },
-    {
-      "rank": 47,
       "name": "LlirikMK",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Серж",
+      "value": 3
+    },
+    {
+      "rank": 50,
+      "name": "Bazylev Nickolai",
       "value": 3
     }
   ],
@@ -2252,7 +2252,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 48
+      "value": 47
     },
     {
       "rank": 2,
@@ -2282,7 +2282,7 @@
     {
       "rank": 7,
       "name": "a l",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 8,
