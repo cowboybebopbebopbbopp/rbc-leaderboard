@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:00:35+00:00",
+  "updated": "2026-12-08T03:00:35+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2006,7 +2006,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 213
+      "value": 212
     },
     {
       "rank": 2,
@@ -2095,17 +2095,17 @@
     },
     {
       "rank": 19,
-      "name": "Синдбад Мореход",
-      "value": 14
-    },
-    {
-      "rank": 20,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 13
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Vitaliy",
+      "value": 13
+    },
+    {
+      "rank": 21,
+      "name": "Синдбад Мореход",
       "value": 13
     },
     {
@@ -2155,102 +2155,102 @@
     },
     {
       "rank": 31,
-      "name": "Алексей",
-      "value": 8
-    },
-    {
-      "rank": 32,
       "name": "lefkorosos",
       "value": 8
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Алексей",
       "value": 7
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Sonic",
       "value": 7
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Юрий",
       "value": 6
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Logrus",
       "value": 6
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Eugene",
       "value": 6
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Mikhail",
       "value": 5
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "ᴦоᴧод",
       "value": 4
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Bazylev Nickolai",
       "value": 3
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "🤗",
       "value": 3
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "t.me/hapexoᚾK1T",
+      "value": 3
+    },
+    {
+      "rank": 50,
+      "name": "vitaliy",
       "value": 3
     }
   ],
