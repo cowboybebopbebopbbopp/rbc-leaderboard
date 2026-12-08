@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:00:38+00:00",
+  "updated": "2026-12-08T09:00:39+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2297,18 +2297,18 @@
     },
     {
       "rank": 9,
-      "name": "Aся",
-      "value": 10
-    },
-    {
-      "rank": 10,
       "name": "@wavesscalper",
       "value": 10
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "iDiklonius",
       "value": 9
+    },
+    {
+      "rank": 11,
+      "name": "Aся",
+      "value": 8
     },
     {
       "rank": 12,
