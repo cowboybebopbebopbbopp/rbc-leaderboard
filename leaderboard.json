@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T15:00:43+00:00",
+  "updated": "2026-12-08T16:00:44+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6032,
+      "value": 6034,
       "move": 0
     },
     {
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2020,
+      "value": 2021,
       "move": 0
     },
     {
@@ -2006,7 +2006,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 215
+      "value": 217
     },
     {
       "rank": 2,
@@ -2258,12 +2258,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 36
+      "value": 38
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 27
+      "value": 26
     },
     {
       "rank": 3,
@@ -2282,17 +2282,17 @@
     },
     {
       "rank": 6,
-      "name": "🅾🅻🅶🅰",
-      "value": 13
-    },
-    {
-      "rank": 7,
       "name": "Viktor",
       "value": 12
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "a l",
+      "value": 11
+    },
+    {
+      "rank": 8,
+      "name": "🅾🅻🅶🅰",
       "value": 11
     },
     {
@@ -2312,33 +2312,33 @@
     },
     {
       "rank": 12,
-      "name": "Aся",
-      "value": 6
-    },
-    {
-      "rank": 13,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "L G",
       "value": 6
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Синдбад Мореход",
       "value": 6
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Ponemonec",
       "value": 6
+    },
+    {
+      "rank": 17,
+      "name": "Aся",
+      "value": 5
     },
     {
       "rank": 18,
@@ -2362,27 +2362,27 @@
     },
     {
       "rank": 22,
-      "name": "Серхио Ле'Трас",
-      "value": 4
-    },
-    {
-      "rank": 23,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Marina",
       "value": 4
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Юрий",
+      "value": 3
+    },
+    {
+      "rank": 26,
+      "name": "Серхио Ле'Трас",
       "value": 3
     },
     {
