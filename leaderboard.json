@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:00:38+00:00",
+  "updated": "2026-12-08T08:00:38+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2105,22 +2105,22 @@
     },
     {
       "rank": 21,
-      "name": "Синдбад Мореход",
-      "value": 13
-    },
-    {
-      "rank": 22,
       "name": "PiratesOfMining",
       "value": 12
     },
     {
-      "rank": 23,
-      "name": "Анастасия D",
+      "rank": 22,
+      "name": "Синдбад Мореход",
       "value": 12
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "A.",
+      "value": 11
+    },
+    {
+      "rank": 24,
+      "name": "Анастасия D",
       "value": 11
     },
     {
