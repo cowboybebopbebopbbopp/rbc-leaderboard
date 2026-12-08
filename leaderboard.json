@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:00:39+00:00",
+  "updated": "2026-12-08T10:00:39+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2020,13 +2020,13 @@
     },
     {
       "rank": 4,
-      "name": "SPM",
+      "name": "Руслан Иванов",
       "value": 47
     },
     {
       "rank": 5,
-      "name": "Руслан Иванов",
-      "value": 47
+      "name": "SPM",
+      "value": 46
     },
     {
       "rank": 6,
@@ -2105,17 +2105,17 @@
     },
     {
       "rank": 21,
-      "name": "PiratesOfMining",
-      "value": 12
-    },
-    {
-      "rank": 22,
       "name": "Синдбад Мореход",
       "value": 12
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "A.",
+      "value": 11
+    },
+    {
+      "rank": 23,
+      "name": "PiratesOfMining",
       "value": 11
     },
     {
@@ -2258,7 +2258,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 40
+      "value": 38
     },
     {
       "rank": 2,
@@ -2308,7 +2308,7 @@
     {
       "rank": 11,
       "name": "Aся",
-      "value": 8
+      "value": 7
     },
     {
       "rank": 12,
@@ -2397,57 +2397,57 @@
     },
     {
       "rank": 29,
-      "name": "A.",
-      "value": 2
-    },
-    {
-      "rank": 30,
       "name": "Manis Love",
       "value": 2
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 2
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "МС💬💪",
       "value": 2
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": ".",
       "value": 2
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "BORIS A.",
+      "value": 1
+    },
+    {
+      "rank": 39,
+      "name": "A.",
       "value": 1
     },
     {
