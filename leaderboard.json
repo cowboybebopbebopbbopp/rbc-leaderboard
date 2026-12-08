@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:00:39+00:00",
+  "updated": "2026-12-08T11:00:41+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -216,7 +216,7 @@
     {
       "rank": 36,
       "name": "Charlie Shefelman",
-      "value": 159,
+      "value": 160,
       "move": 0
     },
     {
@@ -947,117 +947,117 @@
     },
     {
       "rank": 158,
-      "name": "Simany",
+      "name": "vitaliy",
       "value": 4,
-      "move": -1
+      "move": 17
     },
     {
       "rank": 159,
-      "name": "E X O",
+      "name": "Simany",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 160,
-      "name": ".section stub",
+      "name": "E X O",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 161,
-      "name": "Марина",
+      "name": ".section stub",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 162,
-      "name": "Андрей",
+      "name": "Марина",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 163,
-      "name": "MEMBER.",
+      "name": "Андрей",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 164,
-      "name": "Ilya",
-      "value": 3,
-      "move": -1
+      "name": "MEMBER.",
+      "value": 4,
+      "move": -2
     },
     {
       "rank": 165,
-      "name": "Darya",
+      "name": "Ilya",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 166,
-      "name": "Samurai_1",
+      "name": "Darya",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 167,
-      "name": "❤️",
+      "name": "Samurai_1",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 168,
-      "name": "Юрий",
+      "name": "❤️",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 169,
-      "name": "Sviat",
+      "name": "Юрий",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 170,
-      "name": "1",
+      "name": "Sviat",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 171,
-      "name": "Neztor",
+      "name": "1",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 172,
-      "name": "Максим",
+      "name": "Neztor",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 173,
-      "name": "Денис Сергеевич",
+      "name": "Максим",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 174,
-      "name": "ц",
+      "name": "Денис Сергеевич",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 175,
-      "name": "Stepan",
+      "name": "ц",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 176,
-      "name": "vitaliy",
+      "name": "Stepan",
       "value": 3,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 177,
@@ -2051,7 +2051,7 @@
     {
       "rank": 10,
       "name": "Charlie Shefelman",
-      "value": 28
+      "value": 29
     },
     {
       "rank": 11,
@@ -2210,47 +2210,47 @@
     },
     {
       "rank": 42,
-      "name": "Marat Miheev",
+      "name": "vitaliy",
       "value": 4
     },
     {
       "rank": 43,
-      "name": "ᴦоᴧод",
+      "name": "Marat Miheev",
       "value": 4
     },
     {
       "rank": 44,
+      "name": "ᴦоᴧод",
+      "value": 4
+    },
+    {
+      "rank": 45,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Bazylev Nickolai",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "🤗",
       "value": 3
     },
     {
-      "rank": 49,
-      "name": "t.me/hapexoᚾK1T",
-      "value": 3
-    },
-    {
       "rank": 50,
-      "name": "vitaliy",
+      "name": "t.me/hapexoᚾK1T",
       "value": 3
     }
   ],
@@ -2258,7 +2258,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 38
+      "value": 33
     },
     {
       "rank": 2,
@@ -2273,7 +2273,7 @@
     {
       "rank": 4,
       "name": "Charlie Shefelman",
-      "value": 14
+      "value": 15
     },
     {
       "rank": 5,
@@ -2308,7 +2308,7 @@
     {
       "rank": 11,
       "name": "Aся",
-      "value": 7
+      "value": 6
     },
     {
       "rank": 12,
@@ -2372,22 +2372,22 @@
     },
     {
       "rank": 24,
-      "name": "Marat Miheev",
+      "name": "vitaliy",
       "value": 4
     },
     {
       "rank": 25,
-      "name": "Marina",
+      "name": "Marat Miheev",
       "value": 4
     },
     {
       "rank": 26,
-      "name": "Серж",
-      "value": 3
+      "name": "Marina",
+      "value": 4
     },
     {
       "rank": 27,
-      "name": "vitaliy",
+      "name": "Серж",
       "value": 3
     },
     {
