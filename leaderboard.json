@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:00:43+00:00",
+  "updated": "2026-12-08T15:00:43+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2018,
+      "value": 2020,
       "move": 0
     },
     {
@@ -210,7 +210,7 @@
     {
       "rank": 35,
       "name": "Vitaliy",
-      "value": 161,
+      "value": 162,
       "move": 0
     },
     {
@@ -2011,7 +2011,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 74
+      "value": 76
     },
     {
       "rank": 3,
@@ -2090,18 +2090,18 @@
     },
     {
       "rank": 18,
-      "name": "L G",
+      "name": "Vitaliy",
       "value": 14
     },
     {
       "rank": 19,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 13
+      "name": "L G",
+      "value": 14
     },
     {
       "rank": 20,
-      "name": "Vitaliy",
-      "value": 13
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 12
     },
     {
       "rank": 21,
@@ -2115,13 +2115,13 @@
     },
     {
       "rank": 23,
-      "name": "PiratesOfMining",
+      "name": "Анастасия D",
       "value": 11
     },
     {
       "rank": 24,
-      "name": "Анастасия D",
-      "value": 11
+      "name": "PiratesOfMining",
+      "value": 10
     },
     {
       "rank": 25,
@@ -2263,7 +2263,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 28
+      "value": 27
     },
     {
       "rank": 3,
@@ -2282,8 +2282,8 @@
     },
     {
       "rank": 6,
-      "name": "a l",
-      "value": 12
+      "name": "🅾🅻🅶🅰",
+      "value": 13
     },
     {
       "rank": 7,
@@ -2292,7 +2292,7 @@
     },
     {
       "rank": 8,
-      "name": "🅾🅻🅶🅰",
+      "name": "a l",
       "value": 11
     },
     {
@@ -2307,17 +2307,17 @@
     },
     {
       "rank": 11,
+      "name": "Vitaliy",
+      "value": 7
+    },
+    {
+      "rank": 12,
       "name": "Aся",
       "value": 6
     },
     {
-      "rank": 12,
-      "name": "-",
-      "value": 6
-    },
-    {
       "rank": 13,
-      "name": "Vitaliy",
+      "name": "-",
       "value": 6
     },
     {
@@ -2487,22 +2487,22 @@
     },
     {
       "rank": 47,
-      "name": "Petia Piatov",
-      "value": 1
-    },
-    {
-      "rank": 48,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "X888",
+      "value": 1
+    },
+    {
+      "rank": 50,
+      "name": "Puma",
       "value": 1
     }
   ]
