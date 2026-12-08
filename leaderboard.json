@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T12:00:41+00:00",
+  "updated": "2026-12-08T13:00:42+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6030,
+      "value": 6031,
       "move": 0
     },
     {
@@ -887,69 +887,69 @@
     },
     {
       "rank": 148,
-      "name": "Renat 🇷🇺🏴‍☠️",
+      "name": "vitaliy",
       "value": 5,
-      "move": -1
+      "move": 27
     },
     {
       "rank": 149,
-      "name": "🌝",
+      "name": "Renat 🇷🇺🏴‍☠️",
       "value": 5,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 150,
-      "name": "МС💬💪",
+      "name": "🌝",
       "value": 5,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 151,
-      "name": "Borz",
+      "name": "МС💬💪",
       "value": 5,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 152,
-      "name": "Ekaterina 🌹",
+      "name": "Borz",
       "value": 5,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 153,
-      "name": "Sila",
-      "value": 4,
-      "move": -1
+      "name": "Ekaterina 🌹",
+      "value": 5,
+      "move": -2
     },
     {
       "rank": 154,
-      "name": "xv",
+      "name": "Sila",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 155,
-      "name": "Slawik",
+      "name": "xv",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 156,
-      "name": "Серж",
+      "name": "Slawik",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 157,
-      "name": "Артем",
+      "name": "Серж",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 158,
-      "name": "vitaliy",
+      "name": "Артем",
       "value": 4,
-      "move": 17
+      "move": -2
     },
     {
       "rank": 159,
@@ -2006,7 +2006,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 213
+      "value": 214
     },
     {
       "rank": 2,
@@ -2020,12 +2020,12 @@
     },
     {
       "rank": 4,
-      "name": "Руслан Иванов",
-      "value": 47
+      "name": "SPM",
+      "value": 46
     },
     {
       "rank": 5,
-      "name": "SPM",
+      "name": "Руслан Иванов",
       "value": 46
     },
     {
@@ -2205,12 +2205,12 @@
     },
     {
       "rank": 41,
-      "name": "Petia Piatov",
-      "value": 4
+      "name": "vitaliy",
+      "value": 5
     },
     {
       "rank": 42,
-      "name": "vitaliy",
+      "name": "Petia Piatov",
       "value": 4
     },
     {
@@ -2250,15 +2250,15 @@
     },
     {
       "rank": 50,
-      "name": "t.me/hapexoᚾK1T",
-      "value": 3
+      "name": "Alexey Marm",
+      "value": 2
     }
   ],
   "week": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 34
+      "value": 35
     },
     {
       "rank": 2,
@@ -2357,8 +2357,8 @@
     },
     {
       "rank": 21,
-      "name": "Юрий",
-      "value": 4
+      "name": "vitaliy",
+      "value": 5
     },
     {
       "rank": 22,
@@ -2372,18 +2372,18 @@
     },
     {
       "rank": 24,
-      "name": "vitaliy",
-      "value": 4
-    },
-    {
-      "rank": 25,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Marina",
       "value": 4
+    },
+    {
+      "rank": 26,
+      "name": "Юрий",
+      "value": 3
     },
     {
       "rank": 27,
