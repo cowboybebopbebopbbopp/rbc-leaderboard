@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:00:33+00:00",
+  "updated": "2026-12-08T00:00:34+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -187,25 +187,25 @@
       "rank": 31,
       "name": "Юрий",
       "value": 170,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 32,
       "name": "Константин",
       "value": 169,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 33,
       "name": "Руслан Иванов",
       "value": 167,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 34,
       "name": "Юрий",
       "value": 163,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 35,
@@ -217,19 +217,19 @@
       "rank": 36,
       "name": "Charlie Shefelman",
       "value": 159,
-      "move": 2
+      "move": 0
     },
     {
       "rank": 37,
       "name": "ᴦоᴧод",
       "value": 156,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 38,
       "name": "-",
       "value": 150,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 39,
@@ -835,7 +835,7 @@
       "rank": 139,
       "name": "-",
       "value": 7,
-      "move": 5
+      "move": 0
     },
     {
       "rank": 140,
@@ -847,31 +847,31 @@
       "rank": 141,
       "name": "Александр Николаев",
       "value": 6,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 142,
       "name": "AK",
       "value": 6,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 143,
       "name": "Max⚡️",
       "value": 6,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 144,
       "name": "Андрей",
       "value": 6,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 145,
       "name": "M",
       "value": 6,
-      "move": -2
+      "move": -1
     },
     {
       "rank": 146,
@@ -2046,7 +2046,7 @@
     {
       "rank": 9,
       "name": "Серхио Ле'Трас",
-      "value": 33
+      "value": 32
     },
     {
       "rank": 10,
