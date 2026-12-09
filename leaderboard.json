@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:22:52+00:00",
+  "updated": "2026-12-09T21:22:57+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -203,21 +203,21 @@
     },
     {
       "rank": 34,
-      "name": "Юрий",
+      "name": "Charlie Shefelman",
       "value": 163,
-      "move": 0
+      "move": 2
     },
     {
       "rank": 35,
-      "name": "Vitaliy",
-      "value": 162,
-      "move": 0
+      "name": "Юрий",
+      "value": 163,
+      "move": -1
     },
     {
       "rank": 36,
-      "name": "Charlie Shefelman",
-      "value": 161,
-      "move": 0
+      "name": "Vitaliy",
+      "value": 162,
+      "move": -1
     },
     {
       "rank": 37,
@@ -2006,7 +2006,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 220
+      "value": 219
     },
     {
       "rank": 2,
@@ -2051,7 +2051,7 @@
     {
       "rank": 10,
       "name": "Charlie Shefelman",
-      "value": 30
+      "value": 32
     },
     {
       "rank": 11,
@@ -2090,27 +2090,27 @@
     },
     {
       "rank": 18,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 13
-    },
-    {
-      "rank": 19,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 12
-    },
-    {
-      "rank": 20,
       "name": "Синдбад Мореход",
       "value": 12
     },
     {
-      "rank": 21,
+      "rank": 19,
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 12
+    },
+    {
+      "rank": 20,
       "name": "A.",
       "value": 11
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Manis Love",
+      "value": 11
+    },
+    {
+      "rank": 22,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 11
     },
     {
@@ -2268,7 +2268,7 @@
     {
       "rank": 3,
       "name": "Charlie Shefelman",
-      "value": 16
+      "value": 18
     },
     {
       "rank": 4,
