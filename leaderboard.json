@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T11:22:00+00:00",
+  "updated": "2026-12-09T12:22:05+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6038,
+      "value": 6040,
       "move": 0
     },
     {
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1397,
+      "value": 1398,
       "move": 0
     },
     {
@@ -617,39 +617,39 @@
     },
     {
       "rank": 103,
-      "name": "Puma",
+      "name": "Sonic",
       "value": 18,
-      "move": 0
+      "move": 5
     },
     {
       "rank": 104,
-      "name": "Антон",
-      "value": 17,
-      "move": 0
+      "name": "Puma",
+      "value": 18,
+      "move": -1
     },
     {
       "rank": 105,
-      "name": "Anatoly Shadrin",
+      "name": "Антон",
       "value": 17,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 106,
-      "name": "Advokat Krysanov",
+      "name": "Anatoly Shadrin",
       "value": 17,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 107,
-      "name": "Money",
+      "name": "Advokat Krysanov",
       "value": 17,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 108,
-      "name": "Sonic",
+      "name": "Money",
       "value": 17,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 109,
@@ -2006,7 +2006,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 219
     },
     {
       "rank": 2,
@@ -2020,13 +2020,13 @@
     },
     {
       "rank": 4,
-      "name": "Руслан Иванов",
+      "name": "a l",
       "value": 45
     },
     {
       "rank": 5,
-      "name": "a l",
-      "value": 44
+      "name": "Руслан Иванов",
+      "value": 45
     },
     {
       "rank": 6,
@@ -2155,17 +2155,17 @@
     },
     {
       "rank": 31,
+      "name": "Sonic",
+      "value": 8
+    },
+    {
+      "rank": 32,
       "name": "Алексей",
       "value": 7
     },
     {
-      "rank": 32,
-      "name": "lefkorosos",
-      "value": 7
-    },
-    {
       "rank": 33,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 7
     },
     {
@@ -2258,7 +2258,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 38
+      "value": 40
     },
     {
       "rank": 2,
@@ -2282,13 +2282,13 @@
     },
     {
       "rank": 6,
-      "name": "Viktor",
+      "name": "a l",
       "value": 11
     },
     {
       "rank": 7,
-      "name": "a l",
-      "value": 10
+      "name": "Viktor",
+      "value": 11
     },
     {
       "rank": 8,
@@ -2322,17 +2322,17 @@
     },
     {
       "rank": 14,
-      "name": "L G",
-      "value": 6
-    },
-    {
-      "rank": 15,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "PiratesOfMining",
+      "value": 5
+    },
+    {
+      "rank": 16,
+      "name": "L G",
       "value": 5
     },
     {
@@ -2377,17 +2377,17 @@
     },
     {
       "rank": 25,
+      "name": "Sonic",
+      "value": 4
+    },
+    {
+      "rank": 26,
       "name": "Серхио Ле'Трас",
       "value": 3
     },
     {
-      "rank": 26,
-      "name": "Серж",
-      "value": 3
-    },
-    {
       "rank": 27,
-      "name": "Sonic",
+      "name": "Серж",
       "value": 3
     },
     {
