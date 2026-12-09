@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:22:34+00:00",
+  "updated": "2026-12-09T18:22:40+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2080,17 +2080,17 @@
     },
     {
       "rank": 16,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 14
-    },
-    {
-      "rank": 17,
       "name": "Vitaliy",
       "value": 13
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "L G",
+      "value": 13
+    },
+    {
+      "rank": 18,
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 13
     },
     {
@@ -2190,22 +2190,22 @@
     },
     {
       "rank": 38,
-      "name": "Oleg Maksimov",
-      "value": 6
-    },
-    {
-      "rank": 39,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Mikhail",
       "value": 5
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "vitaliy",
+      "value": 5
+    },
+    {
+      "rank": 41,
+      "name": "Oleg Maksimov",
       "value": 5
     },
     {
@@ -2352,32 +2352,32 @@
     },
     {
       "rank": 20,
-      "name": "L G",
-      "value": 4
-    },
-    {
-      "rank": 21,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Marina",
       "value": 4
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Ponemonec",
       "value": 4
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Серхио Ле'Трас",
+      "value": 3
+    },
+    {
+      "rank": 25,
+      "name": "L G",
       "value": 3
     },
     {
