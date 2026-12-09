@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T08:21:54+00:00",
+  "updated": "2026-12-09T09:15:01+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6034,
+      "value": 6036,
       "move": 0
     },
     {
@@ -1109,177 +1109,177 @@
     },
     {
       "rank": 185,
-      "name": "Коц Матрос",
+      "name": "Н С",
       "value": 3,
-      "move": -1
+      "move": 28
     },
     {
       "rank": 186,
-      "name": "Роман Земнухов | Ведущий",
-      "value": 2,
-      "move": -1
+      "name": "Коц Матрос",
+      "value": 3,
+      "move": -2
     },
     {
       "rank": 187,
-      "name": "Juli Julia",
+      "name": "Роман Земнухов | Ведущий",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 188,
-      "name": "ШКИПЕР #MCS",
+      "name": "Juli Julia",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 189,
-      "name": "Валерия Sweetandflow",
+      "name": "ШКИПЕР #MCS",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 190,
-      "name": "Lubo",
+      "name": "Валерия Sweetandflow",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 191,
-      "name": "Kirill Soppa",
+      "name": "Lubo",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 192,
-      "name": "dg",
+      "name": "Kirill Soppa",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 193,
-      "name": "Arewoe",
+      "name": "dg",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 194,
-      "name": "Мон Ами",
+      "name": "Arewoe",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 195,
-      "name": "Ольга",
+      "name": "Мон Ами",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 196,
-      "name": "Jeffrey",
+      "name": "Ольга",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 197,
-      "name": "А В",
+      "name": "Jeffrey",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 198,
-      "name": "Nikita",
+      "name": "А В",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 199,
-      "name": "Дмитрий",
+      "name": "Nikita",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 200,
-      "name": "Alissa Her",
+      "name": "Дмитрий",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 201,
-      "name": "Y. Yastrebov",
+      "name": "Alissa Her",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 202,
-      "name": "Petr Vasenkov",
+      "name": "Y. Yastrebov",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 203,
-      "name": "Артемий Жданов",
+      "name": "Petr Vasenkov",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 204,
-      "name": "Олег Галицин",
+      "name": "Артемий Жданов",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 205,
-      "name": "Alexandro",
+      "name": "Олег Галицин",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 206,
-      "name": "Andrey Tukhkanen",
+      "name": "Alexandro",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 207,
-      "name": "P!xel.Cat",
+      "name": "Andrey Tukhkanen",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 208,
-      "name": "FiveFingers",
+      "name": "P!xel.Cat",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 209,
-      "name": "rozor",
+      "name": "FiveFingers",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 210,
-      "name": "Alix Alix",
+      "name": "rozor",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 211,
-      "name": "new balance",
+      "name": "Alix Alix",
       "value": 2,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 212,
-      "name": "Mcull",
+      "name": "new balance",
       "value": 2,
-      "move": 0
+      "move": -2
     },
     {
       "rank": 213,
-      "name": "Н С",
+      "name": "Mcull",
       "value": 2,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 214,
@@ -2006,7 +2006,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 215
+      "value": 217
     },
     {
       "rank": 2,
@@ -2020,18 +2020,18 @@
     },
     {
       "rank": 4,
-      "name": "SPM",
-      "value": 45
-    },
-    {
-      "rank": 5,
       "name": "Руслан Иванов",
       "value": 45
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "a l",
       "value": 44
+    },
+    {
+      "rank": 6,
+      "name": "SPM",
+      "value": 43
     },
     {
       "rank": 7,
@@ -2090,13 +2090,13 @@
     },
     {
       "rank": 18,
-      "name": "L G",
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 14
     },
     {
       "rank": 19,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 14
+      "name": "L G",
+      "value": 13
     },
     {
       "rank": 20,
@@ -2258,7 +2258,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 34
+      "value": 36
     },
     {
       "rank": 2,

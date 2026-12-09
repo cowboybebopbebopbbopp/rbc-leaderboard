@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T08:21:54+00:00",
+  "updated": "2026-12-09T09:15:01+00:00",
   "rating": {
-    "base_rate": 0.2473,
+    "base_rate": 0.2546,
     "prior_games": 5,
     "rated_games": 3
   },
@@ -38,11 +38,103 @@
       "posted": "2026-12-02T13:04:21+00:00",
       "deadline": "2026-12-05T20:59:59+00:00",
       "target_time": "2026-12-09T09:00:00+00:00",
-      "status": "voted",
-      "winner_option": null,
-      "winner_price": null,
-      "winners": [],
-      "winner_pids": [],
+      "status": "resolved",
+      "winner_option": 10,
+      "winner_price": 48533.82,
+      "winners": [
+        "Алексей Суворов",
+        "HV | Support",
+        "Олег Вакаренко",
+        "A.X.",
+        "Алексей",
+        "Лаура",
+        "juice wrld",
+        "Archie",
+        "iDiklonius",
+        "Alexei",
+        "Artem Lim",
+        "Timur",
+        "Konstantin",
+        "Beerhazard",
+        "Александр",
+        "Meerim",
+        "Сергей Простокин",
+        "Ильмира",
+        "17897ll",
+        "Sarkis Darbinyan",
+        "Инна",
+        "амин",
+        "Синдбад Мореход",
+        "Роман",
+        "Vitaliy",
+        "ຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶ᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴",
+        "A",
+        "Юлиана Хабибова",
+        "Антон",
+        "Sergey S",
+        "LlirikMK",
+        "A. A",
+        "Garik Ohanyan",
+        "Ivan Sergienko",
+        "G.K",
+        "жека жека",
+        "Даниил",
+        "Артём",
+        "Sergey Byvshev",
+        "-",
+        "Viktor",
+        "­",
+        "Марина Сутырина | Design interior & invest",
+        "Dmitry",
+        "Сергей"
+      ],
+      "winner_pids": [
+        654,
+        658,
+        662,
+        626,
+        663,
+        665,
+        669,
+        61,
+        352,
+        671,
+        674,
+        675,
+        678,
+        680,
+        682,
+        617,
+        683,
+        684,
+        685,
+        686,
+        687,
+        520,
+        89,
+        688,
+        173,
+        183,
+        219,
+        689,
+        690,
+        469,
+        179,
+        630,
+        691,
+        71,
+        543,
+        510,
+        693,
+        695,
+        696,
+        697,
+        78,
+        480,
+        82,
+        252,
+        24
+      ],
       "votes_by_pid": {
         "686": 10,
         "671": 10,
@@ -3699,7 +3791,7 @@
       "wins": 9,
       "games": 11,
       "win_pct": 82,
-      "score": 0.6398,
+      "score": 0.6421,
       "rated": true,
       "streak": 4,
       "best_streak": 5
@@ -3710,7 +3802,7 @@
       "wins": 9,
       "games": 13,
       "win_pct": 69,
-      "score": 0.5687,
+      "score": 0.5707,
       "rated": true,
       "streak": 4,
       "best_streak": 4
@@ -3718,12 +3810,12 @@
     {
       "pid": 89,
       "name": "Синдбад Мореход",
-      "wins": 8,
-      "games": 12,
-      "win_pct": 67,
-      "score": 0.5433,
+      "wins": 9,
+      "games": 13,
+      "win_pct": 69,
+      "score": 0.5707,
       "rated": true,
-      "streak": 2,
+      "streak": 3,
       "best_streak": 5
     },
     {
@@ -3732,7 +3824,7 @@
       "wins": 3,
       "games": 3,
       "win_pct": 100,
-      "score": 0.5296,
+      "score": 0.5341,
       "rated": true,
       "streak": 3,
       "best_streak": 3
@@ -3743,7 +3835,7 @@
       "wins": 9,
       "games": 16,
       "win_pct": 56,
-      "score": 0.4875,
+      "score": 0.4892,
       "rated": true,
       "streak": 1,
       "best_streak": 3
@@ -3754,7 +3846,7 @@
       "wins": 3,
       "games": 4,
       "win_pct": 75,
-      "score": 0.4707,
+      "score": 0.4748,
       "rated": true,
       "streak": 2,
       "best_streak": 2
@@ -3765,7 +3857,7 @@
       "wins": 2,
       "games": 2,
       "win_pct": 100,
-      "score": 0.4624,
+      "score": 0.4675,
       "rated": false,
       "streak": 2,
       "best_streak": 2
@@ -3776,7 +3868,7 @@
       "wins": 2,
       "games": 2,
       "win_pct": 100,
-      "score": 0.4624,
+      "score": 0.4675,
       "rated": false,
       "streak": 2,
       "best_streak": 2
@@ -3787,7 +3879,18 @@
       "wins": 2,
       "games": 2,
       "win_pct": 100,
-      "score": 0.4624,
+      "score": 0.4675,
+      "rated": false,
+      "streak": 2,
+      "best_streak": 2
+    },
+    {
+      "pid": 480,
+      "name": "­",
+      "wins": 2,
+      "games": 2,
+      "win_pct": 100,
+      "score": 0.4675,
       "rated": false,
       "streak": 2,
       "best_streak": 2
@@ -3798,7 +3901,7 @@
       "wins": 2,
       "games": 2,
       "win_pct": 100,
-      "score": 0.4624,
+      "score": 0.4675,
       "rated": false,
       "streak": 2,
       "best_streak": 2
@@ -3809,21 +3912,21 @@
       "wins": 2,
       "games": 2,
       "win_pct": 100,
-      "score": 0.4624,
+      "score": 0.4675,
       "rated": false,
       "streak": 2,
       "best_streak": 2
     },
     {
-      "pid": 48,
-      "name": "Alex Popov",
-      "wins": 10,
-      "games": 21,
-      "win_pct": 48,
-      "score": 0.4322,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 5
+      "pid": 626,
+      "name": "A.X.",
+      "wins": 2,
+      "games": 2,
+      "win_pct": 100,
+      "score": 0.4675,
+      "rated": false,
+      "streak": 2,
+      "best_streak": 2
     },
     {
       "pid": 369,
@@ -3831,7 +3934,7 @@
       "wins": 3,
       "games": 5,
       "win_pct": 60,
-      "score": 0.4237,
+      "score": 0.4273,
       "rated": true,
       "streak": 2,
       "best_streak": 2
@@ -3842,10 +3945,21 @@
       "wins": 5,
       "games": 10,
       "win_pct": 50,
-      "score": 0.4158,
+      "score": 0.4182,
       "rated": true,
       "streak": 1,
       "best_streak": 1
+    },
+    {
+      "pid": 48,
+      "name": "Alex Popov",
+      "wins": 10,
+      "games": 22,
+      "win_pct": 45,
+      "score": 0.4175,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 5
     },
     {
       "pid": 67,
@@ -3853,21 +3967,10 @@
       "wins": 2,
       "games": 3,
       "win_pct": 67,
-      "score": 0.4046,
+      "score": 0.4091,
       "rated": true,
       "streak": 0,
       "best_streak": 2
-    },
-    {
-      "pid": 149,
-      "name": "Anna",
-      "wins": 2,
-      "games": 3,
-      "win_pct": 67,
-      "score": 0.4046,
-      "rated": true,
-      "streak": 1,
-      "best_streak": 1
     },
     {
       "pid": 180,
@@ -3875,7 +3978,7 @@
       "wins": 2,
       "games": 3,
       "win_pct": 67,
-      "score": 0.4046,
+      "score": 0.4091,
       "rated": true,
       "streak": 0,
       "best_streak": 2
@@ -3886,21 +3989,21 @@
       "wins": 2,
       "games": 3,
       "win_pct": 67,
-      "score": 0.4046,
+      "score": 0.4091,
       "rated": true,
       "streak": 2,
       "best_streak": 2
     },
     {
-      "pid": 390,
-      "name": "Arti",
+      "pid": 352,
+      "name": "iDiklonius",
       "wins": 2,
       "games": 3,
       "win_pct": 67,
-      "score": 0.4046,
+      "score": 0.4091,
       "rated": true,
-      "streak": 0,
-      "best_streak": 2
+      "streak": 1,
+      "best_streak": 1
     },
     {
       "pid": 445,
@@ -3908,21 +4011,21 @@
       "wins": 2,
       "games": 3,
       "win_pct": 67,
-      "score": 0.4046,
+      "score": 0.4091,
       "rated": true,
       "streak": 2,
       "best_streak": 2
     },
     {
-      "pid": 202,
-      "name": "Александр",
-      "wins": 4,
-      "games": 8,
-      "win_pct": 50,
-      "score": 0.4028,
+      "pid": 520,
+      "name": "амин",
+      "wins": 2,
+      "games": 3,
+      "win_pct": 67,
+      "score": 0.4091,
       "rated": true,
-      "streak": 2,
-      "best_streak": 2
+      "streak": 1,
+      "best_streak": 1
     },
     {
       "pid": 211,
@@ -3930,43 +4033,10 @@
       "wins": 4,
       "games": 8,
       "win_pct": 50,
-      "score": 0.4028,
+      "score": 0.4056,
       "rated": true,
       "streak": 2,
       "best_streak": 2
-    },
-    {
-      "pid": 98,
-      "name": "Николай",
-      "wins": 7,
-      "games": 16,
-      "win_pct": 44,
-      "score": 0.3922,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 5
-    },
-    {
-      "pid": 52,
-      "name": "Олег",
-      "wins": 7,
-      "games": 17,
-      "win_pct": 41,
-      "score": 0.3744,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 4
-    },
-    {
-      "pid": 5,
-      "name": "Роман",
-      "wins": 4,
-      "games": 9,
-      "win_pct": 44,
-      "score": 0.3741,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
     },
     {
       "pid": 16,
@@ -3974,7 +4044,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -3985,7 +4055,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -3996,7 +4066,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4007,7 +4077,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4018,7 +4088,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4029,7 +4099,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4040,7 +4110,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4051,7 +4121,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4062,7 +4132,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4073,7 +4143,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4084,7 +4154,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4095,7 +4165,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4106,7 +4176,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4117,7 +4187,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4128,7 +4198,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4139,7 +4209,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4150,7 +4220,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4161,7 +4231,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4172,7 +4242,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4183,7 +4253,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4194,7 +4264,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4205,7 +4275,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4216,7 +4286,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4227,7 +4297,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4238,7 +4308,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4249,7 +4319,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4260,7 +4330,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4271,7 +4341,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4282,7 +4352,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4293,7 +4363,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4304,7 +4374,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4315,7 +4385,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4326,7 +4396,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4337,7 +4407,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4348,7 +4418,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4359,7 +4429,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4370,7 +4440,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4381,7 +4451,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4392,7 +4462,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4403,7 +4473,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4414,7 +4484,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4425,7 +4495,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4436,7 +4506,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4447,7 +4517,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4458,7 +4528,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4469,7 +4539,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4480,7 +4550,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4491,7 +4561,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4502,7 +4572,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4513,7 +4583,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4524,7 +4594,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4535,7 +4605,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4546,7 +4616,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4557,7 +4627,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4568,7 +4638,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4579,7 +4649,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4590,7 +4660,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4601,7 +4671,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4612,7 +4682,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4623,7 +4693,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4634,7 +4704,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4645,7 +4715,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4656,7 +4726,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4667,7 +4737,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4678,7 +4748,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4689,7 +4759,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4700,7 +4770,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4711,18 +4781,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
-      "rated": false,
-      "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 480,
-      "name": "­",
-      "wins": 1,
-      "games": 1,
-      "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4733,7 +4792,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4744,7 +4803,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4755,7 +4814,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4766,7 +4825,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4777,7 +4836,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4788,18 +4847,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
-      "rated": false,
-      "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 511,
-      "name": "Ratmir",
-      "wins": 1,
-      "games": 1,
-      "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4810,7 +4858,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4821,7 +4869,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4832,7 +4880,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4843,7 +4891,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4854,18 +4902,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
-      "rated": false,
-      "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 521,
-      "name": "абли2014 абли",
-      "wins": 1,
-      "games": 1,
-      "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4876,7 +4913,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4887,7 +4924,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4898,7 +4935,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4909,7 +4946,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4920,7 +4957,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4931,7 +4968,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4942,7 +4979,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4953,7 +4990,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4964,7 +5001,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4975,7 +5012,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4986,7 +5023,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -4997,7 +5034,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5008,18 +5045,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
-      "rated": false,
-      "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 626,
-      "name": "A.X.",
-      "wins": 1,
-      "games": 1,
-      "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5030,7 +5056,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5041,7 +5067,7 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5052,10 +5078,340 @@
       "wins": 1,
       "games": 1,
       "win_pct": 100,
-      "score": 0.3728,
+      "score": 0.3788,
       "rated": false,
       "streak": 1,
       "best_streak": 1
+    },
+    {
+      "pid": 654,
+      "name": "Алексей Суворов",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 658,
+      "name": "HV | Support",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 662,
+      "name": "Олег Вакаренко",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 663,
+      "name": "Алексей",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 665,
+      "name": "Лаура",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 669,
+      "name": "juice wrld",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 671,
+      "name": "Alexei",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 674,
+      "name": "Artem Lim",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 675,
+      "name": "Timur",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 678,
+      "name": "Konstantin",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 680,
+      "name": "Beerhazard",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 682,
+      "name": "Александр",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 683,
+      "name": "Сергей Простокин",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 684,
+      "name": "Ильмира",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 685,
+      "name": "17897ll",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 686,
+      "name": "Sarkis Darbinyan",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 687,
+      "name": "Инна",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 688,
+      "name": "Роман",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 689,
+      "name": "Юлиана Хабибова",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 690,
+      "name": "Антон",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 469,
+      "name": "Sergey S",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 691,
+      "name": "Garik Ohanyan",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 693,
+      "name": "Даниил",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 695,
+      "name": "Артём",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 696,
+      "name": "Sergey Byvshev",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 697,
+      "name": "-",
+      "wins": 1,
+      "games": 1,
+      "win_pct": 100,
+      "score": 0.3788,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 5,
+      "name": "Роман",
+      "wins": 4,
+      "games": 9,
+      "win_pct": 44,
+      "score": 0.3766,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 202,
+      "name": "Александр",
+      "wins": 4,
+      "games": 9,
+      "win_pct": 44,
+      "score": 0.3766,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 2
+    },
+    {
+      "pid": 52,
+      "name": "Олег",
+      "wins": 7,
+      "games": 17,
+      "win_pct": 41,
+      "score": 0.376,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 4
+    },
+    {
+      "pid": 98,
+      "name": "Николай",
+      "wins": 7,
+      "games": 17,
+      "win_pct": 41,
+      "score": 0.376,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 5
     },
     {
       "pid": 31,
@@ -5063,7 +5419,7 @@
       "wins": 6,
       "games": 15,
       "win_pct": 40,
-      "score": 0.3618,
+      "score": 0.3636,
       "rated": true,
       "streak": 0,
       "best_streak": 2
@@ -5074,7 +5430,7 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
       "rated": true,
       "streak": 0,
       "best_streak": 2
@@ -5085,7 +5441,18 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 149,
+      "name": "Anna",
+      "wins": 2,
+      "games": 4,
+      "win_pct": 50,
+      "score": 0.3636,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5096,7 +5463,7 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -5107,7 +5474,7 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -5118,7 +5485,7 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
       "rated": true,
       "streak": 2,
       "best_streak": 2
@@ -5129,10 +5496,21 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
       "rated": true,
       "streak": 0,
       "best_streak": 1
+    },
+    {
+      "pid": 390,
+      "name": "Arti",
+      "wins": 2,
+      "games": 4,
+      "win_pct": 50,
+      "score": 0.3636,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 2
     },
     {
       "pid": 459,
@@ -5140,21 +5518,10 @@
       "wins": 2,
       "games": 4,
       "win_pct": 50,
-      "score": 0.3596,
+      "score": 0.3636,
       "rated": true,
       "streak": 0,
       "best_streak": 2
-    },
-    {
-      "pid": 550,
-      "name": "Dmitriy",
-      "wins": 2,
-      "games": 4,
-      "win_pct": 50,
-      "score": 0.3596,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
     },
     {
       "pid": 344,
@@ -5162,10 +5529,21 @@
       "wins": 3,
       "games": 7,
       "win_pct": 43,
-      "score": 0.3531,
+      "score": 0.3561,
       "rated": true,
       "streak": 2,
       "best_streak": 2
+    },
+    {
+      "pid": 219,
+      "name": "A",
+      "wins": 4,
+      "games": 10,
+      "win_pct": 40,
+      "score": 0.3515,
+      "rated": true,
+      "streak": 1,
+      "best_streak": 1
     },
     {
       "pid": 34,
@@ -5173,7 +5551,7 @@
       "wins": 7,
       "games": 19,
       "win_pct": 37,
-      "score": 0.3432,
+      "score": 0.3447,
       "rated": true,
       "streak": 3,
       "best_streak": 3
@@ -5184,7 +5562,7 @@
       "wins": 4,
       "games": 11,
       "win_pct": 36,
-      "score": 0.3273,
+      "score": 0.3296,
       "rated": true,
       "streak": 0,
       "best_streak": 2
@@ -5195,21 +5573,10 @@
       "wins": 4,
       "games": 11,
       "win_pct": 36,
-      "score": 0.3273,
+      "score": 0.3296,
       "rated": true,
       "streak": 0,
       "best_streak": 2
-    },
-    {
-      "pid": 41,
-      "name": "Н@t@Y",
-      "wins": 3,
-      "games": 8,
-      "win_pct": 38,
-      "score": 0.3259,
-      "rated": true,
-      "streak": 1,
-      "best_streak": 1
     },
     {
       "pid": 122,
@@ -5217,7 +5584,7 @@
       "wins": 3,
       "games": 8,
       "win_pct": 38,
-      "score": 0.3259,
+      "score": 0.3287,
       "rated": true,
       "streak": 0,
       "best_streak": 2
@@ -5228,7 +5595,7 @@
       "wins": 2,
       "games": 5,
       "win_pct": 40,
-      "score": 0.3237,
+      "score": 0.3273,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -5239,7 +5606,7 @@
       "wins": 2,
       "games": 5,
       "win_pct": 40,
-      "score": 0.3237,
+      "score": 0.3273,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -5250,20 +5617,9 @@
       "wins": 2,
       "games": 5,
       "win_pct": 40,
-      "score": 0.3237,
+      "score": 0.3273,
       "rated": true,
       "streak": 2,
-      "best_streak": 2
-    },
-    {
-      "pid": 389,
-      "name": "vitaliy",
-      "wins": 2,
-      "games": 5,
-      "win_pct": 40,
-      "score": 0.3237,
-      "rated": true,
-      "streak": 0,
       "best_streak": 2
     },
     {
@@ -5272,10 +5628,32 @@
       "wins": 2,
       "games": 5,
       "win_pct": 40,
-      "score": 0.3237,
+      "score": 0.3273,
       "rated": true,
       "streak": 0,
       "best_streak": 2
+    },
+    {
+      "pid": 550,
+      "name": "Dmitriy",
+      "wins": 2,
+      "games": 5,
+      "win_pct": 40,
+      "score": 0.3273,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 71,
+      "name": "Ivan Sergienko",
+      "wins": 1,
+      "games": 2,
+      "win_pct": 50,
+      "score": 0.3247,
+      "rated": false,
+      "streak": 1,
+      "best_streak": 1
     },
     {
       "pid": 76,
@@ -5283,7 +5661,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5294,7 +5672,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5305,7 +5683,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5316,7 +5694,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5327,7 +5705,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5338,7 +5716,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5349,7 +5727,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5360,7 +5738,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5371,7 +5749,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5382,7 +5760,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5393,7 +5771,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5404,7 +5782,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5415,20 +5793,9 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 352,
-      "name": "iDiklonius",
-      "wins": 1,
-      "games": 2,
-      "win_pct": 50,
-      "score": 0.3195,
-      "rated": false,
-      "streak": 0,
       "best_streak": 1
     },
     {
@@ -5437,7 +5804,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5448,7 +5815,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5459,7 +5826,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5470,7 +5837,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5481,7 +5848,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5492,7 +5859,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5503,7 +5870,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5514,20 +5881,9 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 492,
-      "name": "Oleg Senin",
-      "wins": 1,
-      "games": 2,
-      "win_pct": 50,
-      "score": 0.3195,
-      "rated": false,
-      "streak": 0,
       "best_streak": 1
     },
     {
@@ -5536,29 +5892,29 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
     },
     {
-      "pid": 504,
-      "name": "Kristina",
+      "pid": 511,
+      "name": "Ratmir",
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 520,
-      "name": "амин",
+      "pid": 521,
+      "name": "абли2014 абли",
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5569,7 +5925,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5580,9 +5936,20 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 543,
+      "name": "G.K",
+      "wins": 1,
+      "games": 2,
+      "win_pct": 50,
+      "score": 0.3247,
+      "rated": false,
+      "streak": 1,
       "best_streak": 1
     },
     {
@@ -5591,7 +5958,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
@@ -5602,7 +5969,7 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
       "best_streak": 1
@@ -5613,31 +5980,20 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 621,
-      "name": "Елена",
+      "pid": 630,
+      "name": "A. A",
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 631,
-      "name": "Valery",
-      "wins": 1,
-      "games": 2,
-      "win_pct": 50,
-      "score": 0.3195,
-      "rated": false,
-      "streak": 0,
+      "streak": 1,
       "best_streak": 1
     },
     {
@@ -5646,40 +6002,40 @@
       "wins": 1,
       "games": 2,
       "win_pct": 50,
-      "score": 0.3195,
+      "score": 0.3247,
       "rated": false,
       "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 24,
+      "name": "Сергей",
+      "wins": 5,
+      "games": 15,
+      "win_pct": 33,
+      "score": 0.3136,
+      "rated": true,
+      "streak": 4,
+      "best_streak": 4
+    },
+    {
+      "pid": 41,
+      "name": "Н@t@Y",
+      "wins": 3,
+      "games": 9,
+      "win_pct": 33,
+      "score": 0.3052,
+      "rated": true,
+      "streak": 0,
       "best_streak": 1
     },
     {
       "pid": 80,
       "name": "Оксана",
       "wins": 6,
-      "games": 18,
-      "win_pct": 33,
-      "score": 0.3146,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 3
-    },
-    {
-      "pid": 219,
-      "name": "A",
-      "wins": 3,
-      "games": 9,
-      "win_pct": 33,
-      "score": 0.3026,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 328,
-      "name": "Aleksey",
-      "wins": 3,
-      "games": 9,
-      "win_pct": 33,
-      "score": 0.3026,
+      "games": 19,
+      "win_pct": 32,
+      "score": 0.303,
       "rated": true,
       "streak": 0,
       "best_streak": 3
@@ -5690,7 +6046,7 @@
       "wins": 2,
       "games": 6,
       "win_pct": 33,
-      "score": 0.2942,
+      "score": 0.2975,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -5701,18 +6057,18 @@
       "wins": 2,
       "games": 6,
       "win_pct": 33,
-      "score": 0.2942,
+      "score": 0.2975,
       "rated": true,
       "streak": 0,
       "best_streak": 2
     },
     {
-      "pid": 79,
-      "name": "Igor",
+      "pid": 389,
+      "name": "vitaliy",
       "wins": 2,
       "games": 6,
       "win_pct": 33,
-      "score": 0.2942,
+      "score": 0.2975,
       "rated": true,
       "streak": 0,
       "best_streak": 2
@@ -5723,32 +6079,21 @@
       "wins": 2,
       "games": 6,
       "win_pct": 33,
-      "score": 0.2942,
+      "score": 0.2975,
       "rated": true,
       "streak": 0,
       "best_streak": 2
     },
     {
-      "pid": 39,
-      "name": "Василий",
-      "wins": 4,
-      "games": 13,
-      "win_pct": 31,
+      "pid": 61,
+      "name": "Archie",
+      "wins": 6,
+      "games": 20,
+      "win_pct": 30,
       "score": 0.2909,
       "rated": true,
       "streak": 1,
       "best_streak": 1
-    },
-    {
-      "pid": 66,
-      "name": "Mikhail",
-      "wins": 6,
-      "games": 20,
-      "win_pct": 30,
-      "score": 0.2895,
-      "rated": true,
-      "streak": 1,
-      "best_streak": 2
     },
     {
       "pid": 19,
@@ -5756,7 +6101,7 @@
       "wins": 5,
       "games": 17,
       "win_pct": 29,
-      "score": 0.2835,
+      "score": 0.2851,
       "rated": true,
       "streak": 0,
       "best_streak": 3
@@ -5767,18 +6112,18 @@
       "wins": 3,
       "games": 10,
       "win_pct": 30,
-      "score": 0.2824,
+      "score": 0.2849,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 375,
-      "name": "Ponemonec",
+      "pid": 328,
+      "name": "Aleksey",
       "wins": 3,
       "games": 10,
       "win_pct": 30,
-      "score": 0.2824,
+      "score": 0.2849,
       "rated": true,
       "streak": 0,
       "best_streak": 3
@@ -5789,7 +6134,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5800,7 +6145,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5811,9 +6156,20 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 183,
+      "name": "ຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶຶ᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴᪴",
+      "wins": 1,
+      "games": 3,
+      "win_pct": 33,
+      "score": 0.2841,
+      "rated": true,
+      "streak": 1,
       "best_streak": 1
     },
     {
@@ -5822,7 +6178,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5833,7 +6189,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5844,7 +6200,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5855,7 +6211,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5866,7 +6222,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5877,7 +6233,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5888,7 +6244,7 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -5899,7 +6255,18 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 492,
+      "name": "Oleg Senin",
+      "wins": 1,
+      "games": 3,
+      "win_pct": 33,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5910,7 +6277,18 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 504,
+      "name": "Kristina",
+      "wins": 1,
+      "games": 3,
+      "win_pct": 33,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -5921,54 +6299,54 @@
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 522,
-      "name": "Вера Косаренко",
+      "pid": 621,
+      "name": "Елена",
       "wins": 1,
       "games": 3,
       "win_pct": 33,
-      "score": 0.2796,
-      "rated": true,
-      "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 525,
-      "name": "Qwerty",
-      "wins": 1,
-      "games": 3,
-      "win_pct": 33,
-      "score": 0.2796,
+      "score": 0.2841,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 24,
-      "name": "Сергей",
-      "wins": 4,
-      "games": 14,
+      "pid": 631,
+      "name": "Valery",
+      "wins": 1,
+      "games": 3,
+      "win_pct": 33,
+      "score": 0.2841,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 66,
+      "name": "Mikhail",
+      "wins": 6,
+      "games": 21,
       "win_pct": 29,
-      "score": 0.2756,
-      "rated": true,
-      "streak": 3,
-      "best_streak": 3
-    },
-    {
-      "pid": 94,
-      "name": "Sergey",
-      "wins": 5,
-      "games": 18,
-      "win_pct": 28,
-      "score": 0.2712,
+      "score": 0.2797,
       "rated": true,
       "streak": 0,
       "best_streak": 2
+    },
+    {
+      "pid": 39,
+      "name": "Василий",
+      "wins": 4,
+      "games": 14,
+      "win_pct": 29,
+      "score": 0.2775,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
     },
     {
       "pid": 26,
@@ -5976,10 +6354,21 @@
       "wins": 2,
       "games": 7,
       "win_pct": 29,
-      "score": 0.2697,
+      "score": 0.2727,
       "rated": true,
       "streak": 0,
       "best_streak": 1
+    },
+    {
+      "pid": 79,
+      "name": "I",
+      "wins": 2,
+      "games": 7,
+      "win_pct": 29,
+      "score": 0.2727,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 2
     },
     {
       "pid": 238,
@@ -5987,21 +6376,21 @@
       "wins": 2,
       "games": 7,
       "win_pct": 29,
-      "score": 0.2697,
+      "score": 0.2727,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 454,
-      "name": "Рома",
+      "pid": 510,
+      "name": "жека жека",
       "wins": 2,
       "games": 7,
       "win_pct": 29,
-      "score": 0.2697,
+      "score": 0.2727,
       "rated": true,
-      "streak": 0,
-      "best_streak": 2
+      "streak": 1,
+      "best_streak": 1
     },
     {
       "pid": 141,
@@ -6009,54 +6398,32 @@
       "wins": 3,
       "games": 11,
       "win_pct": 27,
-      "score": 0.2648,
+      "score": 0.2671,
       "rated": true,
       "streak": 0,
       "best_streak": 2
     },
     {
-      "pid": 61,
-      "name": "Archie",
+      "pid": 375,
+      "name": "Ponemonec",
+      "wins": 3,
+      "games": 11,
+      "win_pct": 27,
+      "score": 0.2671,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 3
+    },
+    {
+      "pid": 94,
+      "name": "Sergey",
       "wins": 5,
       "games": 19,
       "win_pct": 26,
-      "score": 0.2599,
+      "score": 0.2614,
       "rated": true,
       "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 50,
-      "name": "Ник",
-      "wins": 3,
-      "games": 12,
-      "win_pct": 25,
-      "score": 0.2492,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 83,
-      "name": "Glays_father",
-      "wins": 2,
-      "games": 8,
-      "win_pct": 25,
-      "score": 0.249,
-      "rated": true,
-      "streak": 1,
-      "best_streak": 1
-    },
-    {
-      "pid": 100,
-      "name": "Евгений.",
-      "wins": 2,
-      "games": 8,
-      "win_pct": 25,
-      "score": 0.249,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
+      "best_streak": 2
     },
     {
       "pid": 137,
@@ -6064,7 +6431,7 @@
       "wins": 1,
       "games": 4,
       "win_pct": 25,
-      "score": 0.2485,
+      "score": 0.2525,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -6075,7 +6442,7 @@
       "wins": 1,
       "games": 4,
       "win_pct": 25,
-      "score": 0.2485,
+      "score": 0.2525,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -6086,7 +6453,7 @@
       "wins": 1,
       "games": 4,
       "win_pct": 25,
-      "score": 0.2485,
+      "score": 0.2525,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -6097,42 +6464,130 @@
       "wins": 1,
       "games": 4,
       "win_pct": 25,
-      "score": 0.2485,
+      "score": 0.2525,
       "rated": true,
       "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 522,
+      "name": "Вера Косаренко",
+      "wins": 1,
+      "games": 4,
+      "win_pct": 25,
+      "score": 0.2525,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 525,
+      "name": "Qwerty",
+      "wins": 1,
+      "games": 4,
+      "win_pct": 25,
+      "score": 0.2525,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 617,
+      "name": "Meerim",
+      "wins": 1,
+      "games": 4,
+      "win_pct": 25,
+      "score": 0.2525,
+      "rated": true,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 83,
+      "name": "Glays_father",
+      "wins": 2,
+      "games": 8,
+      "win_pct": 25,
+      "score": 0.2518,
+      "rated": true,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 100,
+      "name": "Евгений.",
+      "wins": 2,
+      "games": 8,
+      "win_pct": 25,
+      "score": 0.2518,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 454,
+      "name": "Рома",
+      "wins": 2,
+      "games": 8,
+      "win_pct": 25,
+      "score": 0.2518,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 2
+    },
+    {
+      "pid": 50,
+      "name": "Ник",
+      "wins": 3,
+      "games": 12,
+      "win_pct": 25,
+      "score": 0.2513,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 179,
+      "name": "LlirikMK",
+      "wins": 3,
+      "games": 12,
+      "win_pct": 25,
+      "score": 0.2513,
+      "rated": true,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 173,
+      "name": "Vitaliy",
+      "wins": 4,
+      "games": 16,
+      "win_pct": 25,
+      "score": 0.2511,
+      "rated": true,
+      "streak": 1,
       "best_streak": 1
     },
     {
       "pid": 4,
       "name": "Валерий",
       "wins": 5,
-      "games": 21,
-      "win_pct": 24,
-      "score": 0.2399,
+      "games": 22,
+      "win_pct": 23,
+      "score": 0.2323,
       "rated": true,
       "streak": 0,
       "best_streak": 4
     },
     {
-      "pid": 53,
-      "name": "𝑵𝑶𝑿𝑬𝑵",
-      "wins": 2,
-      "games": 9,
-      "win_pct": 22,
-      "score": 0.2312,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 2
-    },
-    {
-      "pid": 56,
-      "name": "~",
+      "pid": 252,
+      "name": "Dmitry",
       "wins": 1,
       "games": 5,
       "win_pct": 20,
-      "score": 0.2237,
+      "score": 0.2273,
       "rated": true,
-      "streak": 0,
+      "streak": 1,
       "best_streak": 1
     },
     {
@@ -6141,18 +6596,7 @@
       "wins": 1,
       "games": 5,
       "win_pct": 20,
-      "score": 0.2237,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 2,
-      "name": "Daina",
-      "wins": 3,
-      "games": 14,
-      "win_pct": 21,
-      "score": 0.223,
+      "score": 0.2273,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -6163,40 +6607,29 @@
       "wins": 2,
       "games": 10,
       "win_pct": 20,
-      "score": 0.2158,
+      "score": 0.2182,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 182,
-      "name": "Sergey",
+      "pid": 53,
+      "name": "I",
       "wins": 2,
       "games": 10,
       "win_pct": 20,
-      "score": 0.2158,
+      "score": 0.2182,
       "rated": true,
       "streak": 0,
-      "best_streak": 1
+      "best_streak": 2
     },
     {
-      "pid": 92,
-      "name": "Владимир",
+      "pid": 2,
+      "name": "Daina",
       "wins": 3,
       "games": 15,
       "win_pct": 20,
-      "score": 0.2118,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 173,
-      "name": "Vitaliy",
-      "wins": 3,
-      "games": 15,
-      "win_pct": 20,
-      "score": 0.2118,
+      "score": 0.2136,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -6207,7 +6640,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6218,7 +6651,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6229,7 +6662,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6240,7 +6673,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6251,7 +6684,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6262,7 +6695,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6273,7 +6706,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6284,7 +6717,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6295,7 +6728,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6306,7 +6739,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6317,7 +6750,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6328,7 +6761,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6339,18 +6772,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 71,
-      "name": "Ivan Sergienko",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6361,7 +6783,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6372,7 +6794,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6383,7 +6805,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6394,7 +6816,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6405,7 +6827,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6416,7 +6838,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6427,7 +6849,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6438,7 +6860,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6449,7 +6871,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6460,18 +6882,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 104,
-      "name": "Artem",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6482,7 +6893,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6493,7 +6904,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6504,7 +6915,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6515,7 +6926,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6526,7 +6937,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6537,7 +6948,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6548,7 +6959,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6559,7 +6970,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6570,7 +6981,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6581,7 +6992,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6592,7 +7003,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6603,7 +7014,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6614,7 +7025,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6625,7 +7036,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6636,7 +7047,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6647,7 +7058,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6658,7 +7069,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6669,7 +7080,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6680,7 +7091,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6691,7 +7102,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6702,7 +7113,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6713,7 +7124,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6724,7 +7135,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6735,7 +7146,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6746,7 +7157,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6757,7 +7168,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6768,7 +7179,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6779,7 +7190,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6790,7 +7201,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6801,7 +7212,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6812,7 +7223,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6823,7 +7234,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6834,7 +7245,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6845,7 +7256,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6856,7 +7267,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6867,7 +7278,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6878,7 +7289,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6889,7 +7300,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6900,7 +7311,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6911,7 +7322,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6922,7 +7333,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6933,7 +7344,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6944,7 +7355,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6955,7 +7366,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6966,7 +7377,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6977,7 +7388,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6988,7 +7399,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -6999,7 +7410,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7010,7 +7421,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7021,7 +7432,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7032,7 +7443,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7043,7 +7454,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7054,7 +7465,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7065,7 +7476,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7076,7 +7487,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7087,7 +7498,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7098,7 +7509,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7109,7 +7520,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7120,7 +7531,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7131,7 +7542,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7142,7 +7553,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7153,7 +7564,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7164,7 +7575,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7175,7 +7586,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7186,7 +7597,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7197,7 +7608,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7208,7 +7619,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7219,7 +7630,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7230,7 +7641,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7241,7 +7652,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7252,7 +7663,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7263,7 +7674,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7274,7 +7685,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7285,7 +7696,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7296,7 +7707,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7307,7 +7718,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7318,7 +7729,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7329,7 +7740,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7340,7 +7751,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7351,7 +7762,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7362,7 +7773,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7373,7 +7784,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7384,7 +7795,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7395,7 +7806,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7406,7 +7817,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7417,7 +7828,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7428,7 +7839,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7439,7 +7850,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7450,7 +7861,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7461,7 +7872,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7472,7 +7883,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7483,7 +7894,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7494,7 +7905,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7505,7 +7916,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7516,7 +7927,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7527,7 +7938,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7538,7 +7949,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7549,7 +7960,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7560,7 +7971,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7571,7 +7982,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7582,7 +7993,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7593,7 +8004,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7604,7 +8015,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7615,7 +8026,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7626,7 +8037,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7637,7 +8048,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7648,7 +8059,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7659,7 +8070,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7670,7 +8081,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7681,7 +8092,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7692,7 +8103,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7703,7 +8114,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7714,7 +8125,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7725,7 +8136,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7736,7 +8147,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7747,7 +8158,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7758,7 +8169,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7769,7 +8180,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7780,7 +8191,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7791,7 +8202,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7802,7 +8213,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7813,7 +8224,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7824,7 +8235,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7835,7 +8246,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7846,7 +8257,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7857,7 +8268,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7868,7 +8279,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7879,7 +8290,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7890,7 +8301,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7901,7 +8312,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7912,7 +8323,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7923,7 +8334,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7934,7 +8345,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7945,7 +8356,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7956,7 +8367,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7967,7 +8378,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7978,7 +8389,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -7989,7 +8400,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8000,7 +8411,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8011,7 +8422,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8022,7 +8433,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8033,7 +8444,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8044,7 +8455,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8055,7 +8466,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8066,7 +8477,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8077,7 +8488,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8088,7 +8499,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8099,7 +8510,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8110,7 +8521,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8121,7 +8532,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8132,7 +8543,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8143,7 +8554,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8154,7 +8565,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8165,7 +8576,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8176,7 +8587,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8187,7 +8598,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8198,7 +8609,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8209,7 +8620,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8220,7 +8631,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8231,7 +8642,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8242,7 +8653,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8253,7 +8664,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8264,7 +8675,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8275,7 +8686,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8286,7 +8697,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8297,7 +8708,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8308,7 +8719,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8319,7 +8730,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8330,7 +8741,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8341,7 +8752,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8352,7 +8763,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8363,7 +8774,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8374,7 +8785,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8385,7 +8796,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8396,7 +8807,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8407,7 +8818,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8418,7 +8829,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8429,7 +8840,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8440,7 +8851,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8451,7 +8862,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8462,7 +8873,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8473,7 +8884,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8484,7 +8895,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8495,7 +8906,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8506,7 +8917,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8517,7 +8928,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8528,7 +8939,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8539,7 +8950,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8550,7 +8961,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8561,29 +8972,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 506,
-      "name": "Дмитрий",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 507,
-      "name": "Vlad",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8594,7 +8983,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8605,18 +8994,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 512,
-      "name": "Miccael M",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8627,7 +9005,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8638,7 +9016,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8649,7 +9027,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8660,7 +9038,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8671,7 +9049,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8682,7 +9060,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8693,7 +9071,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8704,7 +9082,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8715,7 +9093,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8726,7 +9104,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8737,7 +9115,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8748,18 +9126,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 543,
-      "name": "G.A.A",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8770,7 +9137,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8781,7 +9148,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8792,7 +9159,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8803,7 +9170,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8814,7 +9181,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8825,7 +9192,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8836,7 +9203,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8847,7 +9214,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8858,7 +9225,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8869,7 +9236,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8880,7 +9247,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8891,7 +9258,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8902,7 +9269,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8913,7 +9280,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8924,7 +9291,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8935,7 +9302,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8946,7 +9313,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8957,7 +9324,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8968,7 +9335,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8979,7 +9346,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -8990,7 +9357,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9001,7 +9368,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9012,7 +9379,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9023,7 +9390,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9034,7 +9401,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9045,7 +9412,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9056,7 +9423,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9067,7 +9434,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9078,7 +9445,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9089,7 +9456,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9100,7 +9467,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9111,7 +9478,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9122,7 +9489,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9133,7 +9500,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9144,7 +9511,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9155,7 +9522,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9166,7 +9533,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9177,7 +9544,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9188,7 +9555,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9199,7 +9566,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9210,7 +9577,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9221,7 +9588,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9232,7 +9599,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9243,7 +9610,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9254,7 +9621,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9265,7 +9632,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9276,7 +9643,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9287,7 +9654,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9298,7 +9665,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9309,7 +9676,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9320,7 +9687,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9331,7 +9698,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9342,7 +9709,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9353,7 +9720,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9364,29 +9731,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 629,
-      "name": "Артём Дмитриевич",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 630,
-      "name": "A. A",
-      "wins": 0,
-      "games": 1,
-      "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9397,7 +9742,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9408,7 +9753,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9419,7 +9764,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9430,7 +9775,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9441,7 +9786,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9452,7 +9797,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9463,7 +9808,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9474,7 +9819,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9485,7 +9830,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9496,7 +9841,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9507,7 +9852,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9518,7 +9863,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9529,7 +9874,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9540,7 +9885,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9551,7 +9896,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9562,7 +9907,7 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9573,20 +9918,284 @@
       "wins": 0,
       "games": 1,
       "win_pct": 0,
-      "score": 0.2061,
+      "score": 0.2121,
       "rated": false,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 72,
-      "name": "ТехТорг",
+      "pid": 653,
+      "name": "V. S.",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 655,
+      "name": "Étranger",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 656,
+      "name": "Колыван",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 657,
+      "name": "Валериус Михалковскис SJ",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 659,
+      "name": "Ash",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 660,
+      "name": "Alexander",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 661,
+      "name": "Raz Dva",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 664,
+      "name": "Дмитрий",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 666,
+      "name": "Milana",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 667,
+      "name": "Serhii Vishnov",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 668,
+      "name": "Максим",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 670,
+      "name": "Alex",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 672,
+      "name": "Elena",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 673,
+      "name": "amilya khamidullina",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 676,
+      "name": "16",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 677,
+      "name": "Лада Елецкая",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 679,
+      "name": "Александр",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 681,
+      "name": "stupid b#@_h ruined my mood",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 692,
+      "name": "Мистер Фармер",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 694,
+      "name": "🥷",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 698,
+      "name": "D P",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 699,
+      "name": "Miroslav Gros",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 700,
+      "name": "Один Знакомый",
+      "wins": 0,
+      "games": 1,
+      "win_pct": 0,
+      "score": 0.2121,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 56,
+      "name": "~",
       "wins": 1,
       "games": 6,
       "win_pct": 17,
-      "score": 0.2033,
+      "score": 0.2066,
       "rated": true,
       "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 82,
+      "name": "Марина Сутырина | Design interior & invest",
+      "wins": 1,
+      "games": 6,
+      "win_pct": 17,
+      "score": 0.2066,
+      "rated": true,
+      "streak": 1,
       "best_streak": 1
     },
     {
@@ -9595,7 +10204,7 @@
       "wins": 1,
       "games": 6,
       "win_pct": 17,
-      "score": 0.2033,
+      "score": 0.2066,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -9606,31 +10215,42 @@
       "wins": 1,
       "games": 6,
       "win_pct": 17,
-      "score": 0.2033,
+      "score": 0.2066,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 510,
-      "name": "жека жека",
-      "wins": 1,
-      "games": 6,
-      "win_pct": 17,
-      "score": 0.2033,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 179,
-      "name": "LlirikMK",
+      "pid": 182,
+      "name": "Sergey",
       "wins": 2,
       "games": 11,
       "win_pct": 18,
-      "score": 0.2023,
+      "score": 0.2046,
       "rated": true,
       "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 92,
+      "name": "Владимир",
+      "wins": 3,
+      "games": 16,
+      "win_pct": 19,
+      "score": 0.2035,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 78,
+      "name": "Viktor",
+      "wins": 3,
+      "games": 17,
+      "win_pct": 18,
+      "score": 0.1942,
+      "rated": true,
+      "streak": 1,
       "best_streak": 1
     },
     {
@@ -9639,9 +10259,20 @@
       "wins": 2,
       "games": 12,
       "win_pct": 17,
-      "score": 0.1904,
+      "score": 0.1925,
       "rated": true,
       "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 72,
+      "name": "ТехТорг",
+      "wins": 1,
+      "games": 7,
+      "win_pct": 14,
+      "score": 0.1894,
+      "rated": true,
+      "streak": 0,
       "best_streak": 1
     },
     {
@@ -9650,7 +10281,7 @@
       "wins": 1,
       "games": 7,
       "win_pct": 14,
-      "score": 0.1864,
+      "score": 0.1894,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -9661,7 +10292,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9672,7 +10303,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9683,7 +10314,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9694,7 +10325,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9705,7 +10336,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9716,7 +10347,18 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 104,
+      "name": "Artem Khona",
+      "wins": 0,
+      "games": 2,
+      "win_pct": 0,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9727,7 +10369,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9738,7 +10380,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9749,7 +10391,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9760,7 +10402,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9771,18 +10413,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 183,
-      "name": "-",
-      "wins": 0,
-      "games": 2,
-      "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9793,18 +10424,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 213,
-      "name": "Aся",
-      "wins": 0,
-      "games": 2,
-      "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9815,7 +10435,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9826,7 +10446,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9837,7 +10457,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9848,7 +10468,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9859,7 +10479,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9870,7 +10490,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9881,7 +10501,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9892,7 +10512,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9903,7 +10523,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9914,7 +10534,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9925,7 +10545,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9936,7 +10556,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9947,7 +10567,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9958,7 +10578,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9969,7 +10589,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9980,7 +10600,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -9991,18 +10611,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 458,
-      "name": "Виктор Матыцин",
-      "wins": 0,
-      "games": 2,
-      "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10013,7 +10622,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10024,7 +10633,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10035,18 +10644,40 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 546,
-      "name": "Коц Матрос",
+      "pid": 506,
+      "name": "Дмитрий",
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 507,
+      "name": "Vlad",
+      "wins": 0,
+      "games": 2,
+      "win_pct": 0,
+      "score": 0.1818,
+      "rated": false,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 512,
+      "name": "Miccael M",
+      "wins": 0,
+      "games": 2,
+      "win_pct": 0,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10057,7 +10688,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10068,18 +10699,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
-      "rated": false,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 570,
-      "name": "Bobludik",
-      "wins": 0,
-      "games": 2,
-      "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10090,7 +10710,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10101,7 +10721,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10112,7 +10732,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10123,7 +10743,7 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10134,18 +10754,18 @@
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 627,
-      "name": "Игорь Балан",
+      "pid": 629,
+      "name": "Артём Дмитриевич",
       "wins": 0,
       "games": 2,
       "win_pct": 0,
-      "score": 0.1767,
+      "score": 0.1818,
       "rated": false,
       "streak": 0,
       "best_streak": 0
@@ -10156,7 +10776,7 @@
       "wins": 1,
       "games": 8,
       "win_pct": 12,
-      "score": 0.1721,
+      "score": 0.1748,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -10167,7 +10787,7 @@
       "wins": 1,
       "games": 8,
       "win_pct": 12,
-      "score": 0.1721,
+      "score": 0.1748,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10178,7 +10798,7 @@
       "wins": 1,
       "games": 8,
       "win_pct": 12,
-      "score": 0.1721,
+      "score": 0.1748,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10189,7 +10809,7 @@
       "wins": 2,
       "games": 14,
       "win_pct": 14,
-      "score": 0.1704,
+      "score": 0.1723,
       "rated": true,
       "streak": 1,
       "best_streak": 1
@@ -10198,9 +10818,9 @@
       "pid": 9,
       "name": "Ирина",
       "wins": 3,
-      "games": 20,
-      "win_pct": 15,
-      "score": 0.1695,
+      "games": 21,
+      "win_pct": 14,
+      "score": 0.1643,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10209,20 +10829,9 @@
       "pid": 106,
       "name": "Александр Лебедев",
       "wins": 3,
-      "games": 20,
-      "win_pct": 15,
-      "score": 0.1695,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 447,
-      "name": "Вика",
-      "wins": 1,
-      "games": 9,
-      "win_pct": 11,
-      "score": 0.1598,
+      "games": 21,
+      "win_pct": 14,
+      "score": 0.1643,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10233,7 +10842,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10244,7 +10853,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10255,7 +10864,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10266,7 +10875,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10277,7 +10886,18 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 213,
+      "name": "Aся",
+      "wins": 0,
+      "games": 3,
+      "win_pct": 0,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10288,7 +10908,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10299,7 +10919,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10310,7 +10930,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10321,7 +10941,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10332,7 +10952,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10343,18 +10963,18 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 475,
-      "name": "Дмитрий Павлов",
+      "pid": 458,
+      "name": "Виктор Матыцин",
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10365,7 +10985,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10376,7 +10996,7 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10387,32 +11007,43 @@
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 617,
-      "name": "Meerim",
+      "pid": 546,
+      "name": "Коц Матрос",
       "wins": 0,
       "games": 3,
       "win_pct": 0,
-      "score": 0.1546,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 78,
-      "name": "Viktor",
-      "wins": 2,
-      "games": 16,
-      "win_pct": 12,
-      "score": 0.1541,
+      "pid": 570,
+      "name": "LUDOGRIZ",
+      "wins": 0,
+      "games": 3,
+      "win_pct": 0,
+      "score": 0.1591,
       "rated": true,
       "streak": 0,
-      "best_streak": 1
+      "best_streak": 0
+    },
+    {
+      "pid": 627,
+      "name": "Игорь Балан",
+      "wins": 0,
+      "games": 3,
+      "win_pct": 0,
+      "score": 0.1591,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 0
     },
     {
       "pid": 6,
@@ -10420,7 +11051,7 @@
       "wins": 1,
       "games": 10,
       "win_pct": 10,
-      "score": 0.1491,
+      "score": 0.1515,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10431,20 +11062,20 @@
       "wins": 1,
       "games": 10,
       "win_pct": 10,
-      "score": 0.1491,
+      "score": 0.1515,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 64,
-      "name": "L G",
+      "pid": 447,
+      "name": "Вика",
       "wins": 1,
       "games": 10,
       "win_pct": 10,
-      "score": 0.1491,
+      "score": 0.1515,
       "rated": true,
-      "streak": 1,
+      "streak": 0,
       "best_streak": 1
     },
     {
@@ -10453,18 +11084,18 @@
       "wins": 2,
       "games": 17,
       "win_pct": 12,
-      "score": 0.1471,
+      "score": 0.1488,
       "rated": true,
       "streak": 0,
       "best_streak": 1
     },
     {
-      "pid": 38,
-      "name": "Серхио Ле'Трас",
+      "pid": 64,
+      "name": "L G",
       "wins": 1,
       "games": 11,
       "win_pct": 9,
-      "score": 0.1398,
+      "score": 0.1421,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10475,7 +11106,7 @@
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10486,7 +11117,7 @@
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10497,7 +11128,7 @@
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10508,7 +11139,7 @@
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10519,18 +11150,7 @@
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 252,
-      "name": "Dmitry",
-      "wins": 0,
-      "games": 4,
-      "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10541,51 +11161,29 @@
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 544,
-      "name": "Sem TS",
+      "pid": 475,
+      "name": "Дмитрий Павлов",
       "wins": 0,
       "games": 4,
       "win_pct": 0,
-      "score": 0.1374,
+      "score": 0.1414,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 569,
-      "name": "Фидулов Виталий",
-      "wins": 0,
-      "games": 4,
-      "win_pct": 0,
-      "score": 0.1374,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 571,
-      "name": "Макс",
-      "wins": 0,
-      "games": 4,
-      "win_pct": 0,
-      "score": 0.1374,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 1,
-      "name": "Jekago |РБК Крипто, мод.",
+      "pid": 38,
+      "name": "Серхио Ле'Трас",
       "wins": 1,
       "games": 12,
       "win_pct": 8,
-      "score": 0.1316,
+      "score": 0.1337,
       "rated": true,
       "streak": 0,
       "best_streak": 1
@@ -10596,31 +11194,9 @@
       "wins": 1,
       "games": 12,
       "win_pct": 8,
-      "score": 0.1316,
+      "score": 0.1337,
       "rated": true,
       "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 289,
-      "name": "Nikita",
-      "wins": 1,
-      "games": 12,
-      "win_pct": 8,
-      "score": 0.1316,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 13,
-      "name": "AK",
-      "wins": 1,
-      "games": 13,
-      "win_pct": 8,
-      "score": 0.1243,
-      "rated": true,
-      "streak": 1,
       "best_streak": 1
     },
     {
@@ -10629,7 +11205,7 @@
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10640,18 +11216,7 @@
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 0
-    },
-    {
-      "pid": 82,
-      "name": "Марина Сутырина | Design interior & invest",
-      "wins": 0,
-      "games": 5,
-      "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10662,7 +11227,7 @@
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10673,7 +11238,7 @@
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10684,7 +11249,7 @@
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10695,18 +11260,84 @@
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 446,
-      "name": "Marina",
+      "pid": 544,
+      "name": "Sem TS",
       "wins": 0,
       "games": 5,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1273,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 569,
+      "name": "Фидулов Виталий",
+      "wins": 0,
+      "games": 5,
+      "win_pct": 0,
+      "score": 0.1273,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 571,
+      "name": "Макс",
+      "wins": 0,
+      "games": 5,
+      "win_pct": 0,
+      "score": 0.1273,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 1,
+      "name": "Jekago |РБК Крипто, мод.",
+      "wins": 1,
+      "games": 13,
+      "win_pct": 8,
+      "score": 0.1263,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 13,
+      "name": "AK",
+      "wins": 1,
+      "games": 13,
+      "win_pct": 8,
+      "score": 0.1263,
+      "rated": true,
+      "streak": 1,
+      "best_streak": 1
+    },
+    {
+      "pid": 289,
+      "name": "Nikita",
+      "wins": 1,
+      "games": 13,
+      "win_pct": 8,
+      "score": 0.1263,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 446,
+      "name": "Marina",
+      "wins": 0,
+      "games": 6,
+      "win_pct": 0,
+      "score": 0.1157,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10715,9 +11346,9 @@
       "pid": 485,
       "name": "Александр Александр",
       "wins": 0,
-      "games": 5,
+      "games": 6,
       "win_pct": 0,
-      "score": 0.1237,
+      "score": 0.1157,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10726,34 +11357,12 @@
       "pid": 99,
       "name": "Александра",
       "wins": 1,
-      "games": 15,
-      "win_pct": 7,
-      "score": 0.1118,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 1
-    },
-    {
-      "pid": 186,
-      "name": "A.",
-      "wins": 1,
       "games": 16,
       "win_pct": 6,
-      "score": 0.1065,
+      "score": 0.1082,
       "rated": true,
       "streak": 0,
       "best_streak": 1
-    },
-    {
-      "pid": 70,
-      "name": "🅾🅻🅶🅰",
-      "wins": 0,
-      "games": 7,
-      "win_pct": 0,
-      "score": 0.1031,
-      "rated": true,
-      "streak": 0,
-      "best_streak": 0
     },
     {
       "pid": 326,
@@ -10761,18 +11370,29 @@
       "wins": 0,
       "games": 7,
       "win_pct": 0,
-      "score": 0.1031,
+      "score": 0.1061,
       "rated": true,
       "streak": 0,
       "best_streak": 0
     },
     {
-      "pid": 482,
-      "name": "Алексей",
+      "pid": 186,
+      "name": "A.",
+      "wins": 1,
+      "games": 17,
+      "win_pct": 6,
+      "score": 0.1033,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 1
+    },
+    {
+      "pid": 70,
+      "name": "🅾🅻🅶🅰 ✨️",
       "wins": 0,
-      "games": 7,
+      "games": 8,
       "win_pct": 0,
-      "score": 0.1031,
+      "score": 0.0979,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10783,7 +11403,18 @@
       "wins": 0,
       "games": 8,
       "win_pct": 0,
-      "score": 0.0951,
+      "score": 0.0979,
+      "rated": true,
+      "streak": 0,
+      "best_streak": 0
+    },
+    {
+      "pid": 482,
+      "name": "Алексей",
+      "wins": 0,
+      "games": 8,
+      "win_pct": 0,
+      "score": 0.0979,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10794,7 +11425,7 @@
       "wins": 0,
       "games": 9,
       "win_pct": 0,
-      "score": 0.0883,
+      "score": 0.0909,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10805,7 +11436,7 @@
       "wins": 0,
       "games": 9,
       "win_pct": 0,
-      "score": 0.0883,
+      "score": 0.0909,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10816,7 +11447,7 @@
       "wins": 0,
       "games": 9,
       "win_pct": 0,
-      "score": 0.0883,
+      "score": 0.0909,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10827,7 +11458,7 @@
       "wins": 0,
       "games": 10,
       "win_pct": 0,
-      "score": 0.0824,
+      "score": 0.0849,
       "rated": true,
       "streak": 0,
       "best_streak": 0
@@ -10838,7 +11469,7 @@
       "wins": 0,
       "games": 10,
       "win_pct": 0,
-      "score": 0.0824,
+      "score": 0.0849,
       "rated": true,
       "streak": 0,
       "best_streak": 0
