@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:15:01+00:00",
+  "updated": "2026-12-09T09:21:54+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2031,7 +2031,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 43
+      "value": 42
     },
     {
       "rank": 7,
@@ -2327,32 +2327,32 @@
     },
     {
       "rank": 15,
-      "name": "Ponemonec",
-      "value": 6
-    },
-    {
-      "rank": 16,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "PiratesOfMining",
       "value": 5
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Синдбад Мореход",
       "value": 5
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "vitaliy",
+      "value": 5
+    },
+    {
+      "rank": 20,
+      "name": "Ponemonec",
       "value": 5
     },
     {
