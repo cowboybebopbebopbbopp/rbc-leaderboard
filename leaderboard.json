@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:22:46+00:00",
+  "updated": "2026-12-09T20:22:52+00:00",
   "count": 333,
   "has_movement": true,
   "all": [
@@ -2095,22 +2095,22 @@
     },
     {
       "rank": 19,
-      "name": "Manis Love",
-      "value": 12
-    },
-    {
-      "rank": 20,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 12
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Синдбад Мореход",
       "value": 12
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "A.",
+      "value": 11
+    },
+    {
+      "rank": 22,
+      "name": "Manis Love",
       "value": 11
     },
     {
@@ -2367,22 +2367,22 @@
     },
     {
       "rank": 23,
-      "name": "Ponemonec",
-      "value": 4
-    },
-    {
-      "rank": 24,
       "name": "Серхио Ле'Трас",
       "value": 3
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "L G",
       "value": 3
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Серж",
+      "value": 3
+    },
+    {
+      "rank": 26,
+      "name": "Ponemonec",
       "value": 3
     },
     {
