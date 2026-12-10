@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T04:23:37+00:00",
-  "count": 333,
+  "updated": "2026-12-10T05:23:42+00:00",
+  "count": 334,
   "has_movement": true,
   "all": [
     {
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1402,
+      "value": 1403,
       "move": 0
     },
     {
@@ -2000,6 +2000,12 @@
       "name": "____R____",
       "value": 1,
       "move": 0
+    },
+    {
+      "rank": 334,
+      "name": "有手机一天一万",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
@@ -2021,7 +2027,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 49
+      "value": 50
     },
     {
       "rank": 5,
@@ -2272,13 +2278,13 @@
     },
     {
       "rank": 4,
-      "name": "Руслан Иванов",
+      "name": "a l",
       "value": 15
     },
     {
       "rank": 5,
-      "name": "a l",
-      "value": 14
+      "name": "Руслан Иванов",
+      "value": 15
     },
     {
       "rank": 6,
@@ -2422,87 +2428,87 @@
     },
     {
       "rank": 34,
-      "name": ".",
-      "value": 2
-    },
-    {
-      "rank": 35,
       "name": "Sonic",
       "value": 2
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "A.",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "lefkorosos",
+      "value": 1
+    },
+    {
+      "rank": 50,
+      "name": "Alexandro",
       "value": 1
     }
   ]
