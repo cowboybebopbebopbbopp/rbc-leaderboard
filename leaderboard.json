@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10T14:44:53+00:00",
+  "updated": "2026-12-10T15:44:59+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6044,
+      "value": 6046,
       "move": 0
     },
     {
@@ -2012,7 +2012,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 220
     },
     {
       "rank": 2,
@@ -2264,7 +2264,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 33
+      "value": 34
     },
     {
       "rank": 2,
@@ -2333,28 +2333,28 @@
     },
     {
       "rank": 15,
-      "name": "Aся",
-      "value": 4
-    },
-    {
-      "rank": 16,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Marina",
       "value": 4
+    },
+    {
+      "rank": 19,
+      "name": "Aся",
+      "value": 3
     },
     {
       "rank": 20,
@@ -2433,82 +2433,82 @@
     },
     {
       "rank": 35,
-      "name": "Sergei IVANOV",
-      "value": 1
-    },
-    {
-      "rank": 36,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "dich",
+      "value": 1
+    },
+    {
+      "rank": 50,
+      "name": "Н С",
       "value": 1
     }
   ]
