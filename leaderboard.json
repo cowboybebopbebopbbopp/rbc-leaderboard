@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:45:32+00:00",
+  "updated": "2026-12-10T22:45:37+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2023,7 +2023,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 72
+      "value": 71
     },
     {
       "rank": 3,
@@ -2349,48 +2349,48 @@
     },
     {
       "rank": 17,
-      "name": "Сергей",
-      "value": 4
-    },
-    {
-      "rank": 18,
       "name": "iDiklonius",
       "value": 4
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Marina",
       "value": 4
     },
     {
-      "rank": 20,
-      "name": "A.",
-      "value": 3
-    },
-    {
-      "rank": 21,
+      "rank": 19,
       "name": "Aся",
       "value": 3
     },
     {
-      "rank": 22,
+      "rank": 20,
       "name": "terminal lucidity",
       "value": 3
     },
     {
-      "rank": 23,
+      "rank": 21,
       "name": "L G",
       "value": 3
     },
     {
-      "rank": 24,
+      "rank": 22,
+      "name": "Сергей",
+      "value": 3
+    },
+    {
+      "rank": 23,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Marat Miheev",
       "value": 3
+    },
+    {
+      "rank": 25,
+      "name": "A.",
+      "value": 2
     },
     {
       "rank": 26,
