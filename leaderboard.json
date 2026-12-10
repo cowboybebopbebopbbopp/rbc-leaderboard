@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10T18:45:15+00:00",
+  "updated": "2026-12-10T19:45:21+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6047,
+      "value": 6049,
       "move": 0
     },
     {
@@ -186,7 +186,7 @@
     {
       "rank": 31,
       "name": "Юрий",
-      "value": 170,
+      "value": 171,
       "move": 0
     },
     {
@@ -2012,7 +2012,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 216
+      "value": 218
     },
     {
       "rank": 2,
@@ -2072,7 +2072,7 @@
     {
       "rank": 13,
       "name": "Алехандро)🍅 Белов🍅",
-      "value": 19
+      "value": 17
     },
     {
       "rank": 14,
@@ -2166,13 +2166,13 @@
     },
     {
       "rank": 32,
-      "name": "lefkorosos",
+      "name": "Юрий",
       "value": 7
     },
     {
       "rank": 33,
-      "name": "Юрий",
-      "value": 6
+      "name": "lefkorosos",
+      "value": 7
     },
     {
       "rank": 34,
@@ -2264,7 +2264,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 34
+      "value": 36
     },
     {
       "rank": 2,
@@ -2274,7 +2274,7 @@
     {
       "rank": 3,
       "name": "Charlie Shefelman",
-      "value": 18
+      "value": 17
     },
     {
       "rank": 4,
@@ -2318,32 +2318,32 @@
     },
     {
       "rank": 12,
-      "name": "iDiklonius",
-      "value": 5
-    },
-    {
-      "rank": 13,
       "name": "Синдбад Мореход",
       "value": 5
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Сергей",
+      "value": 4
+    },
+    {
+      "rank": 17,
+      "name": "iDiklonius",
       "value": 4
     },
     {
@@ -2353,38 +2353,38 @@
     },
     {
       "rank": 19,
-      "name": "A.",
+      "name": "Юрий",
       "value": 3
     },
     {
       "rank": 20,
-      "name": "Aся",
+      "name": "A.",
       "value": 3
     },
     {
       "rank": 21,
-      "name": "terminal lucidity",
+      "name": "Aся",
       "value": 3
     },
     {
       "rank": 22,
-      "name": "L G",
+      "name": "terminal lucidity",
       "value": 3
     },
     {
       "rank": 23,
-      "name": "Серж",
+      "name": "L G",
       "value": 3
     },
     {
       "rank": 24,
-      "name": "Marat Miheev",
+      "name": "Серж",
       "value": 3
     },
     {
       "rank": 25,
-      "name": "Юрий",
-      "value": 2
+      "name": "Marat Miheev",
+      "value": 3
     },
     {
       "rank": 26,
@@ -2443,72 +2443,72 @@
     },
     {
       "rank": 37,
-      "name": "Сергей Звездулькин",
-      "value": 1
-    },
-    {
-      "rank": 38,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "dich",
+      "value": 1
+    },
+    {
+      "rank": 50,
+      "name": "Н С",
       "value": 1
     }
   ]
