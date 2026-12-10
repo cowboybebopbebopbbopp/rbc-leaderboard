@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:45:10+00:00",
+  "updated": "2026-12-10T18:45:15+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
@@ -497,21 +497,21 @@
     },
     {
       "rank": 83,
-      "name": "Iodva",
+      "name": "Don Michele Corleone",
       "value": 30,
-      "move": 0
+      "move": 4
     },
     {
       "rank": 84,
-      "name": "Юрий",
+      "name": "Iodva",
       "value": 30,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 85,
-      "name": "Don Michele Corleone",
-      "value": 29,
-      "move": 2
+      "name": "Юрий",
+      "value": 30,
+      "move": -1
     },
     {
       "rank": 86,
@@ -2012,12 +2012,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 217
+      "value": 216
     },
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 73
+      "value": 72
     },
     {
       "rank": 3,
@@ -2072,7 +2072,7 @@
     {
       "rank": 13,
       "name": "Алехандро)🍅 Белов🍅",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 14,
@@ -2106,42 +2106,42 @@
     },
     {
       "rank": 20,
-      "name": "Manis Love",
-      "value": 11
-    },
-    {
-      "rank": 21,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 11
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Анастасия D",
       "value": 11
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Синдбад Мореход",
       "value": 11
     },
     {
+      "rank": 23,
+      "name": "Don Michele Corleone",
+      "value": 11
+    },
+    {
       "rank": 24,
-      "name": "PiratesOfMining",
+      "name": "Manis Love",
       "value": 10
     },
     {
       "rank": 25,
-      "name": "Сергей",
+      "name": "PiratesOfMining",
       "value": 10
     },
     {
       "rank": 26,
-      "name": "Marina",
+      "name": "Сергей",
       "value": 10
     },
     {
       "rank": 27,
-      "name": "Don Michele Corleone",
+      "name": "Marina",
       "value": 10
     },
     {
@@ -2269,7 +2269,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 3,
@@ -2433,82 +2433,82 @@
     },
     {
       "rank": 35,
+      "name": "Don Michele Corleone",
+      "value": 2
+    },
+    {
+      "rank": 36,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 49,
-      "name": "dich",
-      "value": 1
-    },
-    {
       "rank": 50,
-      "name": "Н С",
+      "name": "dich",
       "value": 1
     }
   ]
