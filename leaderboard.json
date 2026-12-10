@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:23:42+00:00",
+  "updated": "2026-12-10T06:23:48+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1403,
+      "value": 1406,
       "move": 0
     },
     {
@@ -2027,12 +2027,12 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 50
+      "value": 53
     },
     {
       "rank": 5,
       "name": "Руслан Иванов",
-      "value": 44
+      "value": 43
     },
     {
       "rank": 6,
@@ -2273,13 +2273,13 @@
     },
     {
       "rank": 3,
-      "name": "Charlie Shefelman",
+      "name": "a l",
       "value": 18
     },
     {
       "rank": 4,
-      "name": "a l",
-      "value": 15
+      "name": "Charlie Shefelman",
+      "value": 18
     },
     {
       "rank": 5,
@@ -2323,37 +2323,37 @@
     },
     {
       "rank": 13,
-      "name": "iDiklonius",
-      "value": 6
-    },
-    {
-      "rank": 14,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 15,
-      "name": "PiratesOfMining",
+      "rank": 14,
+      "name": "iDiklonius",
       "value": 5
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Синдбад Мореход",
       "value": 5
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Aся",
+      "value": 4
+    },
+    {
+      "rank": 19,
+      "name": "PiratesOfMining",
       "value": 4
     },
     {
@@ -2433,82 +2433,82 @@
     },
     {
       "rank": 35,
-      "name": "Don Michele Corleone",
-      "value": 2
-    },
-    {
-      "rank": 36,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "BORIS A.",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "A.",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Сергей Звездулькин",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Анастасия D",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "lefkorosos",
       "value": 1
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Alexandro",
+      "value": 1
+    },
+    {
+      "rank": 50,
+      "name": "Юрий",
       "value": 1
     }
   ]
