@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:44:38+00:00",
+  "updated": "2026-12-10T12:44:43+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
@@ -2012,7 +2012,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 216
     },
     {
       "rank": 2,
@@ -2091,12 +2091,12 @@
     },
     {
       "rank": 17,
-      "name": "Vitaliy",
-      "value": 13
+      "name": "A.",
+      "value": 12
     },
     {
       "rank": 18,
-      "name": "A.",
+      "name": "Vitaliy",
       "value": 12
     },
     {
@@ -2303,17 +2303,17 @@
     },
     {
       "rank": 9,
-      "name": "Vitaliy",
-      "value": 7
-    },
-    {
-      "rank": 10,
       "name": "@wavesscalper",
       "value": 7
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "-",
+      "value": 6
+    },
+    {
+      "rank": 11,
+      "name": "Vitaliy",
       "value": 6
     },
     {
@@ -2333,43 +2333,43 @@
     },
     {
       "rank": 15,
-      "name": "Eugene",
-      "value": 5
-    },
-    {
-      "rank": 16,
       "name": "Синдбад Мореход",
       "value": 5
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Aся",
       "value": 4
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "L G",
       "value": 4
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Marina",
       "value": 4
+    },
+    {
+      "rank": 22,
+      "name": "Eugene",
+      "value": 3
     },
     {
       "rank": 23,
