@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:44:48+00:00",
+  "updated": "2026-12-10T14:44:53+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
@@ -2264,7 +2264,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 36
+      "value": 33
     },
     {
       "rank": 2,
@@ -2283,12 +2283,12 @@
     },
     {
       "rank": 5,
-      "name": "Руслан Иванов",
-      "value": 14
+      "name": "SPM",
+      "value": 13
     },
     {
       "rank": 6,
-      "name": "SPM",
+      "name": "Руслан Иванов",
       "value": 13
     },
     {
@@ -2318,53 +2318,53 @@
     },
     {
       "rank": 12,
-      "name": "terminal lucidity",
-      "value": 5
-    },
-    {
-      "rank": 13,
       "name": "iDiklonius",
       "value": 5
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Синдбад Мореход",
       "value": 5
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Aся",
       "value": 4
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 19,
-      "name": "L G",
-      "value": 4
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 21,
+      "rank": 19,
       "name": "Marina",
       "value": 4
+    },
+    {
+      "rank": 20,
+      "name": "terminal lucidity",
+      "value": 3
+    },
+    {
+      "rank": 21,
+      "name": "L G",
+      "value": 3
     },
     {
       "rank": 22,
