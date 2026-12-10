@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:23:48+00:00",
+  "updated": "2026-12-10T07:23:53+00:00",
   "count": 334,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1406,
+      "value": 1407,
       "move": 0
     },
     {
@@ -66,7 +66,7 @@
     {
       "rank": 11,
       "name": "L G",
-      "value": 760,
+      "value": 761,
       "move": 0
     },
     {
@@ -383,15 +383,15 @@
     },
     {
       "rank": 64,
-      "name": "AstronaVt",
-      "value": 66,
-      "move": 0
+      "name": "A.",
+      "value": 67,
+      "move": 1
     },
     {
       "rank": 65,
-      "name": "A.",
+      "name": "AstronaVt",
       "value": 66,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 66,
@@ -2027,7 +2027,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 53
+      "value": 54
     },
     {
       "rank": 5,
@@ -2086,28 +2086,28 @@
     },
     {
       "rank": 16,
+      "name": "L G",
+      "value": 14
+    },
+    {
+      "rank": 17,
       "name": "Vitaliy",
       "value": 13
     },
     {
-      "rank": 17,
-      "name": "L G",
-      "value": 13
-    },
-    {
       "rank": 18,
-      "name": "Синдбад Мореход",
+      "name": "A.",
       "value": 12
     },
     {
       "rank": 19,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "name": "Синдбад Мореход",
       "value": 12
     },
     {
       "rank": 20,
-      "name": "A.",
-      "value": 11
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 12
     },
     {
       "rank": 21,
@@ -2274,7 +2274,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 18
+      "value": 19
     },
     {
       "rank": 4,
@@ -2358,42 +2358,42 @@
     },
     {
       "rank": 20,
-      "name": "Сергей",
+      "name": "L G",
       "value": 4
     },
     {
       "rank": 21,
-      "name": "Marat Miheev",
+      "name": "Сергей",
       "value": 4
     },
     {
       "rank": 22,
-      "name": "Marina",
+      "name": "Marat Miheev",
       "value": 4
     },
     {
       "rank": 23,
-      "name": "Серхио Ле'Трас",
-      "value": 3
+      "name": "Marina",
+      "value": 4
     },
     {
       "rank": 24,
-      "name": "L G",
-      "value": 3
-    },
-    {
-      "rank": 25,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Ponemonec",
       "value": 3
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Юрий",
+      "value": 2
+    },
+    {
+      "rank": 27,
+      "name": "A.",
       "value": 2
     },
     {
@@ -2413,37 +2413,37 @@
     },
     {
       "rank": 31,
-      "name": "Александр",
+      "name": "Серхио Ле'Трас",
       "value": 2
     },
     {
       "rank": 32,
-      "name": "🤗",
+      "name": "Александр",
       "value": 2
     },
     {
       "rank": 33,
-      "name": "МС💬💪",
+      "name": "🤗",
       "value": 2
     },
     {
       "rank": 34,
-      "name": "Sonic",
+      "name": "МС💬💪",
       "value": 2
     },
     {
       "rank": 35,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 36,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 36,
-      "name": "BORIS A.",
-      "value": 1
-    },
-    {
       "rank": 37,
-      "name": "A.",
+      "name": "BORIS A.",
       "value": 1
     },
     {
