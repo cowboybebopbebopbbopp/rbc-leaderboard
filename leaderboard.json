@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T16:19:11+00:00",
+  "updated": "2026-12-11T17:19:16+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6056,
+      "value": 6057,
       "move": 0
     },
     {
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2024,
+      "value": 2025,
       "move": 0
     },
     {
@@ -2023,7 +2023,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 71
+      "value": 72
     },
     {
       "rank": 3,
@@ -2063,7 +2063,7 @@
     {
       "rank": 10,
       "name": "Aся",
-      "value": 27
+      "value": 26
     },
     {
       "rank": 11,
@@ -2270,7 +2270,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 42
+      "value": 43
     },
     {
       "rank": 2,
@@ -2294,12 +2294,12 @@
     },
     {
       "rank": 6,
-      "name": "SPM",
-      "value": 10
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "value": 11
     },
     {
       "rank": 7,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "name": "SPM",
       "value": 10
     },
     {
@@ -2314,28 +2314,28 @@
     },
     {
       "rank": 10,
-      "name": "Viktor",
-      "value": 5
-    },
-    {
-      "rank": 11,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Синдбад Мореход",
       "value": 4
+    },
+    {
+      "rank": 14,
+      "name": "Viktor",
+      "value": 3
     },
     {
       "rank": 15,
