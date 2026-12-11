@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T10:18:34+00:00",
+  "updated": "2026-12-11T11:18:40+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6051,
+      "value": 6053,
       "move": 0
     },
     {
@@ -378,7 +378,7 @@
     {
       "rank": 63,
       "name": "A.",
-      "value": 68,
+      "value": 69,
       "move": 2
     },
     {
@@ -2018,7 +2018,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 217
+      "value": 219
     },
     {
       "rank": 2,
@@ -2097,13 +2097,13 @@
     },
     {
       "rank": 17,
-      "name": "Vitaliy",
+      "name": "A.",
       "value": 12
     },
     {
       "rank": 18,
-      "name": "A.",
-      "value": 11
+      "name": "Vitaliy",
+      "value": 12
     },
     {
       "rank": 19,
@@ -2270,7 +2270,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 37
+      "value": 39
     },
     {
       "rank": 2,
@@ -2354,8 +2354,8 @@
     },
     {
       "rank": 18,
-      "name": "Marina",
-      "value": 4
+      "name": "A.",
+      "value": 3
     },
     {
       "rank": 19,
@@ -2389,8 +2389,8 @@
     },
     {
       "rank": 25,
-      "name": "A.",
-      "value": 2
+      "name": "Marina",
+      "value": 3
     },
     {
       "rank": 26,
@@ -2474,36 +2474,31 @@
     },
     {
       "rank": 42,
-      "name": "Alexandro",
-      "value": 1
-    },
-    {
-      "rank": 43,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "dich",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Ponemonec",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": ".",
       "value": 1
     }
