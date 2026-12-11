@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:18:24+00:00",
+  "updated": "2026-12-11T09:18:29+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2112,52 +2112,52 @@
     },
     {
       "rank": 20,
-      "name": "Анастасия D",
-      "value": 11
-    },
-    {
-      "rank": 21,
       "name": "Синдбад Мореход",
       "value": 11
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 11
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Don Michele Corleone",
       "value": 11
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Manis Love",
       "value": 10
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "PiratesOfMining",
       "value": 10
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Сергей",
       "value": 10
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Marina",
       "value": 10
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": ".",
       "value": 9
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Юрий",
+      "value": 8
+    },
+    {
+      "rank": 29,
+      "name": "Анастасия D",
       "value": 8
     },
     {
@@ -2319,37 +2319,37 @@
     },
     {
       "rank": 11,
-      "name": "Синдбад Мореход",
-      "value": 5
-    },
-    {
-      "rank": 12,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "@wavesscalper",
       "value": 5
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Юрий",
       "value": 4
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "iDiklonius",
+      "value": 4
+    },
+    {
+      "rank": 17,
+      "name": "Синдбад Мореход",
       "value": 4
     },
     {
@@ -2479,36 +2479,31 @@
     },
     {
       "rank": 43,
-      "name": "lefkorosos",
-      "value": 1
-    },
-    {
-      "rank": 44,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "dich",
       "value": 1
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": ".",
       "value": 1
     }
