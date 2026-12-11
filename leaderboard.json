@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:18:47+00:00",
+  "updated": "2026-12-11T13:18:52+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2117,27 +2117,27 @@
     },
     {
       "rank": 21,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 11
-    },
-    {
-      "rank": 22,
       "name": "Don Michele Corleone",
       "value": 11
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Manis Love",
       "value": 10
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "PiratesOfMining",
       "value": 10
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Сергей",
+      "value": 10
+    },
+    {
+      "rank": 25,
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
       "value": 10
     },
     {
@@ -2285,7 +2285,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 16
+      "value": 15
     },
     {
       "rank": 5,
@@ -2295,7 +2295,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 11
+      "value": 10
     },
     {
       "rank": 7,
@@ -2305,7 +2305,7 @@
     {
       "rank": 8,
       "name": "Viktor",
-      "value": 8
+      "value": 7
     },
     {
       "rank": 9,
@@ -2429,77 +2429,72 @@
     },
     {
       "rank": 33,
-      "name": "Sonic",
-      "value": 2
-    },
-    {
-      "rank": 34,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Ilya",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "dich",
       "value": 1
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Ponemonec",
       "value": 1
     },
     {
-      "rank": 47,
-      "name": ".",
+      "rank": 46,
+      "name": "Sonic",
       "value": 1
     }
   ]
