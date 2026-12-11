@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:18:52+00:00",
+  "updated": "2026-12-11T14:18:58+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1408,
+      "value": 1409,
       "move": 0
     },
     {
@@ -2018,7 +2018,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 217
     },
     {
       "rank": 2,
@@ -2028,12 +2028,12 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 67
+      "value": 66
     },
     {
       "rank": 4,
       "name": "a l",
-      "value": 55
+      "value": 56
     },
     {
       "rank": 5,
@@ -2057,13 +2057,13 @@
     },
     {
       "rank": 9,
-      "name": "Aся",
+      "name": "Серхио Ле'Трас",
       "value": 32
     },
     {
       "rank": 10,
-      "name": "Серхио Ле'Трас",
-      "value": 32
+      "name": "Aся",
+      "value": 31
     },
     {
       "rank": 11,
@@ -2107,22 +2107,22 @@
     },
     {
       "rank": 19,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 11
-    },
-    {
-      "rank": 20,
       "name": "Синдбад Мореход",
       "value": 11
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Don Michele Corleone",
       "value": 11
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Manis Love",
+      "value": 10
+    },
+    {
+      "rank": 22,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 10
     },
     {
@@ -2137,13 +2137,13 @@
     },
     {
       "rank": 25,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "name": "Marina",
       "value": 10
     },
     {
       "rank": 26,
-      "name": "Marina",
-      "value": 10
+      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
+      "value": 9
     },
     {
       "rank": 27,
@@ -2280,7 +2280,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 16
+      "value": 17
     },
     {
       "rank": 4,
@@ -2324,87 +2324,87 @@
     },
     {
       "rank": 12,
-      "name": "@wavesscalper",
-      "value": 5
-    },
-    {
-      "rank": 13,
-      "name": "Юрий",
-      "value": 4
-    },
-    {
-      "rank": 14,
       "name": "Vitaliy",
       "value": 4
     },
     {
-      "rank": 15,
+      "rank": 13,
       "name": "PiratesOfMining",
       "value": 4
     },
     {
-      "rank": 16,
-      "name": "iDiklonius",
-      "value": 4
-    },
-    {
-      "rank": 17,
+      "rank": 14,
       "name": "Синдбад Мореход",
       "value": 4
     },
     {
-      "rank": 18,
+      "rank": 15,
+      "name": "Юрий",
+      "value": 3
+    },
+    {
+      "rank": 16,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 19,
+      "rank": 17,
       "name": "Aся",
       "value": 3
     },
     {
-      "rank": 20,
+      "rank": 18,
       "name": "terminal lucidity",
       "value": 3
     },
     {
-      "rank": 21,
-      "name": "L G",
-      "value": 3
-    },
-    {
-      "rank": 22,
+      "rank": 19,
       "name": "Сергей",
       "value": 3
     },
     {
-      "rank": 23,
+      "rank": 20,
+      "name": "iDiklonius",
+      "value": 3
+    },
+    {
+      "rank": 21,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 24,
+      "rank": 22,
       "name": "Marat Miheev",
       "value": 3
     },
     {
-      "rank": 25,
+      "rank": 23,
+      "name": "@wavesscalper",
+      "value": 3
+    },
+    {
+      "rank": 24,
       "name": "Marina",
       "value": 3
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 2
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Денис П.",
+      "value": 2
+    },
+    {
+      "rank": 28,
+      "name": "L G",
       "value": 2
     },
     {
