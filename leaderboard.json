@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:45:57+00:00",
+  "updated": "2026-12-11T01:45:53+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2018,7 +2018,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 218
+      "value": 217
     },
     {
       "rank": 2,
@@ -2077,18 +2077,18 @@
     },
     {
       "rank": 13,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 16
-    },
-    {
-      "rank": 14,
       "name": "Ponemonec",
       "value": 16
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Zero-sum Gamer",
       "value": 15
+    },
+    {
+      "rank": 15,
+      "name": "Алехандро)🍅 Белов🍅",
+      "value": 14
     },
     {
       "rank": 16,
