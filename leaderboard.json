@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:19:29+00:00",
+  "updated": "2026-12-11T20:19:34+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -461,15 +461,15 @@
     },
     {
       "rank": 77,
-      "name": "Олег",
+      "name": "Ponemonec",
       "value": 35,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 78,
-      "name": "Ponemonec",
-      "value": 34,
-      "move": 0
+      "name": "Олег",
+      "value": 35,
+      "move": -1
     },
     {
       "rank": 79,
@@ -2018,7 +2018,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 216
+      "value": 215
     },
     {
       "rank": 2,
@@ -2077,12 +2077,12 @@
     },
     {
       "rank": 13,
-      "name": "Zero-sum Gamer",
-      "value": 15
+      "name": "Ponemonec",
+      "value": 16
     },
     {
       "rank": 14,
-      "name": "Ponemonec",
+      "name": "Zero-sum Gamer",
       "value": 15
     },
     {
@@ -2424,13 +2424,13 @@
     },
     {
       "rank": 32,
-      "name": "Don Michele Corleone",
+      "name": "Ponemonec",
       "value": 2
     },
     {
       "rank": 33,
-      "name": "Viktor",
-      "value": 1
+      "name": "Don Michele Corleone",
+      "value": 2
     },
     {
       "rank": 34,
@@ -2484,11 +2484,6 @@
     },
     {
       "rank": 44,
-      "name": "Ponemonec",
-      "value": 1
-    },
-    {
-      "rank": 45,
       "name": "Sonic",
       "value": 1
     }
