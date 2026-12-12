@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T11:20:52+00:00",
-  "count": 335,
+  "updated": "2026-12-12T12:20:58+00:00",
+  "count": 336,
   "has_movement": true,
   "all": [
     {
@@ -2012,13 +2012,19 @@
       "name": "Кеша",
       "value": 1,
       "move": 0
+    },
+    {
+      "rank": 336,
+      "name": "Antony Yourk",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 209
+      "value": 208
     },
     {
       "rank": 2,
@@ -2043,7 +2049,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 35
+      "value": 34
     },
     {
       "rank": 7,
@@ -2167,23 +2173,23 @@
     },
     {
       "rank": 31,
-      "name": "Алексей",
-      "value": 6
-    },
-    {
-      "rank": 32,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Eugene",
       "value": 6
+    },
+    {
+      "rank": 34,
+      "name": "Алексей",
+      "value": 5
     },
     {
       "rank": 35,
@@ -2295,12 +2301,12 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 6
+      "value": 5
     },
     {
       "rank": 7,
       "name": "Один Знакомый",
-      "value": 6
+      "value": 5
     },
     {
       "rank": 8,
@@ -2399,66 +2405,61 @@
     },
     {
       "rank": 27,
-      "name": "iDiklonius",
-      "value": 1
-    },
-    {
-      "rank": 28,
       "name": "Eugene",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "🤗",
       "value": 1
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Marat Miheev",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "МС💬💪",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Sonic",
       "value": 1
     }
