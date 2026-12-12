@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:19:54+00:00",
+  "updated": "2026-12-12T00:49:47+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2300,7 +2300,7 @@
     {
       "rank": 7,
       "name": "Руслан Иванов",
-      "value": 9
+      "value": 8
     },
     {
       "rank": 8,
@@ -2324,27 +2324,27 @@
     },
     {
       "rank": 12,
-      "name": "PiratesOfMining",
-      "value": 4
-    },
-    {
-      "rank": 13,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Aся",
       "value": 3
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "terminal lucidity",
+      "value": 3
+    },
+    {
+      "rank": 16,
+      "name": "PiratesOfMining",
       "value": 3
     },
     {
