@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:20:15+00:00",
+  "updated": "2026-12-12T05:20:20+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2033,7 +2033,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 55
+      "value": 54
     },
     {
       "rank": 5,
@@ -2299,18 +2299,18 @@
     },
     {
       "rank": 7,
-      "name": "Руслан Иванов",
-      "value": 7
+      "name": "Один Знакомый",
+      "value": 6
     },
     {
       "rank": 8,
-      "name": "-",
+      "name": "Руслан Иванов",
       "value": 6
     },
     {
       "rank": 9,
-      "name": "Один Знакомый",
-      "value": 6
+      "name": "-",
+      "value": 5
     },
     {
       "rank": 10,
@@ -2344,92 +2344,92 @@
     },
     {
       "rank": 16,
-      "name": "PiratesOfMining",
-      "value": 3
-    },
-    {
-      "rank": 17,
       "name": "iDiklonius",
       "value": 3
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 20,
-      "name": "Marat Miheev",
-      "value": 3
-    },
-    {
-      "rank": 21,
+      "rank": 19,
       "name": "@wavesscalper",
       "value": 3
     },
     {
-      "rank": 22,
+      "rank": 20,
+      "name": "PiratesOfMining",
+      "value": 2
+    },
+    {
+      "rank": 21,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "L G",
       "value": 2
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Сергей",
       "value": 2
     },
     {
-      "rank": 25,
-      "name": "Eugene",
-      "value": 2
-    },
-    {
-      "rank": 26,
+      "rank": 24,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 27,
+      "rank": 25,
+      "name": "Marat Miheev",
+      "value": 2
+    },
+    {
+      "rank": 26,
       "name": "МС💬💪",
       "value": 2
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Ponemonec",
       "value": 2
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Серхио Ле'Трас",
+      "value": 1
+    },
+    {
+      "rank": 33,
+      "name": "Eugene",
       "value": 1
     },
     {
