@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:20:20+00:00",
+  "updated": "2026-12-12T06:20:26+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2033,7 +2033,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 54
+      "value": 52
     },
     {
       "rank": 5,
@@ -2043,7 +2043,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 36
+      "value": 35
     },
     {
       "rank": 7,
@@ -2172,17 +2172,17 @@
     },
     {
       "rank": 32,
-      "name": "Анастасия D",
-      "value": 7
-    },
-    {
-      "rank": 33,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Один Знакомый",
+      "value": 6
+    },
+    {
+      "rank": 34,
+      "name": "Анастасия D",
       "value": 6
     },
     {
@@ -2289,12 +2289,12 @@
     },
     {
       "rank": 5,
-      "name": "Archie",
-      "value": 10
+      "name": "SPM",
+      "value": 9
     },
     {
       "rank": 6,
-      "name": "SPM",
+      "name": "Archie",
       "value": 9
     },
     {
@@ -2319,67 +2319,67 @@
     },
     {
       "rank": 11,
-      "name": "Vitaliy",
-      "value": 4
-    },
-    {
-      "rank": 12,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Aся",
       "value": 3
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "terminal lucidity",
       "value": 3
     },
     {
-      "rank": 16,
-      "name": "iDiklonius",
+      "rank": 15,
+      "name": "Vitaliy",
       "value": 3
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "@wavesscalper",
       "value": 3
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "L G",
       "value": 2
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Сергей",
+      "value": 2
+    },
+    {
+      "rank": 23,
+      "name": "iDiklonius",
       "value": 2
     },
     {
