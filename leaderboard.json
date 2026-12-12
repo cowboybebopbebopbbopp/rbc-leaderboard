@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:21:26+00:00",
+  "updated": "2026-12-12T18:21:31+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1412,
+      "value": 1413,
       "move": 0
     },
     {
@@ -2039,7 +2039,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 54
+      "value": 55
     },
     {
       "rank": 5,
@@ -2074,7 +2074,7 @@
     {
       "rank": 11,
       "name": "Aся",
-      "value": 25
+      "value": 24
     },
     {
       "rank": 12,
@@ -2281,12 +2281,12 @@
     {
       "rank": 2,
       "name": "a l",
-      "value": 17
+      "value": 18
     },
     {
       "rank": 3,
       "name": "Charlie Shefelman",
-      "value": 16
+      "value": 15
     },
     {
       "rank": 4,
@@ -2295,62 +2295,62 @@
     },
     {
       "rank": 5,
-      "name": "Archie",
-      "value": 6
-    },
-    {
-      "rank": 6,
       "name": "Руслан Иванов",
       "value": 5
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "Один Знакомый",
       "value": 4
     },
     {
-      "rank": 8,
-      "name": "vitaliy",
+      "rank": 7,
+      "name": "Archie",
       "value": 4
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "-",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Денис П.",
+      "value": 2
+    },
+    {
+      "rank": 16,
+      "name": "vitaliy",
       "value": 2
     },
     {
@@ -2395,41 +2395,36 @@
     },
     {
       "rank": 25,
-      "name": "Серж",
-      "value": 1
-    },
-    {
-      "rank": 26,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "🤗",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Sonic",
       "value": 1
     }
