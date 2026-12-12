@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:20:58+00:00",
+  "updated": "2026-12-12T13:21:03+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2024,7 +2024,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 208
+      "value": 206
     },
     {
       "rank": 2,
@@ -2276,7 +2276,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 43
+      "value": 41
     },
     {
       "rank": 2,
@@ -2350,37 +2350,37 @@
     },
     {
       "rank": 16,
-      "name": "Aся",
-      "value": 2
-    },
-    {
-      "rank": 17,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Ponemonec",
       "value": 2
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Viktor",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Manis Love",
+      "value": 1
+    },
+    {
+      "rank": 22,
+      "name": "Aся",
       "value": 1
     },
     {
@@ -2445,21 +2445,16 @@
     },
     {
       "rank": 35,
-      "name": "МС💬💪",
-      "value": 1
-    },
-    {
-      "rank": 36,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Sonic",
       "value": 1
     }
