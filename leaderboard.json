@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:21:48+00:00",
+  "updated": "2026-12-12T23:21:48+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2118,23 +2118,23 @@
     },
     {
       "rank": 20,
-      "name": "Manis Love",
-      "value": 10
-    },
-    {
-      "rank": 21,
       "name": "PiratesOfMining",
       "value": 10
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Сергей",
       "value": 10
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "lefkorosos",
       "value": 10
+    },
+    {
+      "rank": 23,
+      "name": "Manis Love",
+      "value": 9
     },
     {
       "rank": 24,
@@ -2253,22 +2253,22 @@
     },
     {
       "rank": 47,
-      "name": "Bazylev Nickolai",
-      "value": 3
-    },
-    {
-      "rank": 48,
       "name": "🤗",
       "value": 3
     },
     {
+      "rank": 48,
+      "name": "Alexey Marm",
+      "value": 2
+    },
+    {
       "rank": 49,
-      "name": "ᴄʀʏᴘᴛᴏ ᴘᴀɴᴅᴀ",
-      "value": 3
+      "name": "Pavel",
+      "value": 2
     },
     {
       "rank": 50,
-      "name": "Alexey Marm",
+      "name": "Виталий",
       "value": 2
     }
   ],
@@ -2410,16 +2410,11 @@
     },
     {
       "rank": 28,
-      "name": "🤗",
-      "value": 1
-    },
-    {
-      "rank": 29,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Sonic",
       "value": 1
     }
