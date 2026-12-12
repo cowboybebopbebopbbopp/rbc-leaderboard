@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:20:36+00:00",
+  "updated": "2026-12-12T09:20:42+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -2018,7 +2018,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 213
+      "value": 212
     },
     {
       "rank": 2,
@@ -2275,7 +2275,7 @@
     {
       "rank": 2,
       "name": "Charlie Shefelman",
-      "value": 17
+      "value": 16
     },
     {
       "rank": 3,
@@ -2295,7 +2295,7 @@
     {
       "rank": 6,
       "name": "SPM",
-      "value": 8
+      "value": 7
     },
     {
       "rank": 7,
@@ -2344,27 +2344,27 @@
     },
     {
       "rank": 16,
-      "name": "@wavesscalper",
-      "value": 3
-    },
-    {
-      "rank": 17,
       "name": "Aся",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Сергей",
+      "value": 2
+    },
+    {
+      "rank": 20,
+      "name": "@wavesscalper",
       "value": 2
     },
     {
