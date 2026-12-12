@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:19:49+00:00",
+  "updated": "2026-12-12T00:19:54+00:00",
   "count": 335,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1409,
+      "value": 1410,
       "move": 0
     },
     {
@@ -379,19 +379,19 @@
       "rank": 63,
       "name": "A.",
       "value": 69,
-      "move": 2
+      "move": 0
     },
     {
       "rank": 64,
       "name": "Marat Miheev",
       "value": 68,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 65,
       "name": "AstronaVt",
       "value": 66,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 66,
@@ -499,19 +499,19 @@
       "rank": 83,
       "name": "Don Michele Corleone",
       "value": 30,
-      "move": 2
+      "move": 0
     },
     {
       "rank": 84,
       "name": "Iodva",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 85,
       "name": "Юрий",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 86,
@@ -2005,13 +2005,13 @@
       "rank": 334,
       "name": "有手机一天一万",
       "value": 1,
-      "move": null
+      "move": 0
     },
     {
       "rank": 335,
       "name": "Кеша",
       "value": 1,
-      "move": null
+      "move": 0
     }
   ],
   "month": [
@@ -2033,7 +2033,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 55
+      "value": 56
     },
     {
       "rank": 5,
@@ -2274,12 +2274,12 @@
     },
     {
       "rank": 2,
-      "name": "Charlie Shefelman",
-      "value": 18
+      "name": "a l",
+      "value": 17
     },
     {
       "rank": 3,
-      "name": "a l",
+      "name": "Charlie Shefelman",
       "value": 17
     },
     {
@@ -2394,96 +2394,91 @@
     },
     {
       "rank": 26,
-      "name": "Александр",
-      "value": 2
-    },
-    {
-      "rank": 27,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "МС💬💪",
       "value": 2
     },
     {
-      "rank": 29,
-      "name": "Marina",
-      "value": 2
-    },
-    {
-      "rank": 30,
+      "rank": 28,
       "name": "Ponemonec",
       "value": 2
     },
     {
-      "rank": 31,
+      "rank": 29,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 32,
+      "rank": 30,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 33,
+      "rank": 31,
       "name": "Елена",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 32,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 33,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 34,
       "name": "Mikhail",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 35,
+      "name": "Александр",
+      "value": 1
+    },
+    {
+      "rank": 36,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "dich",
       "value": 1
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Sonic",
       "value": 1
     }
