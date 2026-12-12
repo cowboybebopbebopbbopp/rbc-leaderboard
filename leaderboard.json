@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:21:03+00:00",
+  "updated": "2026-12-12T14:21:09+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2024,7 +2024,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 206
+      "value": 204
     },
     {
       "rank": 2,
@@ -2059,7 +2059,7 @@
     {
       "rank": 8,
       "name": "Серхио Ле'Трас",
-      "value": 33
+      "value": 32
     },
     {
       "rank": 9,
@@ -2276,7 +2276,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 41
+      "value": 40
     },
     {
       "rank": 2,
@@ -2296,7 +2296,7 @@
     {
       "rank": 5,
       "name": "Archie",
-      "value": 9
+      "value": 7
     },
     {
       "rank": 6,
@@ -2410,51 +2410,46 @@
     },
     {
       "rank": 28,
-      "name": "Mikhail",
-      "value": 1
-    },
-    {
-      "rank": 29,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "🤗",
       "value": 1
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Marat Miheev",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Sonic",
       "value": 1
     }
