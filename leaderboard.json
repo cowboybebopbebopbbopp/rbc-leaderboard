@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:21:37+00:00",
+  "updated": "2026-12-12T20:21:42+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1413,
+      "value": 1414,
       "move": 0
     },
     {
@@ -2039,7 +2039,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 55
+      "value": 56
     },
     {
       "rank": 5,
@@ -2281,7 +2281,7 @@
     {
       "rank": 2,
       "name": "a l",
-      "value": 18
+      "value": 19
     },
     {
       "rank": 3,
@@ -2315,37 +2315,37 @@
     },
     {
       "rank": 9,
-      "name": "Archie",
-      "value": 3
-    },
-    {
-      "rank": 10,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "-",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "terminal lucidity",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Денис П.",
+      "value": 2
+    },
+    {
+      "rank": 15,
+      "name": "Archie",
       "value": 2
     },
     {
@@ -2410,21 +2410,16 @@
     },
     {
       "rank": 28,
-      "name": "Puma",
-      "value": 1
-    },
-    {
-      "rank": 29,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Sonic",
       "value": 1
     }
