@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:21:09+00:00",
+  "updated": "2026-12-12T15:21:15+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2024,12 +2024,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 204
+      "value": 201
     },
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 73
+      "value": 71
     },
     {
       "rank": 3,
@@ -2058,13 +2058,13 @@
     },
     {
       "rank": 8,
-      "name": "Серхио Ле'Трас",
+      "name": "Charlie Shefelman",
       "value": 32
     },
     {
       "rank": 9,
-      "name": "Charlie Shefelman",
-      "value": 32
+      "name": "Серхио Ле'Трас",
+      "value": 31
     },
     {
       "rank": 10,
@@ -2093,17 +2093,17 @@
     },
     {
       "rank": 15,
-      "name": "L G",
-      "value": 14
-    },
-    {
-      "rank": 16,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 13
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Vitaliy",
+      "value": 12
+    },
+    {
+      "rank": 17,
+      "name": "L G",
       "value": 12
     },
     {
@@ -2296,61 +2296,61 @@
     {
       "rank": 5,
       "name": "Archie",
-      "value": 7
+      "value": 6
     },
     {
       "rank": 6,
-      "name": "SPM",
-      "value": 5
-    },
-    {
-      "rank": 7,
       "name": "Один Знакомый",
       "value": 5
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Руслан Иванов",
       "value": 5
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 10,
-      "name": "-",
-      "value": 4
+      "rank": 9,
+      "name": "SPM",
+      "value": 3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 13,
-      "name": "Vitaliy",
+      "rank": 12,
+      "name": "-",
       "value": 3
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "lefkorosos",
       "value": 3
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "terminal lucidity",
+      "value": 2
+    },
+    {
+      "rank": 16,
+      "name": "Vitaliy",
       "value": 2
     },
     {
@@ -2400,56 +2400,41 @@
     },
     {
       "rank": 26,
-      "name": "Сергей",
-      "value": 1
-    },
-    {
-      "rank": 27,
-      "name": "Eugene",
-      "value": 1
-    },
-    {
-      "rank": 28,
       "name": "Andrey",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 27,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 28,
       "name": "🤗",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 29,
       "name": "Puma",
       "value": 1
     },
     {
-      "rank": 32,
-      "name": "Marat Miheev",
-      "value": 1
-    },
-    {
-      "rank": 33,
+      "rank": 30,
       "name": "Юрий",
       "value": 1
     },
     {
-      "rank": 34,
+      "rank": 31,
       "name": "Коц Матрос",
       "value": 1
     },
     {
-      "rank": 35,
+      "rank": 32,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 36,
+      "rank": 33,
       "name": "Sonic",
       "value": 1
     }
