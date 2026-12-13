@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:59:01+00:00",
+  "updated": "2026-12-13T13:59:02+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2024,7 +2024,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 193
+      "value": 192
     },
     {
       "rank": 2,
@@ -2044,7 +2044,7 @@
     {
       "rank": 5,
       "name": "Руслан Иванов",
-      "value": 40
+      "value": 38
     },
     {
       "rank": 6,
@@ -2138,33 +2138,33 @@
     },
     {
       "rank": 24,
-      "name": "Logrus",
-      "value": 9
-    },
-    {
-      "rank": 25,
       "name": "Don Michele Corleone",
       "value": 9
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 8
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Marina",
       "value": 8
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Sonic",
       "value": 8
+    },
+    {
+      "rank": 29,
+      "name": "Logrus",
+      "value": 7
     },
     {
       "rank": 30,
@@ -2218,22 +2218,22 @@
     },
     {
       "rank": 40,
-      "name": "Анастасия D",
-      "value": 4
-    },
-    {
-      "rank": 41,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Денис П.",
+      "value": 3
+    },
+    {
+      "rank": 43,
+      "name": "Анастасия D",
       "value": 3
     },
     {
