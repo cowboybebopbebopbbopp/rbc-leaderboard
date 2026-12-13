@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T19:59:08+00:00",
+  "updated": "2026-12-13T20:59:09+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2024,7 +2024,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 192
+      "value": 191
     },
     {
       "rank": 2,
@@ -2163,27 +2163,27 @@
     },
     {
       "rank": 29,
-      "name": ".",
-      "value": 7
-    },
-    {
-      "rank": 30,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Logrus",
       "value": 6
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Eugene",
+      "value": 6
+    },
+    {
+      "rank": 33,
+      "name": ".",
       "value": 6
     },
     {
