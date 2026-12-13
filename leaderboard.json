@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:59:10+00:00",
+  "updated": "2026-12-13T23:59:10+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -372,7 +372,7 @@
     {
       "rank": 62,
       "name": "Алексей",
-      "value": 69,
+      "value": 70,
       "move": 0
     },
     {
@@ -2390,16 +2390,21 @@
     },
     {
       "rank": 24,
-      "name": "Alexandro",
+      "name": "Алексей",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "Н С",
+      "name": "Alexandro",
       "value": 1
     },
     {
       "rank": 26,
+      "name": "Н С",
+      "value": 1
+    },
+    {
+      "rank": 27,
       "name": "Sonic",
       "value": 1
     }
