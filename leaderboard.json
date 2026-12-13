@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:21:50+00:00",
+  "updated": "2026-12-13T03:21:51+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2048,13 +2048,13 @@
     },
     {
       "rank": 6,
-      "name": "Viktor",
-      "value": 35
+      "name": "SPM",
+      "value": 34
     },
     {
       "rank": 7,
-      "name": "SPM",
-      "value": 34
+      "name": "Viktor",
+      "value": 32
     },
     {
       "rank": 8,
