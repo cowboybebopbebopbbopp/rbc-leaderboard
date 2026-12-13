@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:21:56+00:00",
+  "updated": "2026-12-13T11:21:57+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2048,17 +2048,17 @@
     },
     {
       "rank": 6,
-      "name": "Charlie Shefelman",
-      "value": 33
-    },
-    {
-      "rank": 7,
       "name": "SPM",
       "value": 32
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Viktor",
+      "value": 32
+    },
+    {
+      "rank": 8,
+      "name": "Charlie Shefelman",
       "value": 32
     },
     {
