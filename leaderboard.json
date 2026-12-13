@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T13:59:02+00:00",
+  "updated": "2026-12-13T14:59:03+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -197,15 +197,15 @@
     },
     {
       "rank": 33,
-      "name": "Руслан Иванов",
-      "value": 167,
-      "move": 0
+      "name": "Charlie Shefelman",
+      "value": 168,
+      "move": 1
     },
     {
       "rank": 34,
-      "name": "Charlie Shefelman",
-      "value": 165,
-      "move": 0
+      "name": "Руслан Иванов",
+      "value": 167,
+      "move": -1
     },
     {
       "rank": 35,
@@ -2024,7 +2024,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 192
+      "value": 190
     },
     {
       "rank": 2,
@@ -2048,17 +2048,17 @@
     },
     {
       "rank": 6,
+      "name": "Charlie Shefelman",
+      "value": 35
+    },
+    {
+      "rank": 7,
       "name": "SPM",
       "value": 32
     },
     {
-      "rank": 7,
-      "name": "Viktor",
-      "value": 32
-    },
-    {
       "rank": 8,
-      "name": "Charlie Shefelman",
+      "name": "Viktor",
       "value": 32
     },
     {
@@ -2074,7 +2074,7 @@
     {
       "rank": 11,
       "name": "Aся",
-      "value": 22
+      "value": 19
     },
     {
       "rank": 12,
@@ -2286,7 +2286,7 @@
     {
       "rank": 3,
       "name": "Charlie Shefelman",
-      "value": 14
+      "value": 17
     },
     {
       "rank": 4,
