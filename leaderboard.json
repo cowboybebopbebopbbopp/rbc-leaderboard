@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T07:21:53+00:00",
+  "updated": "2026-12-13T08:21:54+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6059,
+      "value": 6060,
       "move": 0
     },
     {
@@ -515,15 +515,15 @@
     },
     {
       "rank": 86,
-      "name": "Lina",
-      "value": 29,
-      "move": 0
+      "name": "lefkorosos",
+      "value": 30,
+      "move": 1
     },
     {
       "rank": 87,
-      "name": "lefkorosos",
+      "name": "Lina",
       "value": 29,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 88,
@@ -2093,27 +2093,27 @@
     },
     {
       "rank": 15,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 13
-    },
-    {
-      "rank": 16,
       "name": "Vitaliy",
       "value": 12
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "L G",
       "value": 12
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "A.",
       "value": 11
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Синдбад Мореход",
+      "value": 11
+    },
+    {
+      "rank": 19,
+      "name": "lefkorosos",
       "value": 11
     },
     {
@@ -2128,12 +2128,12 @@
     },
     {
       "rank": 22,
-      "name": "lefkorosos",
-      "value": 10
+      "name": "Manis Love",
+      "value": 9
     },
     {
       "rank": 23,
-      "name": "Manis Love",
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 9
     },
     {
@@ -2276,7 +2276,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 39
+      "value": 40
     },
     {
       "rank": 2,
@@ -2300,22 +2300,22 @@
     },
     {
       "rank": 6,
+      "name": "lefkorosos",
+      "value": 4
+    },
+    {
+      "rank": 7,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 8,
-      "name": "Руслан Иванов",
-      "value": 3
-    },
-    {
       "rank": 9,
-      "name": "lefkorosos",
+      "name": "Руслан Иванов",
       "value": 3
     },
     {
