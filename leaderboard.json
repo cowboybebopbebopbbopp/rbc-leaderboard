@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:21:52+00:00",
+  "updated": "2026-12-13T06:21:52+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2048,13 +2048,13 @@
     },
     {
       "rank": 6,
-      "name": "SPM",
+      "name": "Charlie Shefelman",
       "value": 33
     },
     {
       "rank": 7,
-      "name": "Charlie Shefelman",
-      "value": 33
+      "name": "SPM",
+      "value": 32
     },
     {
       "rank": 8,
@@ -2079,16 +2079,16 @@
     {
       "rank": 12,
       "name": "iDiklonius",
-      "value": 21
+      "value": 20
     },
     {
       "rank": 13,
-      "name": "Ponemonec",
-      "value": 16
+      "name": "Zero-sum Gamer",
+      "value": 15
     },
     {
       "rank": 14,
-      "name": "Zero-sum Gamer",
+      "name": "Ponemonec",
       "value": 15
     },
     {
@@ -2300,17 +2300,17 @@
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
-      "value": 4
-    },
-    {
-      "rank": 7,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "A.",
+      "value": 3
+    },
+    {
+      "rank": 8,
+      "name": "Руслан Иванов",
       "value": 3
     },
     {
