@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T08:59:16+00:00",
-  "count": 336,
+  "updated": "2026-12-14T09:59:16+00:00",
+  "count": 337,
   "has_movement": true,
   "all": [
     {
@@ -54,7 +54,7 @@
     {
       "rank": 9,
       "name": "PiratesOfMining",
-      "value": 933,
+      "value": 934,
       "move": 0
     },
     {
@@ -2018,6 +2018,12 @@
       "name": "Кеша",
       "value": 1,
       "move": 0
+    },
+    {
+      "rank": 337,
+      "name": "Sergey ♾️ Zlo",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
@@ -2059,7 +2065,7 @@
     {
       "rank": 8,
       "name": "SPM",
-      "value": 30
+      "value": 29
     },
     {
       "rank": 9,
@@ -2108,12 +2114,12 @@
     },
     {
       "rank": 18,
-      "name": "A.",
-      "value": 10
+      "name": "PiratesOfMining",
+      "value": 11
     },
     {
       "rank": 19,
-      "name": "PiratesOfMining",
+      "name": "A.",
       "value": 10
     },
     {
@@ -2276,7 +2282,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 39
+      "value": 38
     },
     {
       "rank": 2,
@@ -2365,36 +2371,41 @@
     },
     {
       "rank": 19,
-      "name": "Серхио Ле'Трас",
+      "name": "PiratesOfMining",
       "value": 1
     },
     {
       "rank": 20,
-      "name": "L G",
+      "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
       "rank": 21,
-      "name": "X888",
+      "name": "L G",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Алексей",
+      "name": "X888",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "Alexandro",
+      "name": "Алексей",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "Н С",
+      "name": "Alexandro",
       "value": 1
     },
     {
       "rank": 25,
+      "name": "Н С",
+      "value": 1
+    },
+    {
+      "rank": 26,
       "name": "Sonic",
       "value": 1
     }
