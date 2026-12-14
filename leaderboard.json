@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:59:23+00:00",
+  "updated": "2026-12-14T22:59:24+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -2190,43 +2190,43 @@
     },
     {
       "rank": 32,
-      "name": "Алексей",
-      "value": 5
-    },
-    {
-      "rank": 33,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Logrus",
       "value": 5
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Князь Владимир С",
       "value": 5
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "Mikhail",
       "value": 5
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Oleg Maksimov",
       "value": 5
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": ".",
       "value": 5
+    },
+    {
+      "rank": 39,
+      "name": "Алексей",
+      "value": 4
     },
     {
       "rank": 40,
