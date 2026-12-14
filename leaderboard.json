@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:59:22+00:00",
+  "updated": "2026-12-14T21:59:23+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -72,7 +72,7 @@
     {
       "rank": 12,
       "name": "Князь Владимир С",
-      "value": 712,
+      "value": 713,
       "move": 0
     },
     {
@@ -485,21 +485,21 @@
     },
     {
       "rank": 81,
-      "name": "Мое имя Максим",
+      "name": "lefkorosos",
       "value": 32,
-      "move": 0
+      "move": 6
     },
     {
       "rank": 82,
-      "name": "𝑽",
-      "value": 31,
-      "move": 0
+      "name": "Мое имя Максим",
+      "value": 32,
+      "move": -1
     },
     {
       "rank": 83,
-      "name": "lefkorosos",
+      "name": "𝑽",
       "value": 31,
-      "move": 4
+      "move": -1
     },
     {
       "rank": 84,
@@ -2046,7 +2046,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 65
+      "value": 64
     },
     {
       "rank": 4,
@@ -2090,13 +2090,13 @@
     },
     {
       "rank": 12,
-      "name": "Zero-sum Gamer",
+      "name": "Ponemonec",
       "value": 15
     },
     {
       "rank": 13,
-      "name": "Ponemonec",
-      "value": 15
+      "name": "Zero-sum Gamer",
+      "value": 14
     },
     {
       "rank": 14,
@@ -2105,12 +2105,12 @@
     },
     {
       "rank": 15,
-      "name": "L G",
-      "value": 12
+      "name": "lefkorosos",
+      "value": 13
     },
     {
       "rank": 16,
-      "name": "lefkorosos",
+      "name": "L G",
       "value": 12
     },
     {
@@ -2135,17 +2135,17 @@
     },
     {
       "rank": 21,
-      "name": "Сергей",
-      "value": 10
-    },
-    {
-      "rank": 22,
       "name": "Manis Love",
       "value": 9
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Алехандро)🍅 Белов🍅",
+      "value": 9
+    },
+    {
+      "rank": 23,
+      "name": "Сергей",
       "value": 9
     },
     {
@@ -2205,28 +2205,28 @@
     },
     {
       "rank": 35,
-      "name": "Mikhail",
+      "name": "Князь Владимир С",
       "value": 5
     },
     {
       "rank": 36,
-      "name": "vitaliy",
+      "name": "Mikhail",
       "value": 5
     },
     {
       "rank": 37,
-      "name": "Oleg Maksimov",
+      "name": "vitaliy",
       "value": 5
     },
     {
       "rank": 38,
-      "name": ".",
+      "name": "Oleg Maksimov",
       "value": 5
     },
     {
       "rank": 39,
-      "name": "Князь Владимир С",
-      "value": 4
+      "name": ".",
+      "value": 5
     },
     {
       "rank": 40,
@@ -2308,7 +2308,7 @@
     {
       "rank": 5,
       "name": "lefkorosos",
-      "value": 5
+      "value": 6
     },
     {
       "rank": 6,
@@ -2392,16 +2392,21 @@
     },
     {
       "rank": 22,
-      "name": "Алексей",
+      "name": "Князь Владимир С",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "Alexandro",
+      "name": "Алексей",
       "value": 1
     },
     {
       "rank": 24,
+      "name": "Alexandro",
+      "value": 1
+    },
+    {
+      "rank": 25,
       "name": "Н С",
       "value": 1
     }
