@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:59:14+00:00",
+  "updated": "2026-12-14T07:59:15+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2044,7 +2044,7 @@
     {
       "rank": 5,
       "name": "Руслан Иванов",
-      "value": 38
+      "value": 37
     },
     {
       "rank": 6,
@@ -2064,7 +2064,7 @@
     {
       "rank": 9,
       "name": "Серхио Ле'Трас",
-      "value": 29
+      "value": 26
     },
     {
       "rank": 10,
@@ -2310,96 +2310,91 @@
     },
     {
       "rank": 8,
-      "name": "Руслан Иванов",
-      "value": 3
-    },
-    {
-      "rank": 9,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Юрий",
       "value": 2
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Archie",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "vitaliy",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Ponemonec",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Vitaliy",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "L G",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "X888",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Н С",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Sonic",
       "value": 1
     }
