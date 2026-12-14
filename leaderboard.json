@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:59:19+00:00",
+  "updated": "2026-12-14T15:59:20+00:00",
   "count": 337,
   "has_movement": true,
   "all": [
@@ -545,15 +545,15 @@
     },
     {
       "rank": 91,
-      "name": "Константин",
+      "name": "X888",
       "value": 25,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 92,
-      "name": "X888",
-      "value": 23,
-      "move": 0
+      "name": "Константин",
+      "value": 25,
+      "move": -1
     },
     {
       "rank": 93,
@@ -2055,7 +2055,7 @@
     {
       "rank": 6,
       "name": "Charlie Shefelman",
-      "value": 35
+      "value": 34
     },
     {
       "rank": 7,
@@ -2229,52 +2229,52 @@
     },
     {
       "rank": 41,
-      "name": "Marat Miheev",
+      "name": "X888",
       "value": 4
     },
     {
       "rank": 42,
+      "name": "Marat Miheev",
+      "value": 4
+    },
+    {
+      "rank": 43,
       "name": "Денис П.",
       "value": 3
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "🤗",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Pavel",
       "value": 2
     },
     {
-      "rank": 49,
-      "name": "Виталий",
-      "value": 2
-    },
-    {
       "rank": 50,
-      "name": "Анастасия D",
+      "name": "Виталий",
       "value": 2
     }
   ],
@@ -2346,66 +2346,71 @@
     },
     {
       "rank": 14,
-      "name": "vitaliy",
+      "name": "X888",
       "value": 2
     },
     {
       "rank": 15,
-      "name": "Ponemonec",
+      "name": "vitaliy",
       "value": 2
     },
     {
       "rank": 16,
-      "name": "Don Michele Corleone",
+      "name": "Ponemonec",
       "value": 2
     },
     {
       "rank": 17,
+      "name": "Don Michele Corleone",
+      "value": 2
+    },
+    {
+      "rank": 18,
       "name": "Manis Love",
       "value": 1
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Vitaliy",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "PiratesOfMining",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "L G",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Н С",
       "value": 1
     }
