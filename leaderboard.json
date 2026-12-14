@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:59:13+00:00",
+  "updated": "2026-12-14T05:59:14+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -2098,18 +2098,18 @@
     },
     {
       "rank": 16,
-      "name": "A.",
-      "value": 11
-    },
-    {
-      "rank": 17,
       "name": "Vitaliy",
       "value": 11
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "lefkorosos",
       "value": 11
+    },
+    {
+      "rank": 18,
+      "name": "A.",
+      "value": 10
     },
     {
       "rank": 19,
