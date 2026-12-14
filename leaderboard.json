@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:59:20+00:00",
+  "updated": "2026-12-14T17:59:21+00:00",
   "count": 337,
   "has_movement": true,
   "all": [
@@ -2050,7 +2050,7 @@
     {
       "rank": 5,
       "name": "Руслан Иванов",
-      "value": 37
+      "value": 36
     },
     {
       "rank": 6,
@@ -2060,7 +2060,7 @@
     {
       "rank": 7,
       "name": "Charlie Shefelman",
-      "value": 31
+      "value": 30
     },
     {
       "rank": 8,
@@ -2291,12 +2291,12 @@
     },
     {
       "rank": 3,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 10
+      "name": "Charlie Shefelman",
+      "value": 9
     },
     {
       "rank": 4,
-      "name": "Charlie Shefelman",
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 9
     },
     {
@@ -2361,51 +2361,46 @@
     },
     {
       "rank": 17,
-      "name": "Manis Love",
-      "value": 1
-    },
-    {
-      "rank": 18,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Vitaliy",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "PiratesOfMining",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "L G",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Н С",
       "value": 1
     }
