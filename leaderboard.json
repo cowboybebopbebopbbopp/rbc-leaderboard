@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:59:12+00:00",
+  "updated": "2026-12-14T03:59:13+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1415,
+      "value": 1416,
       "move": 0
     },
     {
@@ -2039,7 +2039,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 55
+      "value": 56
     },
     {
       "rank": 5,
@@ -2233,42 +2233,42 @@
     },
     {
       "rank": 43,
-      "name": "Анастасия D",
-      "value": 3
-    },
-    {
-      "rank": 44,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "🤗",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Pavel",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Виталий",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Анастасия D",
       "value": 2
     }
   ],
@@ -2281,7 +2281,7 @@
     {
       "rank": 2,
       "name": "a l",
-      "value": 20
+      "value": 21
     },
     {
       "rank": 3,
