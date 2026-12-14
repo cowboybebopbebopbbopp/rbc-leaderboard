@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:59:21+00:00",
+  "updated": "2026-12-14T19:59:22+00:00",
   "count": 337,
   "has_movement": true,
   "all": [
@@ -2084,18 +2084,18 @@
     },
     {
       "rank": 12,
-      "name": "Aся",
-      "value": 15
-    },
-    {
-      "rank": 13,
       "name": "Zero-sum Gamer",
       "value": 15
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Ponemonec",
       "value": 15
+    },
+    {
+      "rank": 14,
+      "name": "Aся",
+      "value": 13
     },
     {
       "rank": 15,
