@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:59:14+00:00",
+  "updated": "2026-12-14T06:59:14+00:00",
   "count": 336,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1416,
+      "value": 1417,
       "move": 0
     },
     {
@@ -497,27 +497,27 @@
     },
     {
       "rank": 83,
-      "name": "Don Michele Corleone",
-      "value": 30,
-      "move": 0
+      "name": "lefkorosos",
+      "value": 31,
+      "move": 4
     },
     {
       "rank": 84,
-      "name": "Iodva",
+      "name": "Don Michele Corleone",
       "value": 30,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 85,
-      "name": "Юрий",
+      "name": "Iodva",
       "value": 30,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 86,
-      "name": "lefkorosos",
+      "name": "Юрий",
       "value": 30,
-      "move": 1
+      "move": -1
     },
     {
       "rank": 87,
@@ -2039,7 +2039,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 56
+      "value": 57
     },
     {
       "rank": 5,
@@ -2098,12 +2098,12 @@
     },
     {
       "rank": 16,
-      "name": "Vitaliy",
-      "value": 11
+      "name": "lefkorosos",
+      "value": 12
     },
     {
       "rank": 17,
-      "name": "lefkorosos",
+      "name": "Vitaliy",
       "value": 11
     },
     {
@@ -2173,27 +2173,27 @@
     },
     {
       "rank": 31,
-      "name": "Logrus",
-      "value": 6
-    },
-    {
-      "rank": 32,
       "name": "Eugene",
       "value": 6
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": ".",
       "value": 6
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Алексей",
       "value": 5
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "terminal lucidity",
+      "value": 5
+    },
+    {
+      "rank": 35,
+      "name": "Logrus",
       "value": 5
     },
     {
@@ -2281,7 +2281,7 @@
     {
       "rank": 2,
       "name": "a l",
-      "value": 21
+      "value": 22
     },
     {
       "rank": 3,
@@ -2295,12 +2295,12 @@
     },
     {
       "rank": 5,
-      "name": "Один Знакомый",
-      "value": 4
+      "name": "lefkorosos",
+      "value": 5
     },
     {
       "rank": 6,
-      "name": "lefkorosos",
+      "name": "Один Знакомый",
       "value": 4
     },
     {
