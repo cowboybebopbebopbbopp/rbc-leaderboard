@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T22:59:24+00:00",
+  "updated": "2026-12-14T23:59:24+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6066,
+      "value": 6067,
       "move": 0
     },
     {
@@ -2036,7 +2036,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 193
+      "value": 194
     },
     {
       "rank": 2,
@@ -2135,32 +2135,32 @@
     },
     {
       "rank": 21,
-      "name": "Manis Love",
-      "value": 9
-    },
-    {
-      "rank": 22,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 9
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Сергей",
       "value": 9
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Синдбад Мореход",
       "value": 9
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Don Michele Corleone",
       "value": 9
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Юрий",
+      "value": 8
+    },
+    {
+      "rank": 26,
+      "name": "Manis Love",
       "value": 8
     },
     {
@@ -2288,7 +2288,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 37
+      "value": 38
     },
     {
       "rank": 2,
