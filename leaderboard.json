@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:00:17+00:00",
+  "updated": "2026-12-15T19:00:18+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1973,
+      "value": 1974,
       "move": 0
     },
     {
@@ -2041,7 +2041,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 66
+      "value": 67
     },
     {
       "rank": 3,
@@ -2302,13 +2302,13 @@
     },
     {
       "rank": 4,
-      "name": "lefkorosos",
+      "name": "Archie",
       "value": 6
     },
     {
       "rank": 5,
-      "name": "Archie",
-      "value": 5
+      "name": "lefkorosos",
+      "value": 6
     },
     {
       "rank": 6,
