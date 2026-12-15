@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T20:00:18+00:00",
+  "updated": "2026-12-15T21:00:19+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6076,
+      "value": 6078,
       "move": 0
     },
     {
@@ -2036,12 +2036,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 198
+      "value": 200
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 71
+      "value": 69
     },
     {
       "rank": 3,
@@ -2185,17 +2185,17 @@
     },
     {
       "rank": 31,
-      "name": "Князь Владимир С",
-      "value": 6
-    },
-    {
-      "rank": 32,
       "name": "Eugene",
       "value": 6
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "terminal lucidity",
+      "value": 5
+    },
+    {
+      "rank": 33,
+      "name": "Князь Владимир С",
       "value": 5
     },
     {
@@ -2288,7 +2288,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 42
+      "value": 44
     },
     {
       "rank": 2,
