@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:00:13+00:00",
+  "updated": "2026-12-15T13:00:14+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -2288,7 +2288,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 40
+      "value": 39
     },
     {
       "rank": 2,
@@ -2397,21 +2397,16 @@
     },
     {
       "rank": 23,
-      "name": "vitaliy",
-      "value": 1
-    },
-    {
-      "rank": 24,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Н С",
       "value": 1
     }
