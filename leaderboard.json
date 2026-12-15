@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T19:00:18+00:00",
+  "updated": "2026-12-15T20:00:18+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6073,
+      "value": 6076,
       "move": 0
     },
     {
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1974,
+      "value": 1978,
       "move": 0
     },
     {
@@ -2036,12 +2036,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 195
+      "value": 198
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 67
+      "value": 71
     },
     {
       "rank": 3,
@@ -2288,7 +2288,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 39
+      "value": 42
     },
     {
       "rank": 2,
@@ -2297,13 +2297,13 @@
     },
     {
       "rank": 3,
-      "name": "Charlie Shefelman",
-      "value": 7
+      "name": "Archie",
+      "value": 10
     },
     {
       "rank": 4,
-      "name": "Archie",
-      "value": 6
+      "name": "Charlie Shefelman",
+      "value": 7
     },
     {
       "rank": 5,
