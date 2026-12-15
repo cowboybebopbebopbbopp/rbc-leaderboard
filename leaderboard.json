@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:59:31+00:00",
+  "updated": "2026-12-15T10:59:31+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1971,
+      "value": 1972,
       "move": 0
     },
     {
@@ -2041,7 +2041,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 64
+      "value": 65
     },
     {
       "rank": 3,
@@ -2070,13 +2070,13 @@
     },
     {
       "rank": 8,
-      "name": "SPM",
+      "name": "@wavesscalper",
       "value": 25
     },
     {
       "rank": 9,
-      "name": "@wavesscalper",
-      "value": 25
+      "name": "SPM",
+      "value": 24
     },
     {
       "rank": 10,
@@ -2225,23 +2225,23 @@
     },
     {
       "rank": 39,
-      "name": "Алексей",
-      "value": 4
-    },
-    {
-      "rank": 40,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Marat Miheev",
       "value": 4
+    },
+    {
+      "rank": 42,
+      "name": "Алексей",
+      "value": 3
     },
     {
       "rank": 43,
@@ -2298,7 +2298,7 @@
     {
       "rank": 3,
       "name": "Charlie Shefelman",
-      "value": 9
+      "value": 8
     },
     {
       "rank": 4,
@@ -2312,22 +2312,22 @@
     },
     {
       "rank": 6,
-      "name": "Sonic",
+      "name": "Archie",
       "value": 4
     },
     {
       "rank": 7,
+      "name": "Sonic",
+      "value": 4
+    },
+    {
+      "rank": 8,
       "name": "A.",
       "value": 3
     },
     {
-      "rank": 8,
-      "name": "Vitaliy",
-      "value": 3
-    },
-    {
       "rank": 9,
-      "name": "Archie",
+      "name": "Vitaliy",
       "value": 3
     },
     {
@@ -2367,37 +2367,37 @@
     },
     {
       "rank": 17,
-      "name": "vitaliy",
-      "value": 2
-    },
-    {
-      "rank": 18,
       "name": "Don Michele Corleone",
       "value": 2
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "L G",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Sergei",
+      "value": 1
+    },
+    {
+      "rank": 23,
+      "name": "vitaliy",
       "value": 1
     },
     {
