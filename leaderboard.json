@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:59:26+00:00",
+  "updated": "2026-12-15T02:59:27+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -2036,7 +2036,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 194
+      "value": 193
     },
     {
       "rank": 2,
@@ -2051,7 +2051,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 56
+      "value": 55
     },
     {
       "rank": 5,
@@ -2081,7 +2081,7 @@
     {
       "rank": 10,
       "name": "Серхио Ле'Трас",
-      "value": 22
+      "value": 20
     },
     {
       "rank": 11,
@@ -2140,32 +2140,32 @@
     },
     {
       "rank": 22,
-      "name": "Синдбад Мореход",
-      "value": 9
-    },
-    {
-      "rank": 23,
       "name": "Don Michele Corleone",
       "value": 9
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Manis Love",
       "value": 8
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 8
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Сергей",
+      "value": 8
+    },
+    {
+      "rank": 27,
+      "name": "Синдбад Мореход",
       "value": 8
     },
     {
@@ -2245,42 +2245,42 @@
     },
     {
       "rank": 43,
-      "name": "Денис П.",
-      "value": 3
-    },
-    {
-      "rank": 44,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "🤗",
       "value": 3
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Pavel",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Виталий",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Денис П.",
       "value": 2
     }
   ],
