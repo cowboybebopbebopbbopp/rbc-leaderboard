@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:00:19+00:00",
+  "updated": "2026-12-15T22:00:20+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -2076,7 +2076,7 @@
     {
       "rank": 9,
       "name": "@wavesscalper",
-      "value": 24
+      "value": 23
     },
     {
       "rank": 10,
@@ -2165,28 +2165,28 @@
     },
     {
       "rank": 27,
-      "name": "Marina",
-      "value": 7
-    },
-    {
-      "rank": 28,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 29,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 6
-    },
-    {
-      "rank": 30,
+      "rank": 28,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 31,
+      "rank": 29,
       "name": "Eugene",
       "value": 6
+    },
+    {
+      "rank": 30,
+      "name": "Marina",
+      "value": 6
+    },
+    {
+      "rank": 31,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 5
     },
     {
       "rank": 32,
@@ -2215,27 +2215,27 @@
     },
     {
       "rank": 37,
-      "name": ".",
-      "value": 5
-    },
-    {
-      "rank": 38,
       "name": "Logrus",
       "value": 4
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Petia Piatov",
       "value": 4
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Marat Miheev",
+      "value": 4
+    },
+    {
+      "rank": 41,
+      "name": ".",
       "value": 4
     },
     {
