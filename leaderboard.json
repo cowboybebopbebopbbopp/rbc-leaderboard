@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T14:00:14+00:00",
+  "updated": "2026-12-15T15:00:15+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6070,
+      "value": 6072,
       "move": 0
     },
     {
@@ -2036,7 +2036,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 195
+      "value": 197
     },
     {
       "rank": 2,
@@ -2288,7 +2288,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 38
+      "value": 40
     },
     {
       "rank": 2,
@@ -2303,7 +2303,7 @@
     {
       "rank": 4,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 8
+      "value": 6
     },
     {
       "rank": 5,
@@ -2327,27 +2327,27 @@
     },
     {
       "rank": 9,
-      "name": "Vitaliy",
-      "value": 3
-    },
-    {
-      "rank": 10,
       "name": "Ponemonec",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Юрий",
+      "value": 2
+    },
+    {
+      "rank": 13,
+      "name": "Vitaliy",
       "value": 2
     },
     {
