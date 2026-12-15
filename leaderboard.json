@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:59:27+00:00",
+  "updated": "2026-12-15T04:59:28+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -462,7 +462,7 @@
     {
       "rank": 77,
       "name": "Ponemonec",
-      "value": 35,
+      "value": 36,
       "move": 0
     },
     {
@@ -773,45 +773,45 @@
     },
     {
       "rank": 129,
-      "name": "Юрий",
-      "value": 8,
-      "move": 0
+      "name": "Sergei",
+      "value": 9,
+      "move": null
     },
     {
       "rank": 130,
-      "name": "xxx",
+      "name": "Юрий",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 131,
-      "name": "Kirill",
+      "name": "xxx",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 132,
-      "name": "Saflander",
+      "name": "Kirill",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 133,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "Saflander",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 134,
-      "name": "𝑵𝑶𝑿𝑬𝑵",
+      "name": "t.me/hapexoᚾK1T",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 135,
-      "name": "Sergei",
+      "name": "𝑵𝑶𝑿𝑬𝑵",
       "value": 8,
-      "move": null
+      "move": -1
     },
     {
       "rank": 136,
@@ -2041,7 +2041,7 @@
     {
       "rank": 2,
       "name": "🅾🅻🅶🅰",
-      "value": 68
+      "value": 66
     },
     {
       "rank": 3,
@@ -2051,7 +2051,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 55
+      "value": 53
     },
     {
       "rank": 5,
@@ -2071,7 +2071,7 @@
     {
       "rank": 8,
       "name": "SPM",
-      "value": 28
+      "value": 27
     },
     {
       "rank": 9,
@@ -2091,7 +2091,7 @@
     {
       "rank": 12,
       "name": "Ponemonec",
-      "value": 15
+      "value": 16
     },
     {
       "rank": 13,
@@ -2322,47 +2322,47 @@
     },
     {
       "rank": 8,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 9,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Юрий",
       "value": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Archie",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "X888",
       "value": 2
     },
     {
-      "rank": 15,
-      "name": "vitaliy",
-      "value": 2
-    },
-    {
       "rank": 16,
-      "name": "Ponemonec",
+      "name": "vitaliy",
       "value": 2
     },
     {
@@ -2397,16 +2397,21 @@
     },
     {
       "rank": 23,
-      "name": "Алексей",
+      "name": "Sergei",
       "value": 1
     },
     {
       "rank": 24,
-      "name": "Alexandro",
+      "name": "Алексей",
       "value": 1
     },
     {
       "rank": 25,
+      "name": "Alexandro",
+      "value": 1
+    },
+    {
+      "rank": 26,
       "name": "Н С",
       "value": 1
     }
