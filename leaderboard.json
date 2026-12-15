@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T04:59:28+00:00",
+  "updated": "2026-12-15T05:59:28+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -72,7 +72,7 @@
     {
       "rank": 12,
       "name": "Князь Владимир С",
-      "value": 713,
+      "value": 714,
       "move": 0
     },
     {
@@ -2051,7 +2051,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 53
+      "value": 52
     },
     {
       "rank": 5,
@@ -2071,7 +2071,7 @@
     {
       "rank": 8,
       "name": "SPM",
-      "value": 27
+      "value": 26
     },
     {
       "rank": 9,
@@ -2150,28 +2150,28 @@
     },
     {
       "rank": 24,
-      "name": "Manis Love",
-      "value": 8
-    },
-    {
-      "rank": 25,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 8
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Сергей",
       "value": 8
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Синдбад Мореход",
       "value": 8
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Marina",
       "value": 8
+    },
+    {
+      "rank": 28,
+      "name": "Manis Love",
+      "value": 7
     },
     {
       "rank": 29,
@@ -2185,22 +2185,22 @@
     },
     {
       "rank": 31,
-      "name": "Eugene",
+      "name": "Князь Владимир С",
       "value": 6
     },
     {
       "rank": 32,
+      "name": "Eugene",
+      "value": 6
+    },
+    {
+      "rank": 33,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 33,
-      "name": "Logrus",
-      "value": 5
-    },
-    {
       "rank": 34,
-      "name": "Князь Владимир С",
+      "name": "Logrus",
       "value": 5
     },
     {
@@ -2347,12 +2347,12 @@
     },
     {
       "rank": 13,
-      "name": "Денис П.",
+      "name": "Archie",
       "value": 2
     },
     {
       "rank": 14,
-      "name": "Archie",
+      "name": "Князь Владимир С",
       "value": 2
     },
     {
@@ -2382,17 +2382,17 @@
     },
     {
       "rank": 20,
-      "name": "Серхио Ле'Трас",
+      "name": "Денис П.",
       "value": 1
     },
     {
       "rank": 21,
-      "name": "L G",
+      "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Князь Владимир С",
+      "name": "L G",
       "value": 1
     },
     {
