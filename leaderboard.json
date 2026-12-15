@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T02:59:27+00:00",
+  "updated": "2026-12-15T03:59:27+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -54,7 +54,7 @@
     {
       "rank": 9,
       "name": "PiratesOfMining",
-      "value": 934,
+      "value": 935,
       "move": 0
     },
     {
@@ -2110,17 +2110,17 @@
     },
     {
       "rank": 16,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 12
     },
     {
       "rank": 17,
-      "name": "Vitaliy",
-      "value": 11
+      "name": "L G",
+      "value": 12
     },
     {
       "rank": 18,
-      "name": "PiratesOfMining",
+      "name": "Vitaliy",
       "value": 11
     },
     {
@@ -2337,47 +2337,47 @@
     },
     {
       "rank": 11,
-      "name": "Денис П.",
+      "name": "PiratesOfMining",
       "value": 2
     },
     {
       "rank": 12,
-      "name": "Archie",
+      "name": "Денис П.",
       "value": 2
     },
     {
       "rank": 13,
-      "name": "X888",
+      "name": "Archie",
       "value": 2
     },
     {
       "rank": 14,
-      "name": "vitaliy",
+      "name": "X888",
       "value": 2
     },
     {
       "rank": 15,
-      "name": "Ponemonec",
+      "name": "vitaliy",
       "value": 2
     },
     {
       "rank": 16,
-      "name": "Don Michele Corleone",
+      "name": "Ponemonec",
       "value": 2
     },
     {
       "rank": 17,
+      "name": "Don Michele Corleone",
+      "value": 2
+    },
+    {
+      "rank": 18,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 18,
-      "name": "Vitaliy",
-      "value": 1
-    },
-    {
       "rank": 19,
-      "name": "PiratesOfMining",
+      "name": "Vitaliy",
       "value": 1
     },
     {
