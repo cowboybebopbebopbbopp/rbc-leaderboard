@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:59:30+00:00",
+  "updated": "2026-12-15T08:59:30+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1970,
+      "value": 1971,
       "move": 0
     },
     {
@@ -210,7 +210,7 @@
     {
       "rank": 35,
       "name": "Vitaliy",
-      "value": 163,
+      "value": 164,
       "move": 1
     },
     {
@@ -2040,18 +2040,18 @@
     },
     {
       "rank": 2,
-      "name": "🅾🅻🅶🅰",
-      "value": 66
+      "name": "Archie",
+      "value": 65
     },
     {
       "rank": 3,
-      "name": "Archie",
-      "value": 64
+      "name": "🅾🅻🅶🅰",
+      "value": 65
     },
     {
       "rank": 4,
       "name": "a l",
-      "value": 51
+      "value": 50
     },
     {
       "rank": 5,
@@ -2081,7 +2081,7 @@
     {
       "rank": 10,
       "name": "Серхио Ле'Трас",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 11,
@@ -2120,37 +2120,37 @@
     },
     {
       "rank": 18,
-      "name": "Sonic",
+      "name": "Vitaliy",
       "value": 11
     },
     {
       "rank": 19,
+      "name": "Sonic",
+      "value": 11
+    },
+    {
+      "rank": 20,
       "name": "A.",
       "value": 10
     },
     {
-      "rank": 20,
-      "name": "Vitaliy",
-      "value": 10
-    },
-    {
       "rank": 21,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 9
-    },
-    {
-      "rank": 22,
       "name": "Don Michele Corleone",
       "value": 9
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 8
+    },
+    {
+      "rank": 24,
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
@@ -2322,37 +2322,37 @@
     },
     {
       "rank": 8,
-      "name": "Ponemonec",
+      "name": "Vitaliy",
       "value": 3
     },
     {
       "rank": 9,
+      "name": "Archie",
+      "value": 3
+    },
+    {
+      "rank": 10,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 11,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 10,
+      "rank": 12,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 11,
+      "rank": 13,
       "name": "Юрий",
       "value": 2
     },
     {
-      "rank": 12,
-      "name": "Vitaliy",
-      "value": 2
-    },
-    {
-      "rank": 13,
-      "name": "PiratesOfMining",
-      "value": 2
-    },
-    {
       "rank": 14,
-      "name": "Archie",
+      "name": "PiratesOfMining",
       "value": 2
     },
     {
