@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:00:24+00:00",
+  "updated": "2026-12-16T06:00:24+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1978,
+      "value": 1979,
       "move": 0
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 12,
       "name": "Князь Владимир С",
-      "value": 714,
+      "value": 715,
       "move": 0
     },
     {
@@ -2041,7 +2041,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 69
+      "value": 70
     },
     {
       "rank": 3,
@@ -2051,7 +2051,7 @@
     {
       "rank": 4,
       "name": "a l",
-      "value": 47
+      "value": 46
     },
     {
       "rank": 5,
@@ -2175,27 +2175,27 @@
     },
     {
       "rank": 29,
-      "name": "Eugene",
+      "name": "Князь Владимир С",
       "value": 6
     },
     {
       "rank": 30,
-      "name": "Marina",
+      "name": "Eugene",
       "value": 6
     },
     {
       "rank": 31,
+      "name": "Marina",
+      "value": 6
+    },
+    {
+      "rank": 32,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 5
     },
     {
-      "rank": 32,
-      "name": "terminal lucidity",
-      "value": 5
-    },
-    {
       "rank": 33,
-      "name": "Князь Владимир С",
+      "name": "terminal lucidity",
       "value": 5
     },
     {
@@ -2298,7 +2298,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 10
+      "value": 11
     },
     {
       "rank": 4,
@@ -2327,37 +2327,37 @@
     },
     {
       "rank": 9,
-      "name": "Ponemonec",
+      "name": "Князь Владимир С",
       "value": 3
     },
     {
       "rank": 10,
+      "name": "Ponemonec",
+      "value": 3
+    },
+    {
+      "rank": 11,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Юрий",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "Vitaliy",
       "value": 2
     },
     {
-      "rank": 14,
-      "name": "PiratesOfMining",
-      "value": 2
-    },
-    {
       "rank": 15,
-      "name": "Князь Владимир С",
+      "name": "PiratesOfMining",
       "value": 2
     },
     {
