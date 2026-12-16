@@ -120,6 +120,7 @@
   .frow .t1{font-size:15px; font-weight:600}
   .frow .t2{font-size:13px; color:var(--dim); margin-top:2px}
   .frow .fin{margin-left:auto; text-align:right; flex:none}
+  .frow img.itg{border-radius:10px; object-fit:cover}
   .frow .fin b{display:block; color:var(--green); font-weight:600; font-size:15px}
   .frow .fin span{font-size:12px; color:var(--dim)}
   .youbadge{display:inline-flex; align-items:center; gap:var(--s1); color:var(--amber); font-size:13px; font-weight:600}
@@ -1333,16 +1334,40 @@ function finList(){
   const rs=contests().filter(c=>c.status==='resolved');
   if(!rs.length) return '';
   return `<div class="sect"><h2>Прошлые финиши</h2><div class="k">жми — покажу гонку</div></div>
-    <div>${rs.map((c,i)=>{
+    <div>${itogiRow()}${rs.map((c,i)=>{
       const id=chartIdOf(c), sym=S.charts[id]?.symbol;
       const mr=meRow(); const meWon=!!mr&&wonBy(c,mr.pid,mr.name);
       const ch=S.charts[id];
-      return `<div class="frow" style="--i:${i}" onclick="openReplay('${id}')">
+      return `<div class="frow" style="--i:${i+1}" onclick="openReplay('${id}')">
         ${medalImg(sym,42)}
         <div><div class="t1">${esc(symName(sym))} → ${ch?zoneShort(ch.ranges,c.winner_option):''}</div>
         <div class="t2">${fmtD(c.target_time)} · угадали ${(c.winners||[]).length}${meWon?` · <span class="youbadge">${icon('crown')} ты</span>`:''}</div></div>
         <div class="fin"><b>${fmtP(c.winner_price)}</b><span>финиш</span></div></div>`;}).join('')}</div>`;
 }
+
+/* «Итоги 2026» первым пунктом среди финишей (решение владельца 14.12.2026, F314–F316): личное видео года
+   присылает Соник в личку на слово «итоги»; само видео в Оракуле не играет, оно в закрытом канале. Писать Сонику
+   можно заранее (F322) и до 31 января: до 25.12 10:00 МСК он записывает просьбу, после — сразу присылает видео (F326). */
+const ITOGI_FROM=Date.parse('2026-12-25T07:00:00Z'), ITOGI_UNTIL=Date.parse('2027-01-31T21:00:00Z'),   // раздача с 25.12 10:00 МСК, выдача до 31.01 включительно (F321)
+  ITOGI_CHAT='https://t.me/soO0nic?text='+encodeURIComponent('итоги');
+function itogiRow(){
+  if(Date.now()>=ITOGI_UNTIL) return '';
+  const open=Date.now()>=ITOGI_FROM;
+  return `<div class="frow" style="--i:0" onclick="openItogi()">
+    <img class="itg" src="${ART}itogi_2026.jpg" width="42" height="42" alt="">
+    <div><div class="t1">Итоги 2026 · твой год</div>
+    <div class="t2">${open?'напиши Сонику «итоги» — пришлёт видео':'напиши Сонику «итоги» — видео 25 декабря'}</div></div>
+    <div class="fin"><b>@soO0nic</b><span>до 31 января</span></div></div>`;
+}
+function openItogi(){
+  const open=Date.now()>=ITOGI_FROM;
+  $('#sheetbody').innerHTML=`<div class="sh-title">Итоги 2026</div>
+    <div class="undernote" style="margin-top:var(--s2)">Напиши Сонику <b>@soO0nic</b> слово <b>«итоги»</b> — ${open?'он пришлёт':'25 декабря он пришлёт'} твоё личное видео года: все прогнозы, точные попадания, звания и место в рейтинге. Написать можно ${open?'':'уже сейчас и '}до 31 января.</div>
+    <button class="cta" style="margin-top:var(--s4)" onclick="closeSheet();jumpItogi()">Написать Сонику</button>
+    <button class="textbtn" style="width:100%;margin-top:var(--s2)" onclick="closeSheet()">позже</button>`;
+  showSheet(); }
+function jumpItogi(){ try{ if(TG&&TG.openTelegramLink) return TG.openTelegramLink(ITOGI_CHAT); }catch(e){}
+  window.open(ITOGI_CHAT,'_blank','noopener'); }
 
 /* ============================== РЕПЛЕЙ ============================== */
 let RP={raf:0,skip:false};
