@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T20:41:21+00:00",
-  "count": 338,
+  "updated": "2026-12-16T21:41:26+00:00",
+  "count": 339,
   "has_movement": true,
   "all": [
     {
@@ -557,15 +557,15 @@
     },
     {
       "rank": 93,
-      "name": "ilya Kalashnikov",
-      "value": 23,
-      "move": 0
+      "name": "Sonic",
+      "value": 24,
+      "move": 5
     },
     {
       "rank": 94,
-      "name": "Sonic",
+      "name": "ilya Kalashnikov",
       "value": 23,
-      "move": 4
+      "move": -1
     },
     {
       "rank": 95,
@@ -2030,6 +2030,12 @@
       "name": "Sergey ♾️ Zlo",
       "value": 1,
       "move": 0
+    },
+    {
+      "rank": 339,
+      "name": "Виталий",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
@@ -2095,12 +2101,12 @@
     },
     {
       "rank": 13,
-      "name": "Aся",
-      "value": 13
+      "name": "Sonic",
+      "value": 14
     },
     {
       "rank": 14,
-      "name": "Sonic",
+      "name": "Aся",
       "value": 13
     },
     {
@@ -2288,7 +2294,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 46
+      "value": 45
     },
     {
       "rank": 2,
@@ -2318,7 +2324,7 @@
     {
       "rank": 7,
       "name": "Sonic",
-      "value": 5
+      "value": 6
     },
     {
       "rank": 8,
