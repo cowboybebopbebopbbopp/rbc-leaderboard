@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T12:40:38+00:00",
+  "updated": "2026-12-16T13:40:43+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6083,
+      "value": 6085,
       "move": 0
     },
     {
@@ -18,13 +18,13 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2027,
+      "value": 2028,
       "move": 0
     },
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1980,
+      "value": 1983,
       "move": 0
     },
     {
@@ -2036,17 +2036,17 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 204
+      "value": 206
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 71
+      "value": 74
     },
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 64
+      "value": 65
     },
     {
       "rank": 4,
@@ -2070,13 +2070,13 @@
     },
     {
       "rank": 8,
-      "name": "SPM",
-      "value": 24
+      "name": "@wavesscalper",
+      "value": 23
     },
     {
       "rank": 9,
-      "name": "@wavesscalper",
-      "value": 23
+      "name": "SPM",
+      "value": 21
     },
     {
       "rank": 10,
@@ -2288,7 +2288,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 43
+      "value": 45
     },
     {
       "rank": 2,
@@ -2298,7 +2298,7 @@
     {
       "rank": 3,
       "name": "Archie",
-      "value": 12
+      "value": 15
     },
     {
       "rank": 4,
@@ -2308,7 +2308,7 @@
     {
       "rank": 5,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 6
+      "value": 7
     },
     {
       "rank": 6,
@@ -2332,37 +2332,37 @@
     },
     {
       "rank": 10,
-      "name": "Ponemonec",
-      "value": 3
-    },
-    {
-      "rank": 11,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Юрий",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Vitaliy",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "X888",
+      "value": 2
+    },
+    {
+      "rank": 16,
+      "name": "Ponemonec",
       "value": 2
     },
     {
