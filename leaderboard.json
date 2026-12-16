@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:41:05+00:00",
+  "updated": "2026-12-16T18:41:11+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -191,15 +191,15 @@
     },
     {
       "rank": 32,
-      "name": "Константин",
+      "name": "Charlie Shefelman",
       "value": 169,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 33,
-      "name": "Charlie Shefelman",
-      "value": 168,
-      "move": 0
+      "name": "Константин",
+      "value": 169,
+      "move": -1
     },
     {
       "rank": 34,
@@ -2066,7 +2066,7 @@
     {
       "rank": 7,
       "name": "Charlie Shefelman",
-      "value": 29
+      "value": 30
     },
     {
       "rank": 8,
@@ -2100,22 +2100,22 @@
     },
     {
       "rank": 14,
-      "name": "lefkorosos",
-      "value": 13
-    },
-    {
-      "rank": 15,
       "name": "Sonic",
       "value": 13
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 12
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "L G",
+      "value": 12
+    },
+    {
+      "rank": 17,
+      "name": "lefkorosos",
       "value": 12
     },
     {
@@ -2180,32 +2180,32 @@
     },
     {
       "rank": 30,
-      "name": "Zero-sum Gamer",
-      "value": 6
-    },
-    {
-      "rank": 31,
       "name": "Marina",
       "value": 6
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 5
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Mikhail",
       "value": 5
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "vitaliy",
+      "value": 5
+    },
+    {
+      "rank": 35,
+      "name": "Zero-sum Gamer",
       "value": 5
     },
     {
@@ -2308,7 +2308,7 @@
     {
       "rank": 5,
       "name": "Charlie Shefelman",
-      "value": 7
+      "value": 8
     },
     {
       "rank": 6,
