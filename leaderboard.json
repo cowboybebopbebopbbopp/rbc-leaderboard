@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:40:43+00:00",
+  "updated": "2026-12-16T14:40:49+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2028,
+      "value": 2029,
       "move": 0
     },
     {
@@ -563,21 +563,21 @@
     },
     {
       "rank": 94,
-      "name": "Толян",
-      "value": 22,
-      "move": 0
+      "name": "Sonic",
+      "value": 23,
+      "move": 4
     },
     {
       "rank": 95,
-      "name": "Pavel",
+      "name": "Толян",
       "value": 22,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 96,
-      "name": "Sonic",
+      "name": "Pavel",
       "value": 22,
-      "move": 2
+      "move": -1
     },
     {
       "rank": 97,
@@ -2036,7 +2036,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 206
+      "value": 205
     },
     {
       "rank": 2,
@@ -2046,7 +2046,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 65
+      "value": 66
     },
     {
       "rank": 4,
@@ -2110,17 +2110,17 @@
     },
     {
       "rank": 16,
+      "name": "Sonic",
+      "value": 13
+    },
+    {
+      "rank": 17,
       "name": "PiratesOfMining",
       "value": 12
     },
     {
-      "rank": 17,
-      "name": "L G",
-      "value": 12
-    },
-    {
       "rank": 18,
-      "name": "Sonic",
+      "name": "L G",
       "value": 12
     },
     {
@@ -2302,12 +2302,12 @@
     },
     {
       "rank": 4,
-      "name": "Charlie Shefelman",
-      "value": 7
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "value": 8
     },
     {
       "rank": 5,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "name": "Charlie Shefelman",
       "value": 7
     },
     {
@@ -2318,7 +2318,7 @@
     {
       "rank": 7,
       "name": "Sonic",
-      "value": 4
+      "value": 5
     },
     {
       "rank": 8,
