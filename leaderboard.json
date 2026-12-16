@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T14:40:49+00:00",
+  "updated": "2026-12-16T15:40:54+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6085,
+      "value": 6086,
       "move": 0
     },
     {
@@ -2036,7 +2036,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 205
+      "value": 206
     },
     {
       "rank": 2,
@@ -2085,43 +2085,43 @@
     },
     {
       "rank": 11,
-      "name": "iDiklonius",
-      "value": 16
-    },
-    {
-      "rank": 12,
       "name": "Ponemonec",
       "value": 16
     },
     {
-      "rank": 13,
-      "name": "Zero-sum Gamer",
-      "value": 14
+      "rank": 12,
+      "name": "iDiklonius",
+      "value": 15
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Aся",
       "value": 13
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "lefkorosos",
       "value": 13
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Sonic",
       "value": 13
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "PiratesOfMining",
       "value": 12
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "L G",
       "value": 12
+    },
+    {
+      "rank": 18,
+      "name": "Zero-sum Gamer",
+      "value": 11
     },
     {
       "rank": 19,
@@ -2131,7 +2131,7 @@
     {
       "rank": 20,
       "name": "Vitaliy",
-      "value": 10
+      "value": 9
     },
     {
       "rank": 21,
