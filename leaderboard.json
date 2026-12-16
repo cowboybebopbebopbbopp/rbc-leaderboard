@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:13:02+00:00",
+  "updated": "2026-12-16T09:40:36+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -575,21 +575,21 @@
     },
     {
       "rank": 96,
-      "name": "Претор",
-      "value": 21,
-      "move": 0
+      "name": "Sonic",
+      "value": 22,
+      "move": 2
     },
     {
       "rank": 97,
-      "name": "Logrus",
+      "name": "Претор",
       "value": 21,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 98,
-      "name": "Sonic",
+      "name": "Logrus",
       "value": 21,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 99,
@@ -2120,12 +2120,12 @@
     },
     {
       "rank": 18,
-      "name": "Vitaliy",
-      "value": 11
+      "name": "Sonic",
+      "value": 12
     },
     {
       "rank": 19,
-      "name": "Sonic",
+      "name": "Vitaliy",
       "value": 11
     },
     {
@@ -2318,7 +2318,7 @@
     {
       "rank": 7,
       "name": "Sonic",
-      "value": 4
+      "value": 5
     },
     {
       "rank": 8,
