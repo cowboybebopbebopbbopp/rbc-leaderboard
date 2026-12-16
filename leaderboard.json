@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:40:54+00:00",
+  "updated": "2026-12-16T16:41:00+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -18,7 +18,7 @@
     {
       "rank": 3,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2029,
+      "value": 2030,
       "move": 0
     },
     {
@@ -2046,7 +2046,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 66
+      "value": 67
     },
     {
       "rank": 4,
@@ -2120,47 +2120,47 @@
     },
     {
       "rank": 18,
-      "name": "Zero-sum Gamer",
-      "value": 11
-    },
-    {
-      "rank": 19,
       "name": "A.",
       "value": 10
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Don Michele Corleone",
       "value": 9
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Сергей",
       "value": 8
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Синдбад Мореход",
       "value": 8
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Manis Love",
+      "value": 7
+    },
+    {
+      "rank": 26,
+      "name": "Zero-sum Gamer",
       "value": 7
     },
     {
@@ -2303,7 +2303,7 @@
     {
       "rank": 4,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 8
+      "value": 9
     },
     {
       "rank": 5,
@@ -2367,42 +2367,42 @@
     },
     {
       "rank": 17,
-      "name": "Don Michele Corleone",
-      "value": 2
-    },
-    {
-      "rank": 18,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "L G",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Sergei",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Alexandro",
+      "value": 1
+    },
+    {
+      "rank": 24,
+      "name": "Don Michele Corleone",
       "value": 1
     }
   ]
