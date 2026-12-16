@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:41:16+00:00",
+  "updated": "2026-12-16T20:41:21+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -2230,57 +2230,57 @@
     },
     {
       "rank": 40,
-      "name": ".",
-      "value": 4
-    },
-    {
-      "rank": 41,
       "name": "Алексей",
       "value": 3
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Vlad",
       "value": 3
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Petia Piatov",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 46,
-      "name": "🤗",
+      "rank": 45,
+      "name": ".",
       "value": 3
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Анастасия D",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Александр",
       "value": 2
     }
   ],
@@ -2303,7 +2303,7 @@
     {
       "rank": 4,
       "name": "Charlie Shefelman",
-      "value": 8
+      "value": 6
     },
     {
       "rank": 5,
