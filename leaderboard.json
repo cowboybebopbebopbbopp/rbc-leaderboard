@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:40:41+00:00",
+  "updated": "2026-12-16T11:40:33+00:00",
   "count": 338,
   "has_movement": true,
   "all": [
@@ -2055,12 +2055,12 @@
     },
     {
       "rank": 5,
-      "name": "Руслан Иванов",
-      "value": 32
+      "name": "Viktor",
+      "value": 31
     },
     {
       "rank": 6,
-      "name": "Viktor",
+      "name": "Руслан Иванов",
       "value": 31
     },
     {
@@ -2220,37 +2220,37 @@
     },
     {
       "rank": 38,
-      "name": "Petia Piatov",
-      "value": 4
-    },
-    {
-      "rank": 39,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": ".",
       "value": 4
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Алексей",
       "value": 3
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Vlad",
+      "value": 3
+    },
+    {
+      "rank": 44,
+      "name": "Petia Piatov",
       "value": 3
     },
     {
@@ -2318,7 +2318,7 @@
     {
       "rank": 7,
       "name": "Sonic",
-      "value": 5
+      "value": 4
     },
     {
       "rank": 8,
