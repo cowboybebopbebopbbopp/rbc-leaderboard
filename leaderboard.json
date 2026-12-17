@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:42:02+00:00",
+  "updated": "2026-12-17T05:42:07+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1983,
+      "value": 1984,
       "move": 0
     },
     {
@@ -2047,7 +2047,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 74
+      "value": 75
     },
     {
       "rank": 3,
@@ -2087,7 +2087,7 @@
     {
       "rank": 10,
       "name": "Серхио Ле'Трас",
-      "value": 17
+      "value": 16
     },
     {
       "rank": 11,
@@ -2298,12 +2298,12 @@
     },
     {
       "rank": 2,
-      "name": "a l",
-      "value": 16
+      "name": "Archie",
+      "value": 15
     },
     {
       "rank": 3,
-      "name": "Archie",
+      "name": "a l",
       "value": 14
     },
     {
