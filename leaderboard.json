@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17T05:42:07+00:00",
+  "updated": "2026-12-17T06:42:12+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6087,
+      "value": 6088,
       "move": 0
     },
     {
@@ -2294,7 +2294,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 45
+      "value": 46
     },
     {
       "rank": 2,
@@ -2304,7 +2304,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 14
+      "value": 12
     },
     {
       "rank": 4,
@@ -2328,27 +2328,27 @@
     },
     {
       "rank": 8,
-      "name": "A.",
-      "value": 3
-    },
-    {
-      "rank": 9,
       "name": "Князь Владимир С",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "SPM",
       "value": 2
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "Viktor",
       "value": 2
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Юрий",
+      "value": 2
+    },
+    {
+      "rank": 12,
+      "name": "A.",
       "value": 2
     },
     {
