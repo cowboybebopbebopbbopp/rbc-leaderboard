@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:42:12+00:00",
+  "updated": "2026-12-17T07:42:17+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -2304,7 +2304,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 12
+      "value": 11
     },
     {
       "rank": 4,
@@ -2393,26 +2393,21 @@
     },
     {
       "rank": 21,
-      "name": "L G",
-      "value": 1
-    },
-    {
-      "rank": 22,
       "name": "Sergei",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Alexandro",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Don Michele Corleone",
       "value": 1
     }
