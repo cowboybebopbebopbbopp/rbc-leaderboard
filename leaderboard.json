@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:41:36+00:00",
+  "updated": "2026-12-17T00:41:41+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -211,13 +211,13 @@
       "rank": 35,
       "name": "Vitaliy",
       "value": 164,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 36,
       "name": "Юрий",
       "value": 163,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 37,
@@ -558,7 +558,7 @@
     {
       "rank": 93,
       "name": "Sonic",
-      "value": 24,
+      "value": 25,
       "move": 5
     },
     {
@@ -775,43 +775,43 @@
       "rank": 129,
       "name": "Sergei",
       "value": 9,
-      "move": 6
+      "move": 0
     },
     {
       "rank": 130,
       "name": "Юрий",
       "value": 8,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 131,
       "name": "xxx",
       "value": 8,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 132,
       "name": "Kirill",
       "value": 8,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 133,
       "name": "Saflander",
       "value": 8,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 134,
       "name": "t.me/hapexoᚾK1T",
       "value": 8,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 135,
       "name": "𝑵𝑶𝑿𝑬𝑵",
       "value": 8,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 136,
@@ -2102,7 +2102,7 @@
     {
       "rank": 13,
       "name": "Sonic",
-      "value": 14
+      "value": 15
     },
     {
       "rank": 14,
@@ -2308,22 +2308,22 @@
     },
     {
       "rank": 4,
+      "name": "Sonic",
+      "value": 7
+    },
+    {
+      "rank": 5,
       "name": "Charlie Shefelman",
       "value": 6
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 6
     },
     {
-      "rank": 6,
-      "name": "lefkorosos",
-      "value": 6
-    },
-    {
       "rank": 7,
-      "name": "Sonic",
+      "name": "lefkorosos",
       "value": 6
     },
     {
