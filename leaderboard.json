@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:42:59+00:00",
+  "updated": "2026-12-17T16:43:05+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -2047,7 +2047,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 74
+      "value": 73
     },
     {
       "rank": 3,
@@ -2062,7 +2062,7 @@
     {
       "rank": 5,
       "name": "Viktor",
-      "value": 31
+      "value": 30
     },
     {
       "rank": 6,
@@ -2072,7 +2072,7 @@
     {
       "rank": 7,
       "name": "Charlie Shefelman",
-      "value": 29
+      "value": 28
     },
     {
       "rank": 8,
@@ -2181,38 +2181,38 @@
     },
     {
       "rank": 29,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 5
-    },
-    {
-      "rank": 30,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Князь Владимир С",
       "value": 5
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Mikhail",
       "value": 5
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Oleg Maksimov",
       "value": 5
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Marina",
       "value": 5
+    },
+    {
+      "rank": 35,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 4
     },
     {
       "rank": 36,
@@ -2294,7 +2294,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 50
+      "value": 49
     },
     {
       "rank": 2,
@@ -2348,28 +2348,28 @@
     },
     {
       "rank": 12,
-      "name": "A.",
-      "value": 2
-    },
-    {
-      "rank": 13,
       "name": "Vitaliy",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "X888",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Ponemonec",
       "value": 2
+    },
+    {
+      "rank": 16,
+      "name": "A.",
+      "value": 1
     },
     {
       "rank": 17,
