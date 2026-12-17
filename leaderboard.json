@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:43:21+00:00",
+  "updated": "2026-12-17T20:43:27+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -479,15 +479,15 @@
     },
     {
       "rank": 80,
-      "name": "ЦиТуЭль",
+      "name": "lefkorosos",
       "value": 33,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 81,
-      "name": "lefkorosos",
-      "value": 32,
-      "move": 0
+      "name": "ЦиТуЭль",
+      "value": 33,
+      "move": -1
     },
     {
       "rank": 82,
@@ -2112,17 +2112,17 @@
     },
     {
       "rank": 14,
+      "name": "lefkorosos",
+      "value": 13
+    },
+    {
+      "rank": 15,
       "name": "Aся",
       "value": 12
     },
     {
-      "rank": 15,
-      "name": "L G",
-      "value": 12
-    },
-    {
       "rank": 16,
-      "name": "lefkorosos",
+      "name": "L G",
       "value": 12
     },
     {
@@ -2319,17 +2319,17 @@
     },
     {
       "rank": 5,
+      "name": "lefkorosos",
+      "value": 7
+    },
+    {
+      "rank": 6,
       "name": "Charlie Shefelman",
       "value": 6
     },
     {
-      "rank": 6,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 6
-    },
-    {
       "rank": 7,
-      "name": "lefkorosos",
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 6
     },
     {
@@ -2369,46 +2369,41 @@
     },
     {
       "rank": 15,
-      "name": "Юрий",
-      "value": 1
-    },
-    {
-      "rank": 16,
       "name": "A.",
       "value": 1
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Денис П.",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Sergei",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Alexandro",
       "value": 1
     }
