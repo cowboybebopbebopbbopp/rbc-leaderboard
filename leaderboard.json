@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T17:43:10+00:00",
-  "count": 339,
+  "updated": "2026-12-17T18:43:16+00:00",
+  "count": 340,
   "has_movement": true,
   "all": [
     {
@@ -2036,6 +2036,12 @@
       "name": "Виталий",
       "value": 1,
       "move": null
+    },
+    {
+      "rank": 340,
+      "name": "Miha",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
@@ -2404,11 +2410,6 @@
     {
       "rank": 23,
       "name": "Alexandro",
-      "value": 1
-    },
-    {
-      "rank": 24,
-      "name": "Don Michele Corleone",
       "value": 1
     }
   ]
