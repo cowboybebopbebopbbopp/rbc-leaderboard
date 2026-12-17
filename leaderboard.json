@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:43:16+00:00",
+  "updated": "2026-12-17T19:43:21+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -2300,7 +2300,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 50
+      "value": 48
     },
     {
       "rank": 2,
@@ -2349,28 +2349,28 @@
     },
     {
       "rank": 11,
-      "name": "Юрий",
-      "value": 2
-    },
-    {
-      "rank": 12,
       "name": "Vitaliy",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "PiratesOfMining",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "X888",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Ponemonec",
       "value": 2
+    },
+    {
+      "rank": 15,
+      "name": "Юрий",
+      "value": 1
     },
     {
       "rank": 16,
