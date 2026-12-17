@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:42:03+00:00",
+  "updated": "2026-12-17T01:41:46+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -539,27 +539,27 @@
     },
     {
       "rank": 90,
-      "name": "Petia Piatov",
+      "name": "Sonic",
       "value": 26,
-      "move": 0
+      "move": 8
     },
     {
       "rank": 91,
-      "name": "X888",
-      "value": 25,
-      "move": 0
+      "name": "Petia Piatov",
+      "value": 26,
+      "move": -1
     },
     {
       "rank": 92,
-      "name": "Константин",
+      "name": "X888",
       "value": 25,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 93,
-      "name": "Sonic",
+      "name": "Константин",
       "value": 25,
-      "move": 5
+      "move": -1
     },
     {
       "rank": 94,
@@ -2096,12 +2096,12 @@
     },
     {
       "rank": 12,
-      "name": "iDiklonius",
-      "value": 15
+      "name": "Sonic",
+      "value": 16
     },
     {
       "rank": 13,
-      "name": "Sonic",
+      "name": "iDiklonius",
       "value": 15
     },
     {
@@ -2211,27 +2211,27 @@
     },
     {
       "rank": 35,
-      "name": "Zero-sum Gamer",
-      "value": 5
-    },
-    {
-      "rank": 36,
       "name": "Oleg Maksimov",
       "value": 5
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Marina",
       "value": 5
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "Marat Miheev",
+      "value": 4
+    },
+    {
+      "rank": 39,
+      "name": "Zero-sum Gamer",
       "value": 4
     },
     {
@@ -2309,7 +2309,7 @@
     {
       "rank": 4,
       "name": "Sonic",
-      "value": 7
+      "value": 8
     },
     {
       "rank": 5,
