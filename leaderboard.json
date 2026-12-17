@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:42:54+00:00",
+  "updated": "2026-12-17T15:42:59+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -2042,7 +2042,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 213
+      "value": 211
     },
     {
       "rank": 2,
@@ -2052,7 +2052,7 @@
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 67
+      "value": 66
     },
     {
       "rank": 4,
@@ -2111,18 +2111,18 @@
     },
     {
       "rank": 15,
-      "name": "PiratesOfMining",
-      "value": 12
-    },
-    {
-      "rank": 16,
       "name": "L G",
       "value": 12
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "lefkorosos",
       "value": 12
+    },
+    {
+      "rank": 17,
+      "name": "PiratesOfMining",
+      "value": 11
     },
     {
       "rank": 18,
@@ -2294,7 +2294,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 52
+      "value": 50
     },
     {
       "rank": 2,
