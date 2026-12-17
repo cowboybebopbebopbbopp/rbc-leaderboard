@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:42:17+00:00",
+  "updated": "2026-12-17T08:42:22+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -246,7 +246,7 @@
     {
       "rank": 41,
       "name": "SPM",
-      "value": 144,
+      "value": 145,
       "move": 0
     },
     {
@@ -2082,7 +2082,7 @@
     {
       "rank": 9,
       "name": "SPM",
-      "value": 19
+      "value": 20
     },
     {
       "rank": 10,
@@ -2241,52 +2241,52 @@
     },
     {
       "rank": 41,
-      "name": "Андрей",
-      "value": 3
-    },
-    {
-      "rank": 42,
       "name": "Petia Piatov",
       "value": 3
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": ".",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Николай Вереск",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "🤗",
       "value": 2
     }
   ],
@@ -2328,13 +2328,13 @@
     },
     {
       "rank": 8,
-      "name": "Князь Владимир С",
+      "name": "SPM",
       "value": 3
     },
     {
       "rank": 9,
-      "name": "SPM",
-      "value": 2
+      "name": "Князь Владимир С",
+      "value": 3
     },
     {
       "rank": 10,
