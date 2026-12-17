@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:41:52+00:00",
+  "updated": "2026-12-17T03:41:57+00:00",
   "count": 339,
   "has_movement": true,
   "all": [
@@ -2082,7 +2082,7 @@
     {
       "rank": 9,
       "name": "SPM",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 10,
@@ -2246,47 +2246,47 @@
     },
     {
       "rank": 42,
-      "name": "Vlad",
-      "value": 3
-    },
-    {
-      "rank": 43,
       "name": "Petia Piatov",
       "value": 3
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": ".",
       "value": 3
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "Александр",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Николай Вереск",
       "value": 2
     }
   ],
