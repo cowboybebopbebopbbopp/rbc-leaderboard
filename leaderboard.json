@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:44:44+00:00",
+  "updated": "2026-12-18T11:44:50+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -527,15 +527,15 @@
     },
     {
       "rank": 88,
-      "name": "Один Знакомый",
+      "name": "Sonic",
       "value": 29,
-      "move": 0
+      "move": 5
     },
     {
       "rank": 89,
-      "name": "Sonic",
-      "value": 28,
-      "move": 4
+      "name": "Один Знакомый",
+      "value": 29,
+      "move": -1
     },
     {
       "rank": 90,
@@ -2088,21 +2088,21 @@
     {
       "rank": 9,
       "name": "SPM",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 10,
+      "name": "Sonic",
+      "value": 17
+    },
+    {
+      "rank": 11,
       "name": "Серхио Ле'Трас",
       "value": 16
     },
     {
-      "rank": 11,
-      "name": "Ponemonec",
-      "value": 16
-    },
-    {
       "rank": 12,
-      "name": "Sonic",
+      "name": "Ponemonec",
       "value": 16
     },
     {
@@ -2300,7 +2300,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 49
+      "value": 47
     },
     {
       "rank": 2,
@@ -2309,12 +2309,12 @@
     },
     {
       "rank": 3,
-      "name": "a l",
-      "value": 10
+      "name": "Sonic",
+      "value": 11
     },
     {
       "rank": 4,
-      "name": "Sonic",
+      "name": "a l",
       "value": 10
     },
     {
@@ -2369,41 +2369,31 @@
     },
     {
       "rank": 15,
-      "name": "A.",
-      "value": 1
-    },
-    {
-      "rank": 16,
       "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 17,
-      "name": "Денис П.",
-      "value": 1
-    },
-    {
-      "rank": 18,
+      "rank": 16,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 17,
       "name": "Серхио Ле'Трас",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 18,
       "name": "Sergei",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 19,
       "name": "Алексей",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 20,
       "name": "Alexandro",
       "value": 1
     }
