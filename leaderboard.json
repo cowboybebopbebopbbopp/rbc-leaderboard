@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18T09:44:34+00:00",
+  "updated": "2026-12-18T10:44:44+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6098,
+      "value": 6100,
       "move": 0
     },
     {
@@ -2048,7 +2048,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 208
+      "value": 210
     },
     {
       "rank": 2,
@@ -2092,17 +2092,17 @@
     },
     {
       "rank": 10,
-      "name": "Sonic",
-      "value": 17
-    },
-    {
-      "rank": 11,
       "name": "Серхио Ле'Трас",
       "value": 16
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Ponemonec",
+      "value": 16
+    },
+    {
+      "rank": 12,
+      "name": "Sonic",
       "value": 16
     },
     {
@@ -2142,27 +2142,27 @@
     },
     {
       "rank": 20,
-      "name": "Don Michele Corleone",
-      "value": 9
-    },
-    {
-      "rank": 21,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Сергей",
       "value": 8
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Синдбад Мореход",
+      "value": 8
+    },
+    {
+      "rank": 24,
+      "name": "Don Michele Corleone",
       "value": 8
     },
     {
@@ -2300,7 +2300,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 47
+      "value": 49
     },
     {
       "rank": 2,
