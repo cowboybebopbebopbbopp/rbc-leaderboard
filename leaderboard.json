@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:58:41+00:00",
+  "updated": "2026-12-23T06:57:08+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1418,
+      "value": 1422,
       "move": 0
     },
     {
@@ -185,15 +185,15 @@
     },
     {
       "rank": 31,
-      "name": "Юрий",
-      "value": 172,
-      "move": 0
+      "name": "Charlie Shefelman",
+      "value": 175,
+      "move": 1
     },
     {
       "rank": 32,
-      "name": "Charlie Shefelman",
-      "value": 169,
-      "move": 0
+      "name": "Юрий",
+      "value": 172,
+      "move": -1
     },
     {
       "rank": 33,
@@ -2057,22 +2057,22 @@
     },
     {
       "rank": 3,
-      "name": "🅾🅻🅶🅰",
+      "name": "a l",
       "value": 41
     },
     {
       "rank": 4,
-      "name": "a l",
-      "value": 37
+      "name": "🅾🅻🅶🅰",
+      "value": 41
     },
     {
       "rank": 5,
-      "name": "Viktor",
-      "value": 27
+      "name": "Charlie Shefelman",
+      "value": 33
     },
     {
       "rank": 6,
-      "name": "Charlie Shefelman",
+      "name": "Viktor",
       "value": 27
     },
     {
@@ -2309,31 +2309,36 @@
     },
     {
       "rank": 3,
+      "name": "Charlie Shefelman",
+      "value": 7
+    },
+    {
+      "rank": 4,
       "name": "Archie",
       "value": 6
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 5
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "name": "a l",
+      "value": 4
+    },
+    {
+      "rank": 7,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 6,
+      "rank": 8,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 7,
-      "name": "Charlie Shefelman",
-      "value": 1
-    },
-    {
-      "rank": 8,
+      "rank": 9,
       "name": "lefkorosos",
       "value": 1
     }
