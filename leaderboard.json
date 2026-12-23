@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T09:13:22+00:00",
+  "updated": "2026-12-23T09:57:09+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6119,
+      "value": 6120,
       "move": 0
     },
     {
@@ -503,33 +503,33 @@
     },
     {
       "rank": 84,
-      "name": "Don Michele Corleone",
-      "value": 30,
-      "move": 0
+      "name": "Sonic",
+      "value": 31,
+      "move": 5
     },
     {
       "rank": 85,
-      "name": "Iodva",
+      "name": "Don Michele Corleone",
       "value": 30,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 86,
-      "name": "Юрий",
+      "name": "Iodva",
       "value": 30,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 87,
-      "name": "Lina",
-      "value": 29,
-      "move": 0
+      "name": "Юрий",
+      "value": 30,
+      "move": -1
     },
     {
       "rank": 88,
-      "name": "Sonic",
+      "name": "Lina",
       "value": 29,
-      "move": 1
+      "move": -1
     },
     {
       "rank": 89,
@@ -2048,7 +2048,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 204
+      "value": 205
     },
     {
       "rank": 2,
@@ -2082,12 +2082,12 @@
     },
     {
       "rank": 8,
-      "name": "@wavesscalper",
-      "value": 17
+      "name": "Sonic",
+      "value": 19
     },
     {
       "rank": 9,
-      "name": "Sonic",
+      "name": "@wavesscalper",
       "value": 17
     },
     {
@@ -2102,13 +2102,13 @@
     },
     {
       "rank": 12,
-      "name": "Aся",
+      "name": "Ponemonec",
       "value": 12
     },
     {
       "rank": 13,
-      "name": "Ponemonec",
-      "value": 12
+      "name": "Aся",
+      "value": 11
     },
     {
       "rank": 14,
@@ -2300,16 +2300,16 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 37
+      "value": 38
     },
     {
       "rank": 2,
-      "name": "Charlie Shefelman",
-      "value": 8
+      "name": "Sonic",
+      "value": 9
     },
     {
       "rank": 3,
-      "name": "Sonic",
+      "name": "Charlie Shefelman",
       "value": 8
     },
     {
