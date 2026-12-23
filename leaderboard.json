@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:45:26+00:00",
+  "updated": "2026-12-23T00:38:59+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -481,13 +481,13 @@
       "rank": 80,
       "name": "lefkorosos",
       "value": 33,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 81,
       "name": "ЦиТуЭль",
       "value": 33,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 82,
@@ -529,7 +529,7 @@
       "rank": 88,
       "name": "Sonic",
       "value": 29,
-      "move": 5
+      "move": 1
     },
     {
       "rank": 89,
@@ -541,25 +541,25 @@
       "rank": 90,
       "name": "Marina",
       "value": 26,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 91,
       "name": "Petia Piatov",
       "value": 26,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 92,
       "name": "X888",
       "value": 25,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 93,
       "name": "Константин",
       "value": 25,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 94,
@@ -2041,360 +2041,305 @@
       "rank": 340,
       "name": "Miha",
       "value": 1,
-      "move": null
+      "move": 0
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 205
+      "value": 186
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 74
+      "value": 58
     },
     {
       "rank": 3,
       "name": "🅾🅻🅶🅰",
-      "value": 62
+      "value": 41
     },
     {
       "rank": 4,
       "name": "a l",
-      "value": 46
+      "value": 37
     },
     {
       "rank": 5,
       "name": "Viktor",
-      "value": 30
+      "value": 27
     },
     {
       "rank": 6,
       "name": "Руслан Иванов",
-      "value": 30
+      "value": 27
     },
     {
       "rank": 7,
       "name": "Charlie Shefelman",
-      "value": 28
+      "value": 27
     },
     {
       "rank": 8,
       "name": "@wavesscalper",
-      "value": 23
+      "value": 18
     },
     {
       "rank": 9,
-      "name": "SPM",
-      "value": 19
-    },
-    {
-      "rank": 10,
       "name": "Sonic",
       "value": 17
     },
     {
-      "rank": 11,
-      "name": "Серхио Ле'Трас",
+      "rank": 10,
+      "name": "SPM",
       "value": 16
+    },
+    {
+      "rank": 11,
+      "name": "iDiklonius",
+      "value": 14
     },
     {
       "rank": 12,
-      "name": "Ponemonec",
-      "value": 16
-    },
-    {
-      "rank": 13,
-      "name": "iDiklonius",
-      "value": 15
-    },
-    {
-      "rank": 14,
       "name": "Aся",
       "value": 12
     },
     {
-      "rank": 15,
-      "name": "L G",
+      "rank": 13,
+      "name": "Ponemonec",
       "value": 12
     },
     {
-      "rank": 16,
+      "rank": 14,
       "name": "lefkorosos",
-      "value": 12
-    },
-    {
-      "rank": 17,
-      "name": "PiratesOfMining",
       "value": 11
     },
     {
-      "rank": 18,
+      "rank": 15,
       "name": "A.",
       "value": 10
     },
     {
-      "rank": 19,
+      "rank": 16,
+      "name": "PiratesOfMining",
+      "value": 10
+    },
+    {
+      "rank": 17,
+      "name": "L G",
+      "value": 10
+    },
+    {
+      "rank": 18,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Сергей",
-      "value": 8
-    },
-    {
-      "rank": 23,
-      "name": "Синдбад Мореход",
-      "value": 8
-    },
-    {
-      "rank": 24,
-      "name": "Manis Love",
       "value": 7
     },
     {
-      "rank": 25,
+      "rank": 22,
       "name": "Don Michele Corleone",
       "value": 7
     },
     {
-      "rank": 26,
+      "rank": 23,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 27,
+      "rank": 24,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 28,
-      "name": "Eugene",
+      "rank": 25,
+      "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
-      "rank": 29,
+      "rank": 26,
+      "name": "Синдбад Мореход",
+      "value": 6
+    },
+    {
+      "rank": 27,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 30,
+      "rank": 28,
       "name": "Князь Владимир С",
       "value": 5
     },
     {
-      "rank": 31,
-      "name": "Mikhail",
+      "rank": 29,
+      "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 32,
+      "rank": 30,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 33,
-      "name": "Oleg Maksimov",
-      "value": 5
-    },
-    {
-      "rank": 34,
+      "rank": 31,
       "name": "Marina",
       "value": 5
     },
     {
-      "rank": 35,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "rank": 32,
+      "name": "Manis Love",
       "value": 4
     },
     {
-      "rank": 36,
-      "name": "Logrus",
-      "value": 4
-    },
-    {
-      "rank": 37,
+      "rank": 33,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 38,
+      "rank": 34,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 39,
-      "name": "Zero-sum Gamer",
-      "value": 4
-    },
-    {
-      "rank": 40,
-      "name": "Алексей",
-      "value": 3
-    },
-    {
-      "rank": 41,
-      "name": "Petia Piatov",
-      "value": 3
-    },
-    {
-      "rank": 42,
+      "rank": 35,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 43,
+      "rank": 36,
+      "name": "Алексей",
+      "value": 2
+    },
+    {
+      "rank": 37,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 38,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 45,
+      "rank": 39,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "value": 2
+    },
+    {
+      "rank": 40,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 41,
+      "name": "Logrus",
+      "value": 2
+    },
+    {
+      "rank": 42,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 43,
+      "name": "Petia Piatov",
+      "value": 2
+    },
+    {
+      "rank": 44,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 45,
       "name": "Николай Вереск",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 46,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 47,
       "name": "Alexandro",
       "value": 2
+    },
+    {
+      "rank": 48,
+      "name": "МС💬💪",
+      "value": 2
+    },
+    {
+      "rank": 49,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Sergei IVANOV",
+      "value": 1
     }
   ],
   "week": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 43
+      "value": 19
     },
     {
       "rank": 2,
-      "name": "Archie",
-      "value": 15
+      "name": "Sonic",
+      "value": 8
     },
     {
       "rank": 3,
-      "name": "Sonic",
-      "value": 11
-    },
-    {
-      "rank": 4,
-      "name": "a l",
-      "value": 9
-    },
-    {
-      "rank": 5,
-      "name": "lefkorosos",
+      "name": "Archie",
       "value": 7
     },
     {
-      "rank": 6,
+      "rank": 4,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 6
-    },
-    {
-      "rank": 7,
-      "name": "Charlie Shefelman",
       "value": 5
     },
     {
-      "rank": 8,
+      "rank": 5,
       "name": "SPM",
-      "value": 3
-    },
-    {
-      "rank": 9,
-      "name": "Князь Владимир С",
-      "value": 3
-    },
-    {
-      "rank": 10,
-      "name": "Viktor",
-      "value": 2
-    },
-    {
-      "rank": 11,
-      "name": "Vitaliy",
-      "value": 2
-    },
-    {
-      "rank": 12,
-      "name": "PiratesOfMining",
-      "value": 2
-    },
-    {
-      "rank": 13,
-      "name": "X888",
-      "value": 2
-    },
-    {
-      "rank": 14,
-      "name": "Ponemonec",
-      "value": 2
-    },
-    {
-      "rank": 15,
-      "name": "Antony Yourk",
       "value": 1
     },
     {
-      "rank": 16,
+      "rank": 6,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 17,
-      "name": "Серхио Ле'Трас",
+      "rank": 7,
+      "name": "Князь Владимир С",
       "value": 1
     },
     {
-      "rank": 18,
-      "name": "Sergei",
+      "rank": 8,
+      "name": "Charlie Shefelman",
       "value": 1
     },
     {
-      "rank": 19,
-      "name": "Алексей",
-      "value": 1
-    },
-    {
-      "rank": 20,
-      "name": "Alexandro",
+      "rank": 9,
+      "name": "lefkorosos",
       "value": 1
     }
   ]
