@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T21:58:13+00:00",
-  "count": 340,
+  "updated": "2026-12-23T22:58:18+00:00",
+  "count": 341,
   "has_movement": true,
   "all": [
     {
@@ -2042,6 +2042,12 @@
       "name": "Miha",
       "value": 1,
       "move": 0
+    },
+    {
+      "rank": 341,
+      "name": "💞",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
