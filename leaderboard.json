@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T13:57:30+00:00",
+  "updated": "2026-12-23T14:57:36+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6121,
+      "value": 6122,
       "move": 0
     },
     {
@@ -2048,12 +2048,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 199
+      "value": 198
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 58
+      "value": 56
     },
     {
       "rank": 3,
@@ -2102,12 +2102,12 @@
     },
     {
       "rank": 12,
-      "name": "Ponemonec",
-      "value": 12
+      "name": "Aся",
+      "value": 11
     },
     {
       "rank": 13,
-      "name": "Aся",
+      "name": "Ponemonec",
       "value": 11
     },
     {
@@ -2202,18 +2202,18 @@
     },
     {
       "rank": 32,
-      "name": "Manis Love",
-      "value": 4
-    },
-    {
-      "rank": 33,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Marat Miheev",
       "value": 4
+    },
+    {
+      "rank": 34,
+      "name": "Manis Love",
+      "value": 3
     },
     {
       "rank": 35,
@@ -2300,7 +2300,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 36
+      "value": 37
     },
     {
       "rank": 2,
