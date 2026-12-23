@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:39:33+00:00",
+  "updated": "2026-12-23T05:57:08+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -2112,22 +2112,22 @@
     },
     {
       "rank": 14,
-      "name": "lefkorosos",
-      "value": 11
-    },
-    {
-      "rank": 15,
       "name": "A.",
       "value": 10
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 10
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "L G",
+      "value": 10
+    },
+    {
+      "rank": 17,
+      "name": "lefkorosos",
       "value": 10
     },
     {
@@ -2329,16 +2329,11 @@
     },
     {
       "rank": 7,
-      "name": "Князь Владимир С",
-      "value": 1
-    },
-    {
-      "rank": 8,
       "name": "Charlie Shefelman",
       "value": 1
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "lefkorosos",
       "value": 1
     }
