@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:57:14+00:00",
+  "updated": "2026-12-23T11:57:20+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1422,
+      "value": 1423,
       "move": 0
     },
     {
@@ -72,7 +72,7 @@
     {
       "rank": 12,
       "name": "Князь Владимир С",
-      "value": 715,
+      "value": 716,
       "move": 0
     },
     {
@@ -2058,7 +2058,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 41
+      "value": 42
     },
     {
       "rank": 4,
@@ -2172,17 +2172,17 @@
     },
     {
       "rank": 26,
-      "name": "Синдбад Мореход",
+      "name": "Князь Владимир С",
       "value": 6
     },
     {
       "rank": 27,
-      "name": "terminal lucidity",
-      "value": 5
+      "name": "Синдбад Мореход",
+      "value": 6
     },
     {
       "rank": 28,
-      "name": "Князь Владимир С",
+      "name": "terminal lucidity",
       "value": 5
     },
     {
@@ -2314,18 +2314,18 @@
     },
     {
       "rank": 4,
-      "name": "Archie",
+      "name": "a l",
       "value": 5
     },
     {
       "rank": 5,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "name": "Archie",
       "value": 5
     },
     {
       "rank": 6,
-      "name": "a l",
-      "value": 4
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "value": 5
     },
     {
       "rank": 7,
@@ -2339,6 +2339,11 @@
     },
     {
       "rank": 9,
+      "name": "Князь Владимир С",
+      "value": 1
+    },
+    {
+      "rank": 10,
       "name": "lefkorosos",
       "value": 1
     }
