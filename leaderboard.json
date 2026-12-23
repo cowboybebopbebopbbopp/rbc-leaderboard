@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T19:58:02+00:00",
+  "updated": "2026-12-23T20:58:08+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6124,
+      "value": 6125,
       "move": 0
     },
     {
@@ -246,7 +246,7 @@
     {
       "rank": 41,
       "name": "SPM",
-      "value": 145,
+      "value": 146,
       "move": 0
     },
     {
@@ -2087,13 +2087,13 @@
     },
     {
       "rank": 9,
-      "name": "@wavesscalper",
+      "name": "SPM",
       "value": 17
     },
     {
       "rank": 10,
-      "name": "SPM",
-      "value": 16
+      "name": "@wavesscalper",
+      "value": 17
     },
     {
       "rank": 11,
@@ -2300,7 +2300,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 37
+      "value": 38
     },
     {
       "rank": 2,
@@ -2319,13 +2319,13 @@
     },
     {
       "rank": 5,
-      "name": "Archie",
+      "name": "SPM",
       "value": 2
     },
     {
       "rank": 6,
-      "name": "SPM",
-      "value": 1
+      "name": "Archie",
+      "value": 2
     },
     {
       "rank": 7,
