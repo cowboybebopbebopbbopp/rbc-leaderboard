@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T14:57:36+00:00",
+  "updated": "2026-12-23T15:57:41+00:00",
   "count": 340,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6122,
+      "value": 6123,
       "move": 0
     },
     {
@@ -2048,7 +2048,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 198
+      "value": 197
     },
     {
       "rank": 2,
@@ -2102,17 +2102,17 @@
     },
     {
       "rank": 12,
-      "name": "Aся",
-      "value": 11
-    },
-    {
-      "rank": 13,
       "name": "Ponemonec",
       "value": 11
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "A.",
+      "value": 10
+    },
+    {
+      "rank": 14,
+      "name": "Aся",
       "value": 10
     },
     {
@@ -2222,68 +2222,68 @@
     },
     {
       "rank": 36,
-      "name": "Алексей",
-      "value": 2
-    },
-    {
-      "rank": 37,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 2
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "Logrus",
       "value": 2
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Petia Piatov",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Alexandro",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "МС💬💪",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": ".",
       "value": 2
+    },
+    {
+      "rank": 48,
+      "name": "Алексей",
+      "value": 1
     },
     {
       "rank": 49,
@@ -2324,22 +2324,22 @@
     },
     {
       "rank": 6,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
-      "value": 2
-    },
-    {
-      "rank": 7,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Logrus",
       "value": 1
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Князь Владимир С",
+      "value": 1
+    },
+    {
+      "rank": 9,
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 1
     },
     {
