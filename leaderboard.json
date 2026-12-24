@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:58:24+00:00",
+  "updated": "2026-12-24T00:58:29+00:00",
   "count": 341,
   "has_movement": true,
   "all": [
@@ -431,8 +431,8 @@
     },
     {
       "rank": 72,
-      "name": "Анастасия D",
-      "value": 46,
+      "name": "Анастасия",
+      "value": 47,
       "move": 0
     },
     {
@@ -505,7 +505,7 @@
       "rank": 84,
       "name": "Sonic",
       "value": 31,
-      "move": 5
+      "move": 4
     },
     {
       "rank": 85,
@@ -535,7 +535,7 @@
       "rank": 89,
       "name": "Один Знакомый",
       "value": 29,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 90,
@@ -2223,37 +2223,37 @@
     },
     {
       "rank": 35,
-      "name": "Серж",
+      "name": "Анастасия D",
       "value": 3
     },
     {
       "rank": 36,
+      "name": "Серж",
+      "value": 3
+    },
+    {
+      "rank": 37,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 2
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 40,
-      "name": "Logrus",
-      "value": 2
-    },
-    {
       "rank": 41,
-      "name": "Анастасия D",
+      "name": "Logrus",
       "value": 2
     },
     {
@@ -2335,16 +2335,21 @@
     },
     {
       "rank": 7,
-      "name": "Князь Владимир С",
+      "name": "Анастасия",
       "value": 1
     },
     {
       "rank": 8,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "name": "Князь Владимир С",
       "value": 1
     },
     {
       "rank": 9,
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "value": 1
+    },
+    {
+      "rank": 10,
       "name": "lefkorosos",
       "value": 1
     }
