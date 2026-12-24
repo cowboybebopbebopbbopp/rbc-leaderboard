@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:58:40+00:00",
+  "updated": "2026-12-24T03:58:46+00:00",
   "count": 341,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1423,
+      "value": 1424,
       "move": 0
     },
     {
@@ -2064,7 +2064,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 42
+      "value": 43
     },
     {
       "rank": 4,
@@ -2316,7 +2316,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 5
+      "value": 6
     },
     {
       "rank": 4,
