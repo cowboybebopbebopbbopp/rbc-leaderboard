@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T03:58:46+00:00",
-  "count": 341,
+  "updated": "2026-12-24T04:58:52+00:00",
+  "count": 342,
   "has_movement": true,
   "all": [
     {
@@ -359,8 +359,8 @@
     },
     {
       "rank": 60,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
-      "value": 83,
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 85,
       "move": 0
     },
     {
@@ -2048,6 +2048,12 @@
       "name": "💞",
       "value": 1,
       "move": null
+    },
+    {
+      "rank": 342,
+      "name": "Рома",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
@@ -2208,42 +2214,42 @@
     },
     {
       "rank": 32,
-      "name": "X888",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 4
     },
     {
       "rank": 33,
-      "name": "Marat Miheev",
+      "name": "X888",
       "value": 4
     },
     {
       "rank": 34,
+      "name": "Marat Miheev",
+      "value": 4
+    },
+    {
+      "rank": 35,
       "name": "Manis Love",
       "value": 3
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Анастасия D",
       "value": 3
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 38,
-      "name": "Виталий",
-      "value": 2
-    },
-    {
       "rank": 39,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "name": "Виталий",
       "value": 2
     },
     {
@@ -2330,7 +2336,7 @@
     },
     {
       "rank": 6,
-      "name": "Archie",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
@@ -2340,16 +2346,21 @@
     },
     {
       "rank": 8,
-      "name": "Князь Владимир С",
+      "name": "Archie",
       "value": 1
     },
     {
       "rank": 9,
-      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "name": "Князь Владимир С",
       "value": 1
     },
     {
       "rank": 10,
+      "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
+      "value": 1
+    },
+    {
+      "rank": 11,
       "name": "lefkorosos",
       "value": 1
     }
