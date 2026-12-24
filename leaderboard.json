@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:00:08+00:00",
+  "updated": "2026-12-24T19:00:13+00:00",
   "count": 342,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1987,
+      "value": 1989,
       "move": 0
     },
     {
@@ -2065,7 +2065,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 58
+      "value": 60
     },
     {
       "rank": 3,
@@ -2326,13 +2326,13 @@
     },
     {
       "rank": 4,
-      "name": "Sonic",
+      "name": "Archie",
       "value": 5
     },
     {
       "rank": 5,
-      "name": "Archie",
-      "value": 3
+      "name": "Sonic",
+      "value": 5
     },
     {
       "rank": 6,
