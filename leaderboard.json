@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:01:08+00:00",
+  "updated": "2026-12-25T06:01:13+00:00",
   "count": 343,
   "has_movement": true,
   "all": [
@@ -557,15 +557,15 @@
     },
     {
       "rank": 93,
-      "name": "Константин",
+      "name": "ilya Kalashnikov",
       "value": 25,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 94,
-      "name": "ilya Kalashnikov",
-      "value": 23,
-      "move": 0
+      "name": "Константин",
+      "value": 25,
+      "move": -1
     },
     {
       "rank": 95,
@@ -2290,27 +2290,27 @@
     },
     {
       "rank": 46,
-      "name": "МС💬💪",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
       "rank": 47,
-      "name": ".",
+      "name": "МС💬💪",
       "value": 2
     },
     {
       "rank": 48,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 49,
       "name": "Sergei IVANOV",
       "value": 1
     },
     {
-      "rank": 49,
-      "name": "BORIS A.",
-      "value": 1
-    },
-    {
       "rank": 50,
-      "name": "Сергей Звездулькин",
+      "name": "BORIS A.",
       "value": 1
     }
   ],
@@ -2352,21 +2352,26 @@
     },
     {
       "rank": 8,
+      "name": "ilya Kalashnikov",
+      "value": 2
+    },
+    {
+      "rank": 9,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Князь Владимир С",
       "value": 1
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 1
     }
