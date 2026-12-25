@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:02:22+00:00",
+  "updated": "2026-12-25T19:02:28+00:00",
   "count": 344,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1990,
+      "value": 1991,
       "move": 0
     },
     {
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1427,
+      "value": 1428,
       "move": 0
     },
     {
@@ -192,7 +192,7 @@
     {
       "rank": 32,
       "name": "Юрий",
-      "value": 172,
+      "value": 174,
       "move": 0
     },
     {
@@ -2082,7 +2082,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 46
+      "value": 47
     },
     {
       "rank": 4,
@@ -2097,12 +2097,12 @@
     {
       "rank": 6,
       "name": "Руслан Иванов",
-      "value": 25
+      "value": 24
     },
     {
       "rank": 7,
       "name": "Viktor",
-      "value": 21
+      "value": 19
     },
     {
       "rank": 8,
@@ -2131,43 +2131,43 @@
     },
     {
       "rank": 13,
-      "name": "A.",
+      "name": "Юрий",
       "value": 10
     },
     {
       "rank": 14,
-      "name": "Aся",
+      "name": "A.",
       "value": 10
     },
     {
       "rank": 15,
-      "name": "PiratesOfMining",
+      "name": "Aся",
       "value": 10
     },
     {
       "rank": 16,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 10
     },
     {
       "rank": 17,
-      "name": "lefkorosos",
+      "name": "L G",
       "value": 10
     },
     {
       "rank": 18,
+      "name": "lefkorosos",
+      "value": 10
+    },
+    {
+      "rank": 19,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Синдбад Мореход",
       "value": 9
-    },
-    {
-      "rank": 20,
-      "name": "Юрий",
-      "value": 8
     },
     {
       "rank": 21,
@@ -2329,7 +2329,7 @@
     {
       "rank": 2,
       "name": "a l",
-      "value": 9
+      "value": 10
     },
     {
       "rank": 3,
@@ -2339,7 +2339,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 5
+      "value": 6
     },
     {
       "rank": 5,
@@ -2348,31 +2348,36 @@
     },
     {
       "rank": 6,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Юрий",
       "value": 2
     },
     {
       "rank": 7,
-      "name": "ilya Kalashnikov",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
       "rank": 8,
-      "name": "Sonic",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
       "rank": 9,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 10,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "Князь Владимир С",
       "value": 1
     }
