@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T06:01:13+00:00",
-  "count": 343,
+  "updated": "2026-12-25T07:01:19+00:00",
+  "count": 344,
   "has_movement": true,
   "all": [
     {
@@ -2058,6 +2058,12 @@
     {
       "rank": 343,
       "name": "Luizz",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 344,
+      "name": "Михаил Белов",
       "value": 1,
       "move": null
     }
