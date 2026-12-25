@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T02:00:52+00:00",
-  "count": 342,
+  "updated": "2026-12-25T03:00:57+00:00",
+  "count": 343,
   "has_movement": true,
   "all": [
     {
@@ -2052,6 +2052,12 @@
     {
       "rank": 342,
       "name": "Рома",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 343,
+      "name": "Luizz",
       "value": 1,
       "move": null
     }
