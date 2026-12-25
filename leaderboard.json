@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:00:35+00:00",
+  "updated": "2026-12-25T00:00:41+00:00",
   "count": 342,
   "has_movement": true,
   "all": [
@@ -60,7 +60,7 @@
     {
       "rank": 10,
       "name": "Синдбад Мореход",
-      "value": 907,
+      "value": 910,
       "move": 0
     },
     {
@@ -187,13 +187,13 @@
       "rank": 31,
       "name": "Charlie Shefelman",
       "value": 177,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 32,
       "name": "Юрий",
       "value": 172,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 33,
@@ -505,31 +505,31 @@
       "rank": 84,
       "name": "Sonic",
       "value": 31,
-      "move": 4
+      "move": 0
     },
     {
       "rank": 85,
       "name": "Don Michele Corleone",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 86,
       "name": "Iodva",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 87,
       "name": "Юрий",
       "value": 30,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 88,
       "name": "Lina",
       "value": 29,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 89,
@@ -2047,7 +2047,7 @@
       "rank": 341,
       "name": "💞",
       "value": 1,
-      "move": null
+      "move": 0
     },
     {
       "rank": 342,
@@ -2149,47 +2149,47 @@
     },
     {
       "rank": 19,
+      "name": "Синдбад Мореход",
+      "value": 9
+    },
+    {
+      "rank": 20,
       "name": "Юрий",
       "value": 8
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Алехандро)🍅 Белов🍅",
       "value": 8
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Don Michele Corleone",
       "value": 7
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Сергей",
       "value": 6
     },
     {
-      "rank": 26,
-      "name": "Князь Владимир С",
-      "value": 6
-    },
-    {
       "rank": 27,
-      "name": "Синдбад Мореход",
+      "name": "Князь Владимир С",
       "value": 6
     },
     {
@@ -2336,26 +2336,31 @@
     },
     {
       "rank": 6,
+      "name": "Синдбад Мореход",
+      "value": 3
+    },
+    {
+      "rank": 7,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Князь Владимир С",
       "value": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "✨️𝓗𝓮𝓵𝓰𝓪✨️",
       "value": 1
     }
