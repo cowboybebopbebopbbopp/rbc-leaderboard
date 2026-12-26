@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:03:46+00:00",
+  "updated": "2026-12-26T11:03:52+00:00",
   "count": 346,
   "has_movement": true,
   "all": [
@@ -917,81 +917,81 @@
     },
     {
       "rank": 153,
-      "name": "МС💬💪",
+      "name": "Андрей",
       "value": 5,
-      "move": -1
+      "move": 11
     },
     {
       "rank": 154,
-      "name": "Borz",
+      "name": "МС💬💪",
       "value": 5,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 155,
-      "name": "Ekaterina 🌹",
+      "name": "Borz",
       "value": 5,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 156,
-      "name": "Sila",
-      "value": 4,
-      "move": -1
+      "name": "Ekaterina 🌹",
+      "value": 5,
+      "move": -2
     },
     {
       "rank": 157,
-      "name": "xv",
+      "name": "Sila",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 158,
-      "name": "Slawik",
+      "name": "xv",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 159,
-      "name": "Серж",
+      "name": "Slawik",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 160,
-      "name": "Артем",
+      "name": "Серж",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 161,
-      "name": "Simany",
+      "name": "Артем",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 162,
-      "name": "E X O",
+      "name": "Simany",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 163,
-      "name": ".section stub",
+      "name": "E X O",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 164,
-      "name": "Марина",
+      "name": ".section stub",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 165,
-      "name": "Андрей",
+      "name": "Марина",
       "value": 4,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 166,
@@ -2400,6 +2400,11 @@
     },
     {
       "rank": 14,
+      "name": "Андрей",
+      "value": 1
+    },
+    {
+      "rank": 15,
       "name": "Николай",
       "value": 1
     }
