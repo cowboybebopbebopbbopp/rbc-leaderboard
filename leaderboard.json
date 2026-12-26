@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:03:19+00:00",
+  "updated": "2026-12-26T06:03:24+00:00",
   "count": 346,
   "has_movement": true,
   "all": [
@@ -2113,12 +2113,12 @@
     },
     {
       "rank": 7,
-      "name": "Viktor",
-      "value": 18
+      "name": "SPM",
+      "value": 17
     },
     {
       "rank": 8,
-      "name": "SPM",
+      "name": "Viktor",
       "value": 17
     },
     {
@@ -2148,28 +2148,28 @@
     },
     {
       "rank": 14,
-      "name": "A.",
-      "value": 10
-    },
-    {
-      "rank": 15,
       "name": "Aся",
       "value": 10
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "PiratesOfMining",
       "value": 10
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "L G",
       "value": 10
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "lefkorosos",
       "value": 10
+    },
+    {
+      "rank": 18,
+      "name": "A.",
+      "value": 9
     },
     {
       "rank": 19,
