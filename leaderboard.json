@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:04:08+00:00",
+  "updated": "2026-12-26T15:04:13+00:00",
   "count": 346,
   "has_movement": true,
   "all": [
@@ -2188,32 +2188,32 @@
     },
     {
       "rank": 22,
-      "name": "Don Michele Corleone",
-      "value": 7
-    },
-    {
-      "rank": 23,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Сергей",
       "value": 6
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Князь Владимир С",
+      "value": 6
+    },
+    {
+      "rank": 27,
+      "name": "Don Michele Corleone",
       "value": 6
     },
     {
