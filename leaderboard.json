@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:03:52+00:00",
+  "updated": "2026-12-26T12:03:57+00:00",
   "count": 346,
   "has_movement": true,
   "all": [
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1991,
+      "value": 1992,
       "move": 0
     },
     {
@@ -2084,12 +2084,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 180
+      "value": 179
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 58
+      "value": 59
     },
     {
       "rank": 3,
@@ -2351,7 +2351,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 6
+      "value": 7
     },
     {
       "rank": 5,
