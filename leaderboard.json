@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:04:47+00:00",
+  "updated": "2026-12-27T00:59:02+00:00",
   "count": 346,
   "has_movement": true,
   "all": [
@@ -779,45 +779,45 @@
     },
     {
       "rank": 130,
-      "name": "Юрий",
-      "value": 8,
-      "move": 0
+      "name": "Arti",
+      "value": 9,
+      "move": null
     },
     {
       "rank": 131,
-      "name": "xxx",
+      "name": "Юрий",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 132,
-      "name": "Kirill",
+      "name": "xxx",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 133,
-      "name": "Saflander",
+      "name": "Kirill",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 134,
-      "name": "t.me/hapexoᚾK1T",
+      "name": "Saflander",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 135,
-      "name": "𝑵𝑶𝑿𝑬𝑵",
+      "name": "t.me/hapexoᚾK1T",
       "value": 8,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 136,
-      "name": "Arti",
+      "name": "𝑵𝑶𝑿𝑬𝑵",
       "value": 8,
-      "move": null
+      "move": -1
     },
     {
       "rank": 137,
@@ -2416,6 +2416,11 @@
     {
       "rank": 17,
       "name": "Николай",
+      "value": 1
+    },
+    {
+      "rank": 18,
+      "name": "Arti",
       "value": 1
     }
   ]
