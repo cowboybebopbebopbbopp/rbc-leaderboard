@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:04:53+00:00",
+  "updated": "2026-12-27T12:04:54+00:00",
   "count": 347,
   "has_movement": true,
   "all": [
@@ -2169,23 +2169,23 @@
     },
     {
       "rank": 17,
-      "name": "PiratesOfMining",
-      "value": 9
-    },
-    {
-      "rank": 18,
       "name": "L G",
       "value": 9
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "iDiklonius",
       "value": 9
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "Синдбад Мореход",
       "value": 9
+    },
+    {
+      "rank": 20,
+      "name": "PiratesOfMining",
+      "value": 8
     },
     {
       "rank": 21,
