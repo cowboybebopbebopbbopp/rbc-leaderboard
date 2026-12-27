@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:04:50+00:00",
+  "updated": "2026-12-27T06:04:50+00:00",
   "count": 347,
   "has_movement": true,
   "all": [
@@ -2139,17 +2139,17 @@
     },
     {
       "rank": 11,
-      "name": "iDiklonius",
-      "value": 12
-    },
-    {
-      "rank": 12,
       "name": "lefkorosos",
       "value": 12
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "Юрий",
+      "value": 11
+    },
+    {
+      "rank": 13,
+      "name": "iDiklonius",
       "value": 11
     },
     {
