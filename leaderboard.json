@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:04:52+00:00",
+  "updated": "2026-12-27T11:04:53+00:00",
   "count": 347,
   "has_movement": true,
   "all": [
@@ -2090,7 +2090,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 171
+      "value": 170
     },
     {
       "rank": 2,
@@ -2105,7 +2105,7 @@
     {
       "rank": 4,
       "name": "Charlie Shefelman",
-      "value": 35
+      "value": 33
     },
     {
       "rank": 5,
@@ -2124,18 +2124,18 @@
     },
     {
       "rank": 8,
-      "name": "Viktor",
-      "value": 17
-    },
-    {
-      "rank": 9,
       "name": "@wavesscalper",
       "value": 17
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Sonic",
       "value": 17
+    },
+    {
+      "rank": 10,
+      "name": "Viktor",
+      "value": 15
     },
     {
       "rank": 11,
@@ -2159,27 +2159,27 @@
     },
     {
       "rank": 15,
-      "name": "iDiklonius",
-      "value": 10
-    },
-    {
-      "rank": 16,
       "name": "A.",
       "value": 9
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "PiratesOfMining",
       "value": 9
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "L G",
+      "value": 9
+    },
+    {
+      "rank": 19,
+      "name": "iDiklonius",
       "value": 9
     },
     {
