@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T01:04:47+00:00",
-  "count": 346,
+  "updated": "2026-12-27T02:04:48+00:00",
+  "count": 347,
   "has_movement": true,
   "all": [
     {
@@ -2076,6 +2076,12 @@
     {
       "rank": 346,
       "name": "LUDOGRIZ",
+      "value": 1,
+      "move": null
+    },
+    {
+      "rank": 347,
+      "name": "Милена Одинцова",
       "value": 1,
       "move": null
     }
