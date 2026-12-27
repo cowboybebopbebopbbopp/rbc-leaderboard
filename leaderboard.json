@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:04:50+00:00",
+  "updated": "2026-12-27T07:04:51+00:00",
   "count": 347,
   "has_movement": true,
   "all": [
@@ -839,57 +839,57 @@
     },
     {
       "rank": 140,
-      "name": "Владимир",
+      "name": "Андрей",
       "value": 7,
-      "move": -1
+      "move": 24
     },
     {
       "rank": 141,
-      "name": "-",
+      "name": "Владимир",
       "value": 7,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 142,
-      "name": "Андрей",
+      "name": "-",
       "value": 7,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 143,
-      "name": "Александр Николаев",
-      "value": 6,
-      "move": -1
+      "name": "Андрей",
+      "value": 7,
+      "move": -2
     },
     {
       "rank": 144,
-      "name": "AK",
+      "name": "Александр Николаев",
       "value": 6,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 145,
-      "name": "Max⚡️",
+      "name": "AK",
       "value": 6,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 146,
-      "name": "Андрей",
+      "name": "Max⚡️",
       "value": 6,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 147,
-      "name": "M",
+      "name": "Андрей",
       "value": 6,
-      "move": -1
+      "move": -2
     },
     {
       "rank": 148,
-      "name": "Андрей",
+      "name": "M",
       "value": 6,
-      "move": 16
+      "move": -2
     },
     {
       "rank": 149,
@@ -2149,17 +2149,17 @@
     },
     {
       "rank": 13,
-      "name": "iDiklonius",
-      "value": 11
-    },
-    {
-      "rank": 14,
       "name": "Ponemonec",
       "value": 11
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "Aся",
+      "value": 10
+    },
+    {
+      "rank": 15,
+      "name": "iDiklonius",
       "value": 10
     },
     {
@@ -2274,32 +2274,32 @@
     },
     {
       "rank": 38,
-      "name": "Серж",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 39,
+      "name": "Серж",
+      "value": 3
+    },
+    {
+      "rank": 40,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Logrus",
       "value": 2
     },
     {
-      "rank": 42,
-      "name": "LlirikMK",
-      "value": 2
-    },
-    {
       "rank": 43,
-      "name": "Андрей",
+      "name": "LlirikMK",
       "value": 2
     },
     {
@@ -2366,27 +2366,27 @@
     },
     {
       "rank": 6,
-      "name": "Синдбад Мореход",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 7,
+      "name": "Синдбад Мореход",
+      "value": 3
+    },
+    {
+      "rank": 8,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
-      "rank": 9,
-      "name": "LlirikMK",
-      "value": 2
-    },
-    {
       "rank": 10,
-      "name": "Андрей",
+      "name": "LlirikMK",
       "value": 2
     },
     {
