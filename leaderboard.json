@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:05:09+00:00",
+  "updated": "2026-12-28T12:05:10+00:00",
   "count": 348,
   "has_movement": true,
   "all": [
@@ -725,39 +725,39 @@
     },
     {
       "rank": 121,
-      "name": "Роман",
-      "value": 10,
-      "move": 0
+      "name": "Arti",
+      "value": 11,
+      "move": 15
     },
     {
       "rank": 122,
-      "name": "Dede",
+      "name": "Роман",
       "value": 10,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 123,
-      "name": "Snowflake ❄️",
+      "name": "Dede",
       "value": 10,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 124,
-      "name": "Mikhail",
+      "name": "Snowflake ❄️",
       "value": 10,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 125,
-      "name": "BORIS A.",
+      "name": "Mikhail",
       "value": 10,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 126,
-      "name": "Arti",
+      "name": "BORIS A.",
       "value": 10,
-      "move": 10
+      "move": -1
     },
     {
       "rank": 127,
@@ -2205,67 +2205,67 @@
     },
     {
       "rank": 23,
-      "name": "Алехандро)🍅 Белов🍅",
-      "value": 6
-    },
-    {
-      "rank": 24,
       "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Сергей",
       "value": 6
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Князь Владимир С",
       "value": 6
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Marina",
       "value": 5
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Виталий",
       "value": 4
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 4
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Marat Miheev",
       "value": 4
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Manis Love",
+      "value": 3
+    },
+    {
+      "rank": 35,
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 3
     },
     {
@@ -2285,42 +2285,42 @@
     },
     {
       "rank": 39,
-      "name": "Don Michele Corleone",
+      "name": "Arti",
       "value": 3
     },
     {
       "rank": 40,
+      "name": "Don Michele Corleone",
+      "value": 3
+    },
+    {
+      "rank": 41,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Logrus",
       "value": 2
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "LlirikMK",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Petia Piatov",
       "value": 2
     },
     {
-      "rank": 45,
-      "name": "Александр",
-      "value": 2
-    },
-    {
       "rank": 46,
-      "name": "Arti",
+      "name": "Александр",
       "value": 2
     },
     {
@@ -2377,27 +2377,27 @@
     },
     {
       "rank": 7,
-      "name": "Синдбад Мореход",
+      "name": "Arti",
       "value": 3
     },
     {
       "rank": 8,
+      "name": "Синдбад Мореход",
+      "value": 3
+    },
+    {
+      "rank": 9,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
-      "rank": 10,
-      "name": "LlirikMK",
-      "value": 2
-    },
-    {
       "rank": 11,
-      "name": "Arti",
+      "name": "LlirikMK",
       "value": 2
     },
     {
