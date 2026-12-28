@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T19:05:16+00:00",
+  "updated": "2026-12-28T20:05:17+00:00",
   "count": 348,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6131,
+      "value": 6132,
       "move": 0
     },
     {
@@ -2096,7 +2096,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 169
+      "value": 170
     },
     {
       "rank": 2,
@@ -2310,45 +2310,45 @@
     },
     {
       "rank": 44,
-      "name": "Petia Piatov",
-      "value": 2
-    },
-    {
-      "rank": 45,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Alexandro",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "ilya Kalashnikov",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "МС💬💪",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": ".",
       "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "Sergei IVANOV",
+      "value": 1
     }
   ],
   "week": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 31
+      "value": 32
     },
     {
       "rank": 2,
