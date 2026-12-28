@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:05:06+00:00",
+  "updated": "2026-12-28T07:05:07+00:00",
   "count": 348,
   "has_movement": true,
   "all": [
@@ -455,15 +455,15 @@
     },
     {
       "rank": 76,
-      "name": "Roman Polyakov",
+      "name": "Ponemonec",
       "value": 38,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 77,
-      "name": "Ponemonec",
-      "value": 36,
-      "move": 0
+      "name": "Roman Polyakov",
+      "value": 38,
+      "move": -1
     },
     {
       "rank": 78,
@@ -2145,17 +2145,17 @@
     },
     {
       "rank": 11,
+      "name": "Ponemonec",
+      "value": 13
+    },
+    {
+      "rank": 12,
       "name": "lefkorosos",
       "value": 12
     },
     {
-      "rank": 12,
-      "name": "Юрий",
-      "value": 11
-    },
-    {
       "rank": 13,
-      "name": "Ponemonec",
+      "name": "Юрий",
       "value": 11
     },
     {
@@ -2412,36 +2412,41 @@
     },
     {
       "rank": 14,
-      "name": "Sonic",
+      "name": "Ponemonec",
       "value": 2
     },
     {
       "rank": 15,
+      "name": "Sonic",
+      "value": 2
+    },
+    {
+      "rank": 16,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Князь Владимир С",
       "value": 1
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Николай",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Вано",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Милена Одинцова",
       "value": 1
     }
