@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:05:02+00:00",
+  "updated": "2026-12-28T00:59:05+00:00",
   "count": 348,
   "has_movement": true,
   "all": [
@@ -2116,7 +2116,7 @@
     {
       "rank": 5,
       "name": "🅾🅻🅶🅰",
-      "value": 31
+      "value": 30
     },
     {
       "rank": 6,
@@ -2175,37 +2175,37 @@
     },
     {
       "rank": 17,
-      "name": "L G",
-      "value": 9
-    },
-    {
-      "rank": 18,
       "name": "iDiklonius",
       "value": 9
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Синдбад Мореход",
       "value": 9
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "PiratesOfMining",
       "value": 8
     },
     {
-      "rank": 21,
-      "name": "Алехандро)🍅 Белов🍅",
+      "rank": 20,
+      "name": "L G",
       "value": 8
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Один Знакомый",
+      "value": 6
+    },
+    {
+      "rank": 23,
+      "name": "Алехандро)🍅 Белов🍅",
       "value": 6
     },
     {
