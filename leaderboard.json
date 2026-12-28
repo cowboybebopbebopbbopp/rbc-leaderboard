@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:05:17+00:00",
+  "updated": "2026-12-28T22:05:18+00:00",
   "count": 348,
   "has_movement": true,
   "all": [
@@ -468,7 +468,7 @@
     {
       "rank": 78,
       "name": "lefkorosos",
-      "value": 35,
+      "value": 36,
       "move": 0
     },
     {
@@ -2146,7 +2146,7 @@
     {
       "rank": 11,
       "name": "lefkorosos",
-      "value": 12
+      "value": 13
     },
     {
       "rank": 12,
@@ -2387,22 +2387,22 @@
     },
     {
       "rank": 9,
+      "name": "lefkorosos",
+      "value": 3
+    },
+    {
+      "rank": 10,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
-      "rank": 11,
-      "name": "LlirikMK",
-      "value": 2
-    },
-    {
       "rank": 12,
-      "name": "lefkorosos",
+      "name": "LlirikMK",
       "value": 2
     },
     {
