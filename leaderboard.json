@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:05:15+00:00",
+  "updated": "2026-12-28T19:05:16+00:00",
   "count": 348,
   "has_movement": true,
   "all": [
@@ -2235,27 +2235,27 @@
     },
     {
       "rank": 29,
-      "name": "Marina",
-      "value": 5
-    },
-    {
-      "rank": 30,
       "name": "Виталий",
       "value": 4
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 4
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "X888",
       "value": 4
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Marat Miheev",
+      "value": 4
+    },
+    {
+      "rank": 33,
+      "name": "Marina",
       "value": 4
     },
     {
