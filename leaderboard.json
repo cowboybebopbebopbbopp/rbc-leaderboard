@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:05:31+00:00",
+  "updated": "2026-12-29T19:05:31+00:00",
   "count": 350,
   "has_movement": true,
   "all": [
@@ -2118,7 +2118,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 46
+      "value": 45
     },
     {
       "rank": 4,
@@ -2212,47 +2212,47 @@
     },
     {
       "rank": 22,
-      "name": "Сергей",
-      "value": 6
-    },
-    {
-      "rank": 23,
       "name": "Князь Владимир С",
       "value": 6
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "A.",
       "value": 5
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Виталий",
       "value": 4
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "value": 4
+    },
+    {
+      "rank": 30,
+      "name": "Сергей",
       "value": 4
     },
     {
