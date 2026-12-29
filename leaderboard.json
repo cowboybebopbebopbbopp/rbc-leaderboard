@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:05:22+00:00",
+  "updated": "2026-12-29T07:05:23+00:00",
   "count": 349,
   "has_movement": true,
   "all": [
@@ -2117,7 +2117,7 @@
     {
       "rank": 4,
       "name": "Charlie Shefelman",
-      "value": 34
+      "value": 33
     },
     {
       "rank": 5,
@@ -2211,22 +2211,22 @@
     },
     {
       "rank": 23,
-      "name": "Серхио Ле'Трас",
-      "value": 6
-    },
-    {
-      "rank": 24,
       "name": "Сергей",
       "value": 6
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Князь Владимир С",
       "value": 6
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "terminal lucidity",
+      "value": 5
+    },
+    {
+      "rank": 26,
+      "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
