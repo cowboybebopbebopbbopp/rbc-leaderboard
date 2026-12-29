@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:05:33+00:00",
+  "updated": "2026-12-29T22:05:33+00:00",
   "count": 350,
   "has_movement": true,
   "all": [
@@ -486,7 +486,7 @@
     {
       "rank": 81,
       "name": "Sonic",
-      "value": 34,
+      "value": 35,
       "move": 3
     },
     {
@@ -2138,7 +2138,7 @@
     {
       "rank": 7,
       "name": "Sonic",
-      "value": 20
+      "value": 21
     },
     {
       "rank": 8,
@@ -2380,7 +2380,7 @@
     {
       "rank": 5,
       "name": "Sonic",
-      "value": 5
+      "value": 6
     },
     {
       "rank": 6,
