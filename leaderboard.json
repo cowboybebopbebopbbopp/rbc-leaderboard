@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:13:20+00:00",
+  "updated": "2026-12-30T16:13:26+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -743,39 +743,39 @@
     },
     {
       "rank": 124,
-      "name": "Роман",
-      "value": 10,
-      "move": -2
+      "name": ".",
+      "value": 11,
+      "move": null
     },
     {
       "rank": 125,
-      "name": "Dede",
+      "name": "Роман",
       "value": 10,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 126,
-      "name": "Snowflake ❄️",
+      "name": "Dede",
       "value": 10,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 127,
-      "name": "Mikhail",
+      "name": "Snowflake ❄️",
       "value": 10,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 128,
-      "name": "BORIS A.",
+      "name": "Mikhail",
       "value": 10,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 129,
-      "name": ".",
+      "name": "BORIS A.",
       "value": 10,
-      "move": null
+      "move": -3
     },
     {
       "rank": 130,
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 161
+      "value": 159
     },
     {
       "rank": 2,
@@ -2178,7 +2178,7 @@
     {
       "rank": 9,
       "name": "Viktor",
-      "value": 15
+      "value": 14
     },
     {
       "rank": 10,
@@ -2390,7 +2390,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 2,
@@ -2504,16 +2504,21 @@
     },
     {
       "rank": 24,
-      "name": "Вано",
+      "name": ".",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "Милена Одинцова",
+      "name": "Вано",
       "value": 1
     },
     {
       "rank": 26,
+      "name": "Милена Одинцова",
+      "value": 1
+    },
+    {
+      "rank": 27,
       "name": "Reggie Dwight",
       "value": 1
     }
