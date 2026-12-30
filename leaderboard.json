@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T14:13:14+00:00",
-  "count": 354,
+  "updated": "2026-12-30T15:13:20+00:00",
+  "count": 355,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6141,
+      "value": 6142,
       "move": 0
     },
     {
@@ -180,7 +180,7 @@
     {
       "rank": 30,
       "name": ".",
-      "value": 189,
+      "value": 190,
       "move": 0
     },
     {
@@ -552,7 +552,7 @@
     {
       "rank": 92,
       "name": "Marina",
-      "value": 27,
+      "value": 28,
       "move": -2
     },
     {
@@ -2126,6 +2126,12 @@
       "name": "Агата Родионова",
       "value": 1,
       "move": null
+    },
+    {
+      "rank": 355,
+      "name": "HEDGE ACADEMY",
+      "value": 0,
+      "move": null
     }
   ],
   "month": [
@@ -2241,32 +2247,32 @@
     },
     {
       "rank": 23,
+      "name": "Marina",
+      "value": 6
+    },
+    {
+      "rank": 24,
       "name": "A.",
       "value": 5
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 27,
-      "name": "vitaliy",
-      "value": 5
-    },
-    {
       "rank": 28,
-      "name": "Marina",
+      "name": "vitaliy",
       "value": 5
     },
     {
@@ -2291,12 +2297,12 @@
     },
     {
       "rank": 33,
-      "name": "Manis Love",
-      "value": 3
+      "name": ".",
+      "value": 4
     },
     {
       "rank": 34,
-      "name": "Анастасия D",
+      "name": "Manis Love",
       "value": 3
     },
     {
@@ -2321,32 +2327,32 @@
     },
     {
       "rank": 39,
-      "name": ".",
-      "value": 3
-    },
-    {
-      "rank": 40,
       "name": "Don Michele Corleone",
       "value": 3
     },
     {
-      "rank": 41,
+      "rank": 40,
       "name": "previous",
       "value": 3
     },
     {
-      "rank": 42,
+      "rank": 41,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Logrus",
+      "value": 2
+    },
+    {
+      "rank": 44,
+      "name": "Анастасия D",
       "value": 2
     },
     {
@@ -2463,37 +2469,37 @@
     },
     {
       "rank": 17,
-      "name": "Ponemonec",
+      "name": "Marina",
       "value": 2
     },
     {
       "rank": 18,
+      "name": "Ponemonec",
+      "value": 2
+    },
+    {
+      "rank": 19,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 20,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 19,
+      "rank": 21,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 20,
+      "rank": 22,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 21,
-      "name": "Николай",
-      "value": 1
-    },
-    {
-      "rank": 22,
-      "name": "Marina",
-      "value": 1
-    },
-    {
       "rank": 23,
-      "name": ".",
+      "name": "Николай",
       "value": 1
     },
     {
