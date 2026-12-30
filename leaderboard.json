@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:05:39+00:00",
+  "updated": "2026-12-30T09:13:08+00:00",
   "count": 352,
   "has_movement": true,
   "all": [
@@ -2120,7 +2120,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 171
+      "value": 170
     },
     {
       "rank": 2,
@@ -2372,7 +2372,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 21
+      "value": 19
     },
     {
       "rank": 2,
@@ -2401,42 +2401,42 @@
     },
     {
       "rank": 7,
-      "name": "Charlie Shefelman",
-      "value": 3
-    },
-    {
-      "rank": 8,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Arti",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Синдбад Мореход",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 10,
       "name": "previous",
       "value": 3
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "LlirikMK",
+      "value": 2
+    },
+    {
+      "rank": 14,
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
