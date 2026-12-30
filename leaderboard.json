@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:13:39+00:00",
+  "updated": "2026-12-30T19:13:45+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -197,15 +197,15 @@
     },
     {
       "rank": 33,
-      "name": "Константин",
+      "name": "Руслан Иванов",
       "value": 169,
-      "move": 0
+      "move": 1
     },
     {
       "rank": 34,
-      "name": "Руслан Иванов",
-      "value": 168,
-      "move": 0
+      "name": "Константин",
+      "value": 169,
+      "move": -1
     },
     {
       "rank": 35,
@@ -312,7 +312,7 @@
     {
       "rank": 52,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 103,
+      "value": 104,
       "move": null
     },
     {
@@ -468,7 +468,7 @@
     {
       "rank": 78,
       "name": "Ponemonec",
-      "value": 38,
+      "value": 39,
       "move": -2
     },
     {
@@ -731,21 +731,21 @@
     },
     {
       "rank": 122,
-      "name": "AnTon",
-      "value": 11,
-      "move": -2
+      "name": ".",
+      "value": 12,
+      "move": null
     },
     {
       "rank": 123,
-      "name": "Arti",
+      "name": "AnTon",
       "value": 11,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 124,
-      "name": ".",
+      "name": "Arti",
       "value": 11,
-      "move": null
+      "move": -3
     },
     {
       "rank": 125,
@@ -2138,12 +2138,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 158
+      "value": 157
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 60
+      "value": 59
     },
     {
       "rank": 3,
@@ -2168,7 +2168,7 @@
     {
       "rank": 7,
       "name": "Руслан Иванов",
-      "value": 20
+      "value": 21
     },
     {
       "rank": 8,
@@ -2188,22 +2188,22 @@
     {
       "rank": 11,
       "name": "Ponemonec",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 12,
-      "name": "Юрий",
-      "value": 10
-    },
-    {
-      "rank": 13,
       "name": "Aся",
       "value": 10
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "@wavesscalper",
       "value": 10
+    },
+    {
+      "rank": 14,
+      "name": "Юрий",
+      "value": 9
     },
     {
       "rank": 15,
@@ -2242,52 +2242,52 @@
     },
     {
       "rank": 22,
-      "name": "Князь Владимир С",
-      "value": 6
-    },
-    {
-      "rank": 23,
       "name": "Marina",
       "value": 6
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "A.",
       "value": 5
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 5
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Виталий",
       "value": 4
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Сергей",
+      "value": 4
+    },
+    {
+      "rank": 31,
+      "name": "Князь Владимир С",
       "value": 4
     },
     {
@@ -2297,37 +2297,37 @@
     },
     {
       "rank": 33,
-      "name": ".",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 4
     },
     {
       "rank": 34,
+      "name": ".",
+      "value": 4
+    },
+    {
+      "rank": 35,
       "name": "Manis Love",
       "value": 3
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "X888",
       "value": 3
     },
     {
-      "rank": 38,
-      "name": "Arti",
-      "value": 3
-    },
-    {
       "rank": 39,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Arti",
       "value": 3
     },
     {
@@ -2414,67 +2414,67 @@
     },
     {
       "rank": 6,
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 4
+    },
+    {
+      "rank": 7,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 3
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Arti",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Синдбад Мореход",
       "value": 3
     },
     {
-      "rank": 11,
-      "name": "Белый Кот(d)-TeNeT",
-      "value": 3
-    },
-    {
       "rank": 12,
-      "name": "previous",
+      "name": "Ponemonec",
       "value": 3
     },
     {
       "rank": 13,
+      "name": "previous",
+      "value": 3
+    },
+    {
+      "rank": 14,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 14,
-      "name": "LlirikMK",
-      "value": 2
-    },
-    {
       "rank": 15,
-      "name": "Charlie Shefelman",
+      "name": "Руслан Иванов",
       "value": 2
     },
     {
       "rank": 16,
-      "name": "ilya Kalashnikov",
+      "name": "LlirikMK",
       "value": 2
     },
     {
       "rank": 17,
-      "name": "Marina",
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
       "rank": 18,
-      "name": "Ponemonec",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
@@ -2484,32 +2484,32 @@
     },
     {
       "rank": 20,
+      "name": "Marina",
+      "value": 2
+    },
+    {
+      "rank": 21,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 22,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 21,
+      "rank": 23,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 22,
+      "rank": 24,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 23,
-      "name": "Руслан Иванов",
-      "value": 1
-    },
-    {
-      "rank": 24,
-      "name": "Николай",
-      "value": 1
-    },
-    {
       "rank": 25,
-      "name": ".",
+      "name": "Николай",
       "value": 1
     },
     {
