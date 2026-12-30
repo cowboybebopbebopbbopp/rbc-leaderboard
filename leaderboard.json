@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:13:45+00:00",
+  "updated": "2026-12-30T20:13:51+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -60,7 +60,7 @@
     {
       "rank": 10,
       "name": "Синдбад Мореход",
-      "value": 910,
+      "value": 911,
       "move": 0
     },
     {
@@ -312,7 +312,7 @@
     {
       "rank": 52,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 104,
+      "value": 106,
       "move": null
     },
     {
@@ -707,33 +707,33 @@
     },
     {
       "rank": 118,
-      "name": "Антон",
-      "value": 13,
-      "move": -2
+      "name": ".",
+      "value": 14,
+      "move": null
     },
     {
       "rank": 119,
-      "name": "ki6ers",
+      "name": "Антон",
       "value": 13,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 120,
-      "name": "Олег",
-      "value": 12,
-      "move": -2
+      "name": "ki6ers",
+      "value": 13,
+      "move": -3
     },
     {
       "rank": 121,
-      "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
+      "name": "Олег",
       "value": 12,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 122,
-      "name": ".",
+      "name": "𝐌𝐢𝐤𝐡𝐚𝐢𝐥",
       "value": 12,
-      "move": null
+      "move": -3
     },
     {
       "rank": 123,
@@ -2183,7 +2183,7 @@
     {
       "rank": 10,
       "name": "lefkorosos",
-      "value": 13
+      "value": 12
     },
     {
       "rank": 11,
@@ -2197,27 +2197,27 @@
     },
     {
       "rank": 13,
-      "name": "@wavesscalper",
+      "name": "Синдбад Мореход",
       "value": 10
     },
     {
       "rank": 14,
+      "name": "@wavesscalper",
+      "value": 10
+    },
+    {
+      "rank": 15,
       "name": "Юрий",
       "value": 9
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 16,
-      "name": "iDiklonius",
-      "value": 9
-    },
-    {
       "rank": 17,
-      "name": "Синдбад Мореход",
+      "name": "iDiklonius",
       "value": 9
     },
     {
@@ -2242,62 +2242,62 @@
     },
     {
       "rank": 22,
-      "name": "Marina",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 6
     },
     {
       "rank": 23,
+      "name": "Marina",
+      "value": 6
+    },
+    {
+      "rank": 24,
       "name": "A.",
       "value": 5
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 5
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Виталий",
       "value": 4
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "Князь Владимир С",
       "value": 4
     },
     {
-      "rank": 32,
-      "name": "Marat Miheev",
-      "value": 4
-    },
-    {
       "rank": 33,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Marat Miheev",
       "value": 4
     },
     {
@@ -2307,82 +2307,82 @@
     },
     {
       "rank": 35,
+      "name": ".",
+      "value": 4
+    },
+    {
+      "rank": 36,
       "name": "Manis Love",
       "value": 3
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "X888",
       "value": 3
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Arti",
       "value": 3
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Don Michele Corleone",
       "value": 3
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "previous",
       "value": 3
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Logrus",
       "value": 2
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "LlirikMK",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 49,
-      "name": "Alexandro",
-      "value": 2
-    },
-    {
       "rank": 50,
-      "name": "ilya Kalashnikov",
+      "name": "Alexandro",
       "value": 2
     }
   ],
@@ -2404,82 +2404,82 @@
     },
     {
       "rank": 4,
-      "name": "Sonic",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 6
     },
     {
       "rank": 5,
-      "name": "lefkorosos",
-      "value": 4
+      "name": "Sonic",
+      "value": 6
     },
     {
       "rank": 6,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Синдбад Мореход",
       "value": 4
     },
     {
       "rank": 7,
+      "name": "lefkorosos",
+      "value": 4
+    },
+    {
+      "rank": 8,
+      "name": ".",
+      "value": 4
+    },
+    {
+      "rank": 9,
       "name": "Юрий",
       "value": 3
     },
     {
-      "rank": 8,
+      "rank": 10,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 3
     },
     {
-      "rank": 9,
+      "rank": 11,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 12,
       "name": "Arti",
       "value": 3
     },
     {
-      "rank": 11,
-      "name": "Синдбад Мореход",
-      "value": 3
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "name": "Ponemonec",
       "value": 3
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "previous",
       "value": 3
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Руслан Иванов",
       "value": 2
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "LlirikMK",
       "value": 2
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Charlie Shefelman",
       "value": 2
     },
     {
-      "rank": 18,
-      "name": "ilya Kalashnikov",
-      "value": 2
-    },
-    {
       "rank": 19,
-      "name": ".",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
