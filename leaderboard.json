@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T12:13:08+00:00",
+  "updated": "2026-12-30T13:13:08+00:00",
   "count": 354,
   "has_movement": true,
   "all": [
@@ -311,21 +311,21 @@
     },
     {
       "rank": 52,
-      "name": "shagron2",
-      "value": 100,
-      "move": 0
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 101,
+      "move": null
     },
     {
       "rank": 53,
-      "name": "Max",
+      "name": "shagron2",
       "value": 100,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 54,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Max",
       "value": 100,
-      "move": null
+      "move": -1
     },
     {
       "rank": 55,
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 168
+      "value": 163
     },
     {
       "rank": 2,
@@ -2181,13 +2181,13 @@
     },
     {
       "rank": 11,
-      "name": "Юрий",
+      "name": "Ponemonec",
       "value": 11
     },
     {
       "rank": 12,
-      "name": "Ponemonec",
-      "value": 11
+      "name": "Юрий",
+      "value": 10
     },
     {
       "rank": 13,
@@ -2478,21 +2478,26 @@
     },
     {
       "rank": 20,
-      "name": ".",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 1
     },
     {
       "rank": 21,
-      "name": "Вано",
+      "name": ".",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Милена Одинцова",
+      "name": "Вано",
       "value": 1
     },
     {
       "rank": 23,
+      "name": "Милена Одинцова",
+      "value": 1
+    },
+    {
+      "rank": 24,
       "name": "Reggie Dwight",
       "value": 1
     }
