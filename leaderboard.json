@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T20:13:51+00:00",
+  "updated": "2026-12-30T21:13:57+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6142,
+      "value": 6143,
       "move": 0
     },
     {
@@ -312,7 +312,7 @@
     {
       "rank": 52,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 106,
+      "value": 107,
       "move": null
     },
     {
@@ -2138,12 +2138,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 157
+      "value": 158
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 59
+      "value": 58
     },
     {
       "rank": 3,
@@ -2232,17 +2232,17 @@
     },
     {
       "rank": 20,
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 7
+    },
+    {
+      "rank": 21,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 21,
-      "name": "Один Знакомый",
-      "value": 6
-    },
-    {
       "rank": 22,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Один Знакомый",
       "value": 6
     },
     {
@@ -2405,7 +2405,7 @@
     {
       "rank": 4,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 6
+      "value": 7
     },
     {
       "rank": 5,
@@ -2494,36 +2494,31 @@
     },
     {
       "rank": 22,
-      "name": "SPM",
-      "value": 1
-    },
-    {
-      "rank": 23,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Анастасия",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Николай",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Вано",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Милена Одинцова",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Reggie Dwight",
       "value": 1
     }
