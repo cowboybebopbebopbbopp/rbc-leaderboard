@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T13:13:08+00:00",
+  "updated": "2026-12-30T14:13:14+00:00",
   "count": 354,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6138,
+      "value": 6141,
       "move": 0
     },
     {
@@ -312,7 +312,7 @@
     {
       "rank": 52,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 101,
+      "value": 102,
       "move": null
     },
     {
@@ -552,7 +552,7 @@
     {
       "rank": 92,
       "name": "Marina",
-      "value": 26,
+      "value": 27,
       "move": -2
     },
     {
@@ -605,21 +605,21 @@
     },
     {
       "rank": 101,
-      "name": "Максим",
+      "name": "Vladimir Magrin",
       "value": 20,
-      "move": -2
+      "move": 0
     },
     {
       "rank": 102,
-      "name": "vitalij",
+      "name": "Максим",
       "value": 20,
-      "move": -2
+      "move": -3
     },
     {
       "rank": 103,
-      "name": "Vladimir Magrin",
-      "value": 19,
-      "move": -2
+      "name": "vitalij",
+      "value": 20,
+      "move": -3
     },
     {
       "rank": 104,
@@ -2132,7 +2132,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 163
+      "value": 161
     },
     {
       "rank": 2,
@@ -2162,7 +2162,7 @@
     {
       "rank": 7,
       "name": "Руслан Иванов",
-      "value": 20
+      "value": 19
     },
     {
       "rank": 8,
@@ -2217,7 +2217,7 @@
     {
       "rank": 18,
       "name": "PiratesOfMining",
-      "value": 8
+      "value": 7
     },
     {
       "rank": 19,
@@ -2266,27 +2266,27 @@
     },
     {
       "rank": 28,
+      "name": "Marina",
+      "value": 5
+    },
+    {
+      "rank": 29,
       "name": "Виталий",
       "value": 4
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 4
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 31,
-      "name": "Marat Miheev",
-      "value": 4
-    },
-    {
       "rank": 32,
-      "name": "Marina",
+      "name": "Marat Miheev",
       "value": 4
     },
     {
@@ -2376,7 +2376,7 @@
     },
     {
       "rank": 50,
-      "name": "МС💬💪",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 2
     }
   ],
@@ -2384,7 +2384,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 17
+      "value": 20
     },
     {
       "rank": 2,
@@ -2458,46 +2458,56 @@
     },
     {
       "rank": 16,
-      "name": "Ponemonec",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 2
     },
     {
       "rank": 17,
+      "name": "Ponemonec",
+      "value": 2
+    },
+    {
+      "rank": 18,
       "name": "SPM",
       "value": 1
     },
     {
-      "rank": 18,
-      "name": "Анастасия",
-      "value": 1
-    },
-    {
       "rank": 19,
-      "name": "Николай",
+      "name": "Vladimir Magrin",
       "value": 1
     },
     {
       "rank": 20,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Анастасия",
       "value": 1
     },
     {
       "rank": 21,
-      "name": ".",
+      "name": "Николай",
       "value": 1
     },
     {
       "rank": 22,
-      "name": "Вано",
+      "name": "Marina",
       "value": 1
     },
     {
       "rank": 23,
-      "name": "Милена Одинцова",
+      "name": ".",
       "value": 1
     },
     {
       "rank": 24,
+      "name": "Вано",
+      "value": 1
+    },
+    {
+      "rank": 25,
+      "name": "Милена Одинцова",
+      "value": 1
+    },
+    {
+      "rank": 26,
       "name": "Reggie Dwight",
       "value": 1
     }
