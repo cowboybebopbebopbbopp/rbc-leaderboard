@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:13:33+00:00",
+  "updated": "2026-12-30T18:13:39+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -204,7 +204,7 @@
     {
       "rank": 34,
       "name": "Руслан Иванов",
-      "value": 167,
+      "value": 168,
       "move": 0
     },
     {
@@ -312,7 +312,7 @@
     {
       "rank": 52,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 102,
+      "value": 103,
       "move": null
     },
     {
@@ -359,15 +359,15 @@
     },
     {
       "rank": 60,
-      "name": "Павел Корчагин",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 86,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 61,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 85,
-      "move": -1
+      "name": "Павел Корчагин",
+      "value": 86,
+      "move": -2
     },
     {
       "rank": 62,
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 159
+      "value": 158
     },
     {
       "rank": 2,
@@ -2168,7 +2168,7 @@
     {
       "rank": 7,
       "name": "Руслан Иванов",
-      "value": 19
+      "value": 20
     },
     {
       "rank": 8,
@@ -2257,32 +2257,32 @@
     },
     {
       "rank": 25,
-      "name": "terminal lucidity",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 5
     },
     {
       "rank": 26,
-      "name": "Серхио Ле'Трас",
+      "name": "terminal lucidity",
       "value": 5
     },
     {
       "rank": 27,
-      "name": "Eugene",
+      "name": "Серхио Ле'Трас",
       "value": 5
     },
     {
       "rank": 28,
-      "name": "vitaliy",
+      "name": "Eugene",
       "value": 5
     },
     {
       "rank": 29,
-      "name": "Виталий",
-      "value": 4
+      "name": "vitaliy",
+      "value": 5
     },
     {
       "rank": 30,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "name": "Виталий",
       "value": 4
     },
     {
@@ -2327,62 +2327,62 @@
     },
     {
       "rank": 39,
-      "name": "Don Michele Corleone",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 3
     },
     {
       "rank": 40,
-      "name": "previous",
+      "name": "Don Michele Corleone",
       "value": 3
     },
     {
       "rank": 41,
+      "name": "previous",
+      "value": 3
+    },
+    {
+      "rank": 42,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "Logrus",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "LlirikMK",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Alexandro",
       "value": 2
     },
     {
-      "rank": 49,
-      "name": "ilya Kalashnikov",
-      "value": 2
-    },
-    {
       "rank": 50,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "ilya Kalashnikov",
       "value": 2
     }
   ],
@@ -2390,7 +2390,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 19
+      "value": 18
     },
     {
       "rank": 2,
@@ -2419,52 +2419,52 @@
     },
     {
       "rank": 7,
-      "name": "Андрей",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 3
     },
     {
       "rank": 8,
-      "name": "Arti",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 9,
-      "name": "Синдбад Мореход",
+      "name": "Arti",
       "value": 3
     },
     {
       "rank": 10,
-      "name": "previous",
+      "name": "Синдбад Мореход",
       "value": 3
     },
     {
       "rank": 11,
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 3
+    },
+    {
+      "rank": 12,
+      "name": "previous",
+      "value": 3
+    },
+    {
+      "rank": 13,
       "name": "Виталий",
       "value": 2
     },
     {
-      "rank": 12,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
-      "value": 2
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "name": "LlirikMK",
       "value": 2
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Charlie Shefelman",
       "value": 2
     },
     {
-      "rank": 15,
-      "name": "ilya Kalashnikov",
-      "value": 2
-    },
-    {
       "rank": 16,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
@@ -2499,26 +2499,31 @@
     },
     {
       "rank": 23,
-      "name": "Николай",
+      "name": "Руслан Иванов",
       "value": 1
     },
     {
       "rank": 24,
-      "name": ".",
+      "name": "Николай",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "Вано",
+      "name": ".",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "Милена Одинцова",
+      "name": "Вано",
       "value": 1
     },
     {
       "rank": 27,
+      "name": "Милена Одинцова",
+      "value": 1
+    },
+    {
+      "rank": 28,
       "name": "Reggie Dwight",
       "value": 1
     }
