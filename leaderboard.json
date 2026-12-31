@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T02:14:28+00:00",
+  "updated": "2026-12-31T03:14:34+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6144,
+      "value": 6145,
       "move": 0
     },
     {
@@ -168,7 +168,7 @@
     {
       "rank": 28,
       "name": "Алексей",
-      "value": 225,
+      "value": 226,
       "move": 0
     },
     {
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 158
+      "value": 159
     },
     {
       "rank": 2,
@@ -2347,42 +2347,42 @@
     },
     {
       "rank": 43,
-      "name": "Alexey Marm",
+      "name": "Алексей",
       "value": 2
     },
     {
       "rank": 44,
-      "name": "Денис П.",
+      "name": "Alexey Marm",
       "value": 2
     },
     {
       "rank": 45,
-      "name": "Logrus",
+      "name": "Денис П.",
       "value": 2
     },
     {
       "rank": 46,
-      "name": "Анастасия D",
+      "name": "Logrus",
       "value": 2
     },
     {
       "rank": 47,
-      "name": "LlirikMK",
+      "name": "Анастасия D",
       "value": 2
     },
     {
       "rank": 48,
-      "name": "Александр",
+      "name": "LlirikMK",
       "value": 2
     },
     {
       "rank": 49,
-      "name": "🤗",
+      "name": "Александр",
       "value": 2
     },
     {
       "rank": 50,
-      "name": "Alexandro",
+      "name": "🤗",
       "value": 2
     }
   ],
@@ -2390,7 +2390,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 19
+      "value": 20
     },
     {
       "rank": 2,
@@ -2400,7 +2400,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 8
+      "value": 7
     },
     {
       "rank": 4,
@@ -2459,43 +2459,43 @@
     },
     {
       "rank": 15,
-      "name": "Виталий",
+      "name": "Алексей",
       "value": 2
     },
     {
       "rank": 16,
-      "name": "Руслан Иванов",
+      "name": "Виталий",
       "value": 2
     },
     {
       "rank": 17,
-      "name": "LlirikMK",
+      "name": "Руслан Иванов",
       "value": 2
     },
     {
       "rank": 18,
-      "name": "Charlie Shefelman",
+      "name": "LlirikMK",
       "value": 2
     },
     {
       "rank": 19,
-      "name": "ilya Kalashnikov",
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
       "rank": 20,
-      "name": "Marina",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
       "rank": 21,
-      "name": ".",
+      "name": "Marina",
       "value": 2
     },
     {
       "rank": 22,
-      "name": "Алексей",
-      "value": 1
+      "name": ".",
+      "value": 2
     },
     {
       "rank": 23,
