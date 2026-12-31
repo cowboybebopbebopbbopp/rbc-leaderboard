@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:14:46+00:00",
+  "updated": "2026-12-31T06:14:52+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -168,7 +168,7 @@
     {
       "rank": 28,
       "name": "Алексей",
-      "value": 226,
+      "value": 227,
       "move": 0
     },
     {
@@ -2312,7 +2312,7 @@
     },
     {
       "rank": 36,
-      "name": "Manis Love",
+      "name": "Алексей",
       "value": 3
     },
     {
@@ -2347,7 +2347,7 @@
     },
     {
       "rank": 43,
-      "name": "Алексей",
+      "name": "Manis Love",
       "value": 2
     },
     {
@@ -2429,33 +2429,33 @@
     },
     {
       "rank": 9,
-      "name": "Юрий",
+      "name": "Алексей",
       "value": 3
     },
     {
       "rank": 10,
-      "name": "Андрей",
+      "name": "Юрий",
       "value": 3
     },
     {
       "rank": 11,
-      "name": "Arti",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 12,
-      "name": "Ponemonec",
+      "name": "Arti",
       "value": 3
     },
     {
       "rank": 13,
-      "name": "previous",
+      "name": "Ponemonec",
       "value": 3
     },
     {
       "rank": 14,
-      "name": "Алексей",
-      "value": 2
+      "name": "previous",
+      "value": 3
     },
     {
       "rank": 15,
