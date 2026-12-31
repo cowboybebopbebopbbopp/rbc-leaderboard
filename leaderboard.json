@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:15:17+00:00",
+  "updated": "2026-12-31T11:15:23+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 153
+      "value": 149
     },
     {
       "rank": 2,
@@ -2222,27 +2222,27 @@
     },
     {
       "rank": 18,
-      "name": "Aся",
-      "value": 7
-    },
-    {
-      "rank": 19,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 7
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "PiratesOfMining",
       "value": 7
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "L G",
       "value": 7
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "A.",
+      "value": 6
+    },
+    {
+      "rank": 22,
+      "name": "Aся",
       "value": 6
     },
     {
@@ -2394,17 +2394,17 @@
     },
     {
       "rank": 2,
-      "name": "Archie",
-      "value": 9
-    },
-    {
-      "rank": 3,
       "name": "Белый Кот(d)-TeNeT",
       "value": 8
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "a l",
+      "value": 7
+    },
+    {
+      "rank": 4,
+      "name": "Archie",
       "value": 7
     },
     {
