@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T14:15:43+00:00",
+  "updated": "2026-12-31T15:15:49+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6145,
+      "value": 6146,
       "move": 0
     },
     {
@@ -2130,7 +2130,7 @@
     {
       "rank": 355,
       "name": "HEDGE ACADEMY",
-      "value": 0,
+      "value": 1,
       "move": null
     }
   ],
@@ -2138,17 +2138,17 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 149
+      "value": 150
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 54
+      "value": 53
     },
     {
       "rank": 3,
       "name": "a l",
-      "value": 47
+      "value": 46
     },
     {
       "rank": 4,
@@ -2390,7 +2390,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 18
+      "value": 19
     },
     {
       "rank": 2,
@@ -2514,21 +2514,26 @@
     },
     {
       "rank": 26,
-      "name": "Николай",
+      "name": "HEDGE ACADEMY",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Вано",
+      "name": "Николай",
       "value": 1
     },
     {
       "rank": 28,
-      "name": "Милена Одинцова",
+      "name": "Вано",
       "value": 1
     },
     {
       "rank": 29,
+      "name": "Милена Одинцова",
+      "value": 1
+    },
+    {
+      "rank": 30,
       "name": "Reggie Dwight",
       "value": 1
     }
