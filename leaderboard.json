@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:14:34+00:00",
+  "updated": "2026-12-31T04:14:40+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -377,15 +377,15 @@
     },
     {
       "rank": 63,
-      "name": "Алексей",
-      "value": 70,
-      "move": -1
+      "name": "A.",
+      "value": 71,
+      "move": 0
     },
     {
       "rank": 64,
-      "name": "A.",
-      "value": 69,
-      "move": -1
+      "name": "Алексей",
+      "value": 70,
+      "move": -2
     },
     {
       "rank": 65,
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 159
+      "value": 158
     },
     {
       "rank": 2,
@@ -2222,38 +2222,38 @@
     },
     {
       "rank": 18,
-      "name": "PiratesOfMining",
+      "name": "A.",
       "value": 7
     },
     {
       "rank": 19,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 7
     },
     {
       "rank": 20,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "L G",
       "value": 7
     },
     {
       "rank": 21,
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 7
+    },
+    {
+      "rank": 22,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Marina",
       "value": 6
-    },
-    {
-      "rank": 24,
-      "name": "A.",
-      "value": 5
     },
     {
       "rank": 25,
@@ -2464,61 +2464,66 @@
     },
     {
       "rank": 16,
-      "name": "Виталий",
+      "name": "A.",
       "value": 2
     },
     {
       "rank": 17,
-      "name": "Руслан Иванов",
+      "name": "Виталий",
       "value": 2
     },
     {
       "rank": 18,
-      "name": "LlirikMK",
+      "name": "Руслан Иванов",
       "value": 2
     },
     {
       "rank": 19,
-      "name": "Charlie Shefelman",
+      "name": "LlirikMK",
       "value": 2
     },
     {
       "rank": 20,
-      "name": "ilya Kalashnikov",
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
       "rank": 21,
-      "name": "Marina",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
       "rank": 22,
-      "name": ".",
+      "name": "Marina",
       "value": 2
     },
     {
       "rank": 23,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 24,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Николай",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Вано",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Милена Одинцова",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Reggie Dwight",
       "value": 1
     }
