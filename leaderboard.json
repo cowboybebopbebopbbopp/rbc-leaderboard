@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:15:11+00:00",
+  "updated": "2026-12-31T10:15:17+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -2138,7 +2138,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 155
+      "value": 153
     },
     {
       "rank": 2,
@@ -2222,28 +2222,28 @@
     },
     {
       "rank": 18,
-      "name": "A.",
-      "value": 7
-    },
-    {
-      "rank": 19,
       "name": "Aся",
       "value": 7
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 7
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "PiratesOfMining",
       "value": 7
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "L G",
       "value": 7
+    },
+    {
+      "rank": 22,
+      "name": "A.",
+      "value": 6
     },
     {
       "rank": 23,
