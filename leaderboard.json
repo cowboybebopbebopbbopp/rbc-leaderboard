@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:15:36+00:00",
+  "updated": "2026-12-31T14:15:43+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -30,7 +30,7 @@
     {
       "rank": 5,
       "name": "Aся",
-      "value": 1848,
+      "value": 1849,
       "move": 0
     },
     {
@@ -2143,7 +2143,7 @@
     {
       "rank": 2,
       "name": "Archie",
-      "value": 55
+      "value": 54
     },
     {
       "rank": 3,
@@ -2222,27 +2222,27 @@
     },
     {
       "rank": 18,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
+      "name": "Aся",
       "value": 7
     },
     {
       "rank": 19,
-      "name": "PiratesOfMining",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 7
     },
     {
       "rank": 20,
-      "name": "L G",
+      "name": "PiratesOfMining",
       "value": 7
     },
     {
       "rank": 21,
-      "name": "A.",
-      "value": 6
+      "name": "L G",
+      "value": 7
     },
     {
       "rank": 22,
-      "name": "Aся",
+      "name": "A.",
       "value": 6
     },
     {
@@ -2504,26 +2504,31 @@
     },
     {
       "rank": 24,
-      "name": "Vladimir Magrin",
+      "name": "Aся",
       "value": 1
     },
     {
       "rank": 25,
-      "name": "Николай",
+      "name": "Vladimir Magrin",
       "value": 1
     },
     {
       "rank": 26,
-      "name": "Вано",
+      "name": "Николай",
       "value": 1
     },
     {
       "rank": 27,
-      "name": "Милена Одинцова",
+      "name": "Вано",
       "value": 1
     },
     {
       "rank": 28,
+      "name": "Милена Одинцова",
+      "value": 1
+    },
+    {
+      "rank": 29,
       "name": "Reggie Dwight",
       "value": 1
     }
