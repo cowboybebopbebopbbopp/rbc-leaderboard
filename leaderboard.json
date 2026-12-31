@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:16:22+00:00",
+  "updated": "2026-12-31T21:16:29+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -2162,13 +2162,13 @@
     },
     {
       "rank": 6,
-      "name": "Руслан Иванов",
+      "name": "🅾🅻🅶🅰 ✨️",
       "value": 20
     },
     {
       "rank": 7,
-      "name": "🅾🅻🅶🅰 ✨️",
-      "value": 20
+      "name": "Руслан Иванов",
+      "value": 19
     },
     {
       "rank": 8,
@@ -2242,28 +2242,28 @@
     },
     {
       "rank": 22,
-      "name": "Aся",
-      "value": 6
-    },
-    {
-      "rank": 23,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Marina",
       "value": 6
+    },
+    {
+      "rank": 26,
+      "name": "Aся",
+      "value": 5
     },
     {
       "rank": 27,
@@ -2489,37 +2489,37 @@
     },
     {
       "rank": 21,
-      "name": "Charlie Shefelman",
-      "value": 2
-    },
-    {
-      "rank": 22,
       "name": "ilya Kalashnikov",
       "value": 2
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Marina",
       "value": 2
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": ".",
       "value": 2
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Aся",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "HEDGE ACADEMY",
+      "value": 1
+    },
+    {
+      "rank": 27,
+      "name": "Charlie Shefelman",
       "value": 1
     },
     {
