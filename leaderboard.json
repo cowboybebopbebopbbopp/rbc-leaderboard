@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:16:09+00:00",
+  "updated": "2026-12-31T19:16:16+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -252,7 +252,7 @@
     {
       "rank": 42,
       "name": "Серхио Ле'Трас",
-      "value": 136,
+      "value": 138,
       "move": 0
     },
     {
@@ -2192,33 +2192,33 @@
     },
     {
       "rank": 12,
-      "name": "Синдбад Мореход",
-      "value": 10
-    },
-    {
-      "rank": 13,
       "name": "@wavesscalper",
       "value": 10
     },
     {
-      "rank": 14,
+      "rank": 13,
       "name": "Vitaliy",
       "value": 9
     },
     {
-      "rank": 15,
+      "rank": 14,
       "name": "iDiklonius",
       "value": 9
     },
     {
+      "rank": 15,
+      "name": "Синдбад Мореход",
+      "value": 9
+    },
+    {
       "rank": 16,
-      "name": "Юрий",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 8
     },
     {
       "rank": 17,
-      "name": "Белый Кот(d)-TeNeT",
-      "value": 8
+      "name": "Юрий",
+      "value": 7
     },
     {
       "rank": 18,
@@ -2257,32 +2257,32 @@
     },
     {
       "rank": 25,
-      "name": "Marina",
+      "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
       "rank": 26,
+      "name": "Marina",
+      "value": 6
+    },
+    {
+      "rank": 27,
       "name": "terminal lucidity",
       "value": 5
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Eugene",
       "value": 5
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 29,
-      "name": "Виталий",
-      "value": 4
-    },
-    {
       "rank": 30,
-      "name": "Серхио Ле'Трас",
+      "name": "Виталий",
       "value": 4
     },
     {
@@ -2404,13 +2404,13 @@
     },
     {
       "rank": 4,
-      "name": "Archie",
+      "name": "Sonic",
       "value": 6
     },
     {
       "rank": 5,
-      "name": "Sonic",
-      "value": 6
+      "name": "Archie",
+      "value": 5
     },
     {
       "rank": 6,
@@ -2474,66 +2474,71 @@
     },
     {
       "rank": 18,
-      "name": "Руслан Иванов",
+      "name": "Серхио Ле'Трас",
       "value": 2
     },
     {
       "rank": 19,
-      "name": "LlirikMK",
+      "name": "Руслан Иванов",
       "value": 2
     },
     {
       "rank": 20,
-      "name": "Charlie Shefelman",
+      "name": "LlirikMK",
       "value": 2
     },
     {
       "rank": 21,
-      "name": "ilya Kalashnikov",
+      "name": "Charlie Shefelman",
       "value": 2
     },
     {
       "rank": 22,
-      "name": "Marina",
+      "name": "ilya Kalashnikov",
       "value": 2
     },
     {
       "rank": 23,
-      "name": ".",
+      "name": "Marina",
       "value": 2
     },
     {
       "rank": 24,
+      "name": ".",
+      "value": 2
+    },
+    {
+      "rank": 25,
       "name": "Aся",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "HEDGE ACADEMY",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Николай",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Вано",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Милена Одинцова",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "Reggie Dwight",
       "value": 1
     }
