@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:19:31+00:00",
+  "updated": "2027-01-02T11:19:37+00:00",
   "count": 357,
   "has_movement": true,
   "all": [
@@ -2150,12 +2150,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 145
+      "value": 144
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 52
+      "value": 50
     },
     {
       "rank": 3,
@@ -2426,22 +2426,22 @@
     },
     {
       "rank": 6,
-      "name": "Archie",
-      "value": 5
-    },
-    {
-      "rank": 7,
       "name": ".",
       "value": 5
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Алексей",
       "value": 4
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "value": 4
+    },
+    {
+      "rank": 9,
+      "name": "Archie",
       "value": 4
     },
     {
@@ -2466,32 +2466,32 @@
     },
     {
       "rank": 14,
-      "name": "Андрей",
-      "value": 3
-    },
-    {
-      "rank": 15,
       "name": "Arti",
       "value": 3
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "previous",
       "value": 3
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "A.",
       "value": 2
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "Серхио Ле'Трас",
       "value": 2
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Руслан Иванов",
+      "value": 2
+    },
+    {
+      "rank": 19,
+      "name": "Андрей",
       "value": 2
     },
     {
