@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:19:01+00:00",
+  "updated": "2027-01-02T06:19:07+00:00",
   "count": 356,
   "has_movement": true,
   "all": [
@@ -347,21 +347,21 @@
     },
     {
       "rank": 58,
-      "name": "LlirikMK",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 89,
-      "move": 0
+      "move": 2
     },
     {
       "rank": 59,
-      "name": "Sergey СЕО",
-      "value": 88,
-      "move": 0
+      "name": "LlirikMK",
+      "value": 89,
+      "move": -1
     },
     {
       "rank": 60,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Sergey СЕО",
       "value": 88,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 61,
@@ -2208,47 +2208,47 @@
     },
     {
       "rank": 14,
-      "name": "Сергей",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 8
     },
     {
       "rank": 15,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Сергей",
       "value": 8
     },
     {
       "rank": 16,
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 8
+    },
+    {
+      "rank": 17,
       "name": "Юрий",
       "value": 7
     },
     {
-      "rank": 17,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
-      "value": 7
-    },
-    {
       "rank": 18,
-      "name": "PiratesOfMining",
-      "value": 7
-    },
-    {
-      "rank": 19,
       "name": "@wavesscalper",
       "value": 7
     },
     {
-      "rank": 20,
+      "rank": 19,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 21,
+      "rank": 20,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Один Знакомый",
+      "value": 6
+    },
+    {
+      "rank": 22,
+      "name": "PiratesOfMining",
       "value": 6
     },
     {
@@ -2258,32 +2258,32 @@
     },
     {
       "rank": 24,
-      "name": "iDiklonius",
-      "value": 6
-    },
-    {
-      "rank": 25,
       "name": "Marina",
       "value": 6
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": ".",
       "value": 6
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Виталий",
       "value": 5
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Aся",
       "value": 5
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "terminal lucidity",
+      "value": 5
+    },
+    {
+      "rank": 29,
+      "name": "iDiklonius",
       "value": 5
     },
     {
@@ -2343,52 +2343,52 @@
     },
     {
       "rank": 41,
-      "name": "Don Michele Corleone",
-      "value": 3
-    },
-    {
-      "rank": 42,
       "name": "previous",
       "value": 3
     },
     {
-      "rank": 43,
+      "rank": 42,
       "name": "Alexey Marm",
       "value": 2
     },
     {
-      "rank": 44,
+      "rank": 43,
       "name": "Денис П.",
       "value": 2
     },
     {
-      "rank": 45,
+      "rank": 44,
       "name": "Анастасия D",
       "value": 2
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "LlirikMK",
       "value": 2
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Александр",
       "value": 2
     },
     {
-      "rank": 48,
+      "rank": 47,
       "name": "🤗",
       "value": 2
     },
     {
-      "rank": 49,
+      "rank": 48,
       "name": "Alexandro",
       "value": 2
     },
     {
-      "rank": 50,
+      "rank": 49,
       "name": "ilya Kalashnikov",
+      "value": 2
+    },
+    {
+      "rank": 50,
+      "name": "МС💬💪",
       "value": 2
     }
   ],
@@ -2425,32 +2425,32 @@
     },
     {
       "rank": 7,
-      "name": "Сергей",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 4
     },
     {
       "rank": 8,
-      "name": "lefkorosos",
+      "name": "Сергей",
       "value": 4
     },
     {
       "rank": 9,
-      "name": ".",
+      "name": "lefkorosos",
       "value": 4
     },
     {
       "rank": 10,
+      "name": ".",
+      "value": 4
+    },
+    {
+      "rank": 11,
       "name": "Алексей",
       "value": 3
     },
     {
-      "rank": 11,
-      "name": "Виталий",
-      "value": 3
-    },
-    {
       "rank": 12,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Виталий",
       "value": 3
     },
     {
