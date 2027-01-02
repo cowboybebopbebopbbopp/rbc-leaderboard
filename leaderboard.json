@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:18:49+00:00",
+  "updated": "2027-01-02T04:18:54+00:00",
   "count": 356,
   "has_movement": true,
   "all": [
@@ -36,7 +36,7 @@
     {
       "rank": 6,
       "name": "a l",
-      "value": 1431,
+      "value": 1434,
       "move": 0
     },
     {
@@ -180,7 +180,7 @@
     {
       "rank": 30,
       "name": ".",
-      "value": 192,
+      "value": 193,
       "move": 0
     },
     {
@@ -462,7 +462,7 @@
     {
       "rank": 77,
       "name": "Ponemonec",
-      "value": 42,
+      "value": 43,
       "move": 1
     },
     {
@@ -2154,7 +2154,7 @@
     {
       "rank": 3,
       "name": "a l",
-      "value": 43
+      "value": 46
     },
     {
       "rank": 4,
@@ -2194,7 +2194,7 @@
     {
       "rank": 11,
       "name": "Ponemonec",
-      "value": 11
+      "value": 12
     },
     {
       "rank": 12,
@@ -2238,37 +2238,37 @@
     },
     {
       "rank": 20,
+      "name": ".",
+      "value": 7
+    },
+    {
+      "rank": 21,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "iDiklonius",
       "value": 6
     },
     {
-      "rank": 25,
-      "name": "Marina",
-      "value": 6
-    },
-    {
       "rank": 26,
-      "name": ".",
+      "name": "Marina",
       "value": 6
     },
     {
@@ -2406,41 +2406,41 @@
     {
       "rank": 3,
       "name": "Ponemonec",
-      "value": 6
+      "value": 7
     },
     {
       "rank": 4,
-      "name": "Sonic",
+      "name": "a l",
       "value": 6
     },
     {
       "rank": 5,
+      "name": "Sonic",
+      "value": 6
+    },
+    {
+      "rank": 6,
+      "name": ".",
+      "value": 5
+    },
+    {
+      "rank": 7,
       "name": "Сергей",
       "value": 4
     },
     {
-      "rank": 6,
+      "rank": 8,
       "name": "lefkorosos",
       "value": 4
     },
     {
-      "rank": 7,
-      "name": ".",
-      "value": 4
-    },
-    {
-      "rank": 8,
-      "name": ".",
-      "value": 4
-    },
-    {
       "rank": 9,
-      "name": "Алексей",
-      "value": 3
+      "name": ".",
+      "value": 4
     },
     {
       "rank": 10,
-      "name": "a l",
+      "name": "Алексей",
       "value": 3
     },
     {
@@ -2490,56 +2490,51 @@
     },
     {
       "rank": 20,
-      "name": "LlirikMK",
-      "value": 2
-    },
-    {
-      "rank": 21,
       "name": "Marina",
       "value": 2
     },
     {
-      "rank": 22,
+      "rank": 21,
       "name": "Aся",
       "value": 1
     },
     {
-      "rank": 23,
+      "rank": 22,
       "name": "Vladimir Magrin",
       "value": 1
     },
     {
-      "rank": 24,
+      "rank": 23,
       "name": "HEDGE ACADEMY",
       "value": 1
     },
     {
-      "rank": 25,
+      "rank": 24,
       "name": "Charlie Shefelman",
       "value": 1
     },
     {
-      "rank": 26,
+      "rank": 25,
       "name": "Синдбад Мореход",
       "value": 1
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "Мое имя Максим",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Вано",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Милена Одинцова",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Reggie Dwight",
       "value": 1
     }
