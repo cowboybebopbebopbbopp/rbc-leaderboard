@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:18:31+00:00",
+  "updated": "2027-01-02T00:49:38+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -2202,32 +2202,32 @@
     },
     {
       "rank": 14,
-      "name": "@wavesscalper",
-      "value": 8
-    },
-    {
-      "rank": 15,
       "name": "Белый Кот(d)-TeNeT",
       "value": 8
     },
     {
-      "rank": 16,
+      "rank": 15,
       "name": "Юрий",
       "value": 7
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 7
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "PiratesOfMining",
       "value": 7
     },
     {
-      "rank": 19,
+      "rank": 18,
       "name": "Сергей",
+      "value": 7
+    },
+    {
+      "rank": 19,
+      "name": "@wavesscalper",
       "value": 7
     },
     {
