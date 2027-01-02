@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T11:19:37+00:00",
-  "count": 357,
+  "updated": "2027-01-02T12:19:44+00:00",
+  "count": 358,
   "has_movement": true,
   "all": [
     {
@@ -299,21 +299,21 @@
     },
     {
       "rank": 50,
-      "name": "l.alex",
-      "value": 108,
-      "move": 0
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 109,
+      "move": 2
     },
     {
       "rank": 51,
-      "name": "Ivan Defined",
+      "name": "l.alex",
       "value": 108,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 52,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Ivan Defined",
       "value": 108,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 53,
@@ -2144,13 +2144,19 @@
       "name": "максим",
       "value": 1,
       "move": null
+    },
+    {
+      "rank": 358,
+      "name": "Santiago Acosta",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 144
+      "value": 143
     },
     {
       "rank": 2,
@@ -2204,12 +2210,12 @@
     },
     {
       "rank": 12,
-      "name": "Vitaliy",
+      "name": "Синдбад Мореход",
       "value": 9
     },
     {
       "rank": 13,
-      "name": "Синдбад Мореход",
+      "name": "Белый Кот(d)-TeNeT",
       "value": 9
     },
     {
@@ -2219,12 +2225,12 @@
     },
     {
       "rank": 15,
-      "name": "Сергей",
+      "name": "Vitaliy",
       "value": 8
     },
     {
       "rank": 16,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Сергей",
       "value": 8
     },
     {
@@ -2289,37 +2295,37 @@
     },
     {
       "rank": 29,
-      "name": "Eugene",
-      "value": 5
-    },
-    {
-      "rank": 30,
       "name": "vitaliy",
       "value": 5
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Алексей",
       "value": 4
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "L G",
       "value": 4
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Князь Владимир С",
       "value": 4
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": ".",
       "value": 4
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Серхио Ле'Трас",
+      "value": 3
+    },
+    {
+      "rank": 35,
+      "name": "Eugene",
       "value": 3
     },
     {
@@ -2407,7 +2413,7 @@
     {
       "rank": 2,
       "name": "Белый Кот(d)-TeNeT",
-      "value": 8
+      "value": 9
     },
     {
       "rank": 3,
