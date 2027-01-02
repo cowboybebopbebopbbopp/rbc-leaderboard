@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:18:25+00:00",
+  "updated": "2027-01-02T00:18:31+00:00",
   "count": 355,
   "has_movement": true,
   "all": [
@@ -276,7 +276,7 @@
     {
       "rank": 46,
       "name": "Сергей",
-      "value": 119,
+      "value": 120,
       "move": 1
     },
     {
@@ -379,13 +379,13 @@
       "rank": 63,
       "name": "A.",
       "value": 71,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 64,
       "name": "Алексей",
       "value": 70,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 65,
@@ -505,13 +505,13 @@
       "rank": 84,
       "name": "Мое имя Максим",
       "value": 33,
-      "move": 1
+      "move": 0
     },
     {
       "rank": 85,
       "name": "ЦиТуЭль",
       "value": 33,
-      "move": -1
+      "move": 0
     },
     {
       "rank": 86,
@@ -671,27 +671,27 @@
     },
     {
       "rank": 112,
-      "name": "Oleg Maksimov",
+      "name": "Виталий",
       "value": 15,
-      "move": 0
+      "move": 3
     },
     {
       "rank": 113,
-      "name": "vpidelks",
-      "value": 14,
-      "move": 0
+      "name": "Oleg Maksimov",
+      "value": 15,
+      "move": -1
     },
     {
       "rank": 114,
-      "name": "Pike",
+      "name": "vpidelks",
       "value": 14,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 115,
-      "name": "Виталий",
+      "name": "Pike",
       "value": 14,
-      "move": 0
+      "move": -1
     },
     {
       "rank": 116,
@@ -2227,27 +2227,27 @@
     },
     {
       "rank": 19,
+      "name": "Сергей",
+      "value": 7
+    },
+    {
+      "rank": 20,
       "name": "A.",
       "value": 6
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "-",
       "value": 6
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "Один Знакомый",
       "value": 6
     },
     {
-      "rank": 22,
-      "name": "Серхио Ле'Трас",
-      "value": 6
-    },
-    {
       "rank": 23,
-      "name": "Сергей",
+      "name": "Серхио Ле'Трас",
       "value": 6
     },
     {
@@ -2267,28 +2267,28 @@
     },
     {
       "rank": 27,
-      "name": "Aся",
+      "name": "Виталий",
       "value": 5
     },
     {
       "rank": 28,
-      "name": "terminal lucidity",
+      "name": "Aся",
       "value": 5
     },
     {
       "rank": 29,
-      "name": "Eugene",
+      "name": "terminal lucidity",
       "value": 5
     },
     {
       "rank": 30,
-      "name": "vitaliy",
+      "name": "Eugene",
       "value": 5
     },
     {
       "rank": 31,
-      "name": "Виталий",
-      "value": 4
+      "name": "vitaliy",
+      "value": 5
     },
     {
       "rank": 32,
@@ -2434,52 +2434,52 @@
     },
     {
       "rank": 10,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Виталий",
       "value": 3
     },
     {
       "rank": 11,
-      "name": "Archie",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 3
     },
     {
       "rank": 12,
-      "name": "Андрей",
+      "name": "Archie",
       "value": 3
     },
     {
       "rank": 13,
-      "name": "Arti",
+      "name": "Сергей",
       "value": 3
     },
     {
       "rank": 14,
-      "name": "previous",
+      "name": "Андрей",
       "value": 3
     },
     {
       "rank": 15,
+      "name": "Arti",
+      "value": 3
+    },
+    {
+      "rank": 16,
+      "name": "previous",
+      "value": 3
+    },
+    {
+      "rank": 17,
       "name": "A.",
       "value": 2
     },
     {
-      "rank": 16,
-      "name": "Виталий",
-      "value": 2
-    },
-    {
-      "rank": 17,
+      "rank": 18,
       "name": "Серхио Ле'Трас",
       "value": 2
     },
     {
-      "rank": 18,
-      "name": "Руслан Иванов",
-      "value": 2
-    },
-    {
       "rank": 19,
-      "name": "Сергей",
+      "name": "Руслан Иванов",
       "value": 2
     },
     {
