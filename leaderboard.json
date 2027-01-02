@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-02T06:19:07+00:00",
+  "updated": "2027-01-02T07:19:13+00:00",
   "count": 356,
   "has_movement": true,
   "all": [
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 6149,
+      "value": 6150,
       "move": 0
     },
     {
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Archie",
-      "value": 1994,
+      "value": 1995,
       "move": 0
     },
     {
@@ -2144,12 +2144,12 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 144
+      "value": 145
     },
     {
       "rank": 2,
       "name": "Archie",
-      "value": 50
+      "value": 51
     },
     {
       "rank": 3,
@@ -2396,7 +2396,7 @@
     {
       "rank": 1,
       "name": "Jekago |РБК Крипто, мод.",
-      "value": 21
+      "value": 22
     },
     {
       "rank": 2,
@@ -2430,32 +2430,32 @@
     },
     {
       "rank": 8,
-      "name": "Сергей",
+      "name": "Archie",
       "value": 4
     },
     {
       "rank": 9,
-      "name": "lefkorosos",
+      "name": "Сергей",
       "value": 4
     },
     {
       "rank": 10,
-      "name": ".",
+      "name": "lefkorosos",
       "value": 4
     },
     {
       "rank": 11,
+      "name": ".",
+      "value": 4
+    },
+    {
+      "rank": 12,
       "name": "Алексей",
       "value": 3
     },
     {
-      "rank": 12,
-      "name": "Виталий",
-      "value": 3
-    },
-    {
       "rank": 13,
-      "name": "Archie",
+      "name": "Виталий",
       "value": 3
     },
     {
