@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T09:19:25+00:00",
-  "count": 356,
+  "updated": "2027-01-02T10:19:31+00:00",
+  "count": 357,
   "has_movement": true,
   "all": [
     {
@@ -168,7 +168,7 @@
     {
       "rank": 28,
       "name": "Алексей",
-      "value": 227,
+      "value": 228,
       "move": 0
     },
     {
@@ -2138,6 +2138,12 @@
       "name": "Mtzhfpwzi Rmaxakhmd",
       "value": 1,
       "move": null
+    },
+    {
+      "rank": 357,
+      "name": "максим",
+      "value": 1,
+      "move": null
     }
   ],
   "month": [
@@ -2184,7 +2190,7 @@
     {
       "rank": 9,
       "name": "Viktor",
-      "value": 13
+      "value": 12
     },
     {
       "rank": 10,
@@ -2293,17 +2299,17 @@
     },
     {
       "rank": 31,
-      "name": "L G",
+      "name": "Алексей",
       "value": 4
     },
     {
       "rank": 32,
-      "name": "Князь Владимир С",
+      "name": "L G",
       "value": 4
     },
     {
       "rank": 33,
-      "name": "Marat Miheev",
+      "name": "Князь Владимир С",
       "value": 4
     },
     {
@@ -2313,32 +2319,32 @@
     },
     {
       "rank": 35,
-      "name": "Алексей",
-      "value": 3
-    },
-    {
-      "rank": 36,
       "name": "Серхио Ле'Трас",
       "value": 3
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Андрей",
       "value": 3
     },
     {
-      "rank": 38,
+      "rank": 37,
       "name": "Серж",
       "value": 3
     },
     {
-      "rank": 39,
+      "rank": 38,
       "name": "X888",
       "value": 3
     },
     {
-      "rank": 40,
+      "rank": 39,
       "name": "Arti",
+      "value": 3
+    },
+    {
+      "rank": 40,
+      "name": "Marat Miheev",
       "value": 3
     },
     {
@@ -2430,28 +2436,28 @@
     },
     {
       "rank": 8,
-      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
+      "name": "Алексей",
       "value": 4
     },
     {
       "rank": 9,
-      "name": "Сергей",
+      "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 4
     },
     {
       "rank": 10,
-      "name": "lefkorosos",
+      "name": "Сергей",
       "value": 4
     },
     {
       "rank": 11,
-      "name": ".",
+      "name": "lefkorosos",
       "value": 4
     },
     {
       "rank": 12,
-      "name": "Алексей",
-      "value": 3
+      "name": ".",
+      "value": 4
     },
     {
       "rank": 13,
