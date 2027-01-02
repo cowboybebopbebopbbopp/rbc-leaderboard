@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:18:43+00:00",
+  "updated": "2027-01-02T03:18:49+00:00",
   "count": 356,
   "has_movement": true,
   "all": [
@@ -276,7 +276,7 @@
     {
       "rank": 46,
       "name": "Сергей",
-      "value": 120,
+      "value": 121,
       "move": 1
     },
     {
@@ -2208,27 +2208,27 @@
     },
     {
       "rank": 14,
-      "name": "Белый Кот(d)-TeNeT",
+      "name": "Сергей",
       "value": 8
     },
     {
       "rank": 15,
+      "name": "Белый Кот(d)-TeNeT",
+      "value": 8
+    },
+    {
+      "rank": 16,
       "name": "Юрий",
       "value": 7
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰ (clydasan)",
       "value": 7
     },
     {
-      "rank": 17,
-      "name": "PiratesOfMining",
-      "value": 7
-    },
-    {
       "rank": 18,
-      "name": "Сергей",
+      "name": "PiratesOfMining",
       "value": 7
     },
     {
@@ -2415,12 +2415,12 @@
     },
     {
       "rank": 5,
-      "name": "lefkorosos",
+      "name": "Сергей",
       "value": 4
     },
     {
       "rank": 6,
-      "name": ".",
+      "name": "lefkorosos",
       "value": 4
     },
     {
@@ -2430,32 +2430,32 @@
     },
     {
       "rank": 8,
+      "name": ".",
+      "value": 4
+    },
+    {
+      "rank": 9,
       "name": "Алексей",
       "value": 3
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "a l",
       "value": 3
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "Виталий",
       "value": 3
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "ᴄʜᴇʟɴʏ ³⁶⁰",
       "value": 3
     },
     {
-      "rank": 12,
-      "name": "Archie",
-      "value": 3
-    },
-    {
       "rank": 13,
-      "name": "Сергей",
+      "name": "Archie",
       "value": 3
     },
     {
@@ -2520,31 +2520,26 @@
     },
     {
       "rank": 26,
-      "name": "Николай",
-      "value": 1
-    },
-    {
-      "rank": 27,
       "name": "Синдбад Мореход",
       "value": 1
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "Мое имя Максим",
       "value": 1
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "Вано",
       "value": 1
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "Милена Одинцова",
       "value": 1
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "Reggie Dwight",
       "value": 1
     }
